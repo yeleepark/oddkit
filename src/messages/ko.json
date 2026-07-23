@@ -212,6 +212,24 @@
       "privacy": "이미지는 브라우저에서 로컬로 처리됩니다. 선택한 파일과 압축 결과는 oddkit 서버로 업로드되지 않습니다.",
       "formatsTitle": "지원 포맷",
       "formats": "JPG, PNG, WebP 입력 이미지를 지원합니다. 출력은 원본 포맷을 유지하거나 JPG, PNG, WebP로 변환할 수 있습니다.",
+      "byFormatTitle": "포맷별 압축",
+      "byFormat": [
+        {
+          "id": "compress-jpg",
+          "title": "JPG 압축",
+          "description": "품질을 낮추거나 목표 파일 크기를 설정해 JPG 사진과 스크린샷을 줄입니다."
+        },
+        {
+          "id": "compress-png",
+          "title": "PNG 압축",
+          "description": "PNG 압축은 무손실이라 제한적이므로 크기를 줄이거나 WebP로 변환해 파일 크기를 줄이세요."
+        },
+        {
+          "id": "compress-webp",
+          "title": "WebP 압축",
+          "description": "웹에서 선명함을 유지하면서 가장 작은 파일 크기를 위해 WebP 품질을 세밀하게 조정하세요."
+        }
+      ],
       "useCasesTitle": "주요 사용 사례",
       "useCases": [
         "게시 전 웹사이트 이미지 용량 줄이기",
@@ -291,6 +309,39 @@
       "privacy": "이미지는 브라우저에서 로컬로 변환됩니다. 선택한 파일과 변환 결과는 oddkit 서버로 업로드되지 않습니다.",
       "formatsTitle": "지원 포맷",
       "formats": "JPG, PNG, WebP 입력 이미지를 지원하며 JPG, PNG, WebP로 다운로드할 수 있습니다.",
+      "conversionsTitle": "자주 찾는 변환",
+      "conversions": [
+        {
+          "id": "png-to-jpg",
+          "title": "PNG → JPG",
+          "description": "투명도가 필요 없는 사진이나 스크린샷의 파일 크기를 줄이려면 PNG를 JPG로 변환하세요."
+        },
+        {
+          "id": "png-to-webp",
+          "title": "PNG → WebP",
+          "description": "투명도를 유지하면서 더 작고 최신 웹 이미지가 필요하다면 PNG를 WebP로 변환하세요."
+        },
+        {
+          "id": "jpg-to-png",
+          "title": "JPG → PNG",
+          "description": "무손실 사본이 필요하거나 나중에 투명도를 추가하려면 JPG를 PNG로 변환하세요."
+        },
+        {
+          "id": "jpg-to-webp",
+          "title": "JPG → WebP",
+          "description": "사진 품질을 유지하면서 파일 크기를 더 줄이려면 JPG를 WebP로 변환하세요."
+        },
+        {
+          "id": "webp-to-jpg",
+          "title": "WebP → JPG",
+          "description": "WebP를 지원하지 않는 도구, 이메일 클라이언트, 구형 플랫폼을 위해 WebP를 JPG로 변환하세요."
+        },
+        {
+          "id": "webp-to-png",
+          "title": "WebP → PNG",
+          "description": "편집이나 인쇄에 적합한 무손실, 호환성 높은 파일이 필요하면 WebP를 PNG로 변환하세요."
+        }
+      ],
       "useCasesTitle": "주요 사용 사례",
       "useCases": [
         "빠른 웹 페이지를 위한 WebP 이미지 생성",
@@ -374,6 +425,24 @@
       "privacy": "이미지는 브라우저에서 로컬로 리사이즈됩니다. 선택한 파일과 결과물은 oddkit 서버로 업로드되지 않습니다.",
       "formatsTitle": "지원 포맷",
       "formats": "JPG, PNG, WebP 입력 이미지를 지원하며 원본 포맷을 유지하거나 JPG, PNG, WebP로 변환할 수 있습니다.",
+      "byFormatTitle": "포맷별 크기 조정",
+      "byFormat": [
+        {
+          "id": "resize-jpg",
+          "title": "JPG 크기 조정",
+          "description": "가로세로 비율을 유지하면서 JPG 사진을 정확한 크기나 비율로 조정하세요."
+        },
+        {
+          "id": "resize-png",
+          "title": "PNG 크기 조정",
+          "description": "품질 손실 없이 PNG 이미지와 스크린샷 크기를 조정하고, 필요하면 JPG나 WebP로 변환하세요."
+        },
+        {
+          "id": "resize-webp",
+          "title": "WebP 크기 조정",
+          "description": "파일 크기를 작게 유지하면서 웹페이지와 앱을 위해 WebP 이미지 크기를 조정하세요."
+        }
+      ],
       "useCasesTitle": "주요 사용 사례",
       "useCases": [
         "썸네일과 미리보기 이미지 생성",

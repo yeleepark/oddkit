@@ -212,6 +212,24 @@
       "privacy": "Images are processed locally in your browser. The selected file and compressed result are not uploaded to oddkit.",
       "formatsTitle": "Supported formats",
       "formats": "JPG, PNG, and WebP input images are supported. Output can keep the original format or be converted to JPG, PNG, or WebP.",
+      "byFormatTitle": "Compress by format",
+      "byFormat": [
+        {
+          "id": "compress-jpg",
+          "title": "Compress JPG",
+          "description": "Shrink JPG photos and screenshots by lowering quality or setting a target file size."
+        },
+        {
+          "id": "compress-png",
+          "title": "Compress PNG",
+          "description": "Reduce PNG file size by resizing or converting to WebP, since PNG compression alone is lossless and limited."
+        },
+        {
+          "id": "compress-webp",
+          "title": "Compress WebP",
+          "description": "Fine-tune WebP quality for the smallest file size that still looks sharp on the web."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Reduce website image weight before publishing",
@@ -291,6 +309,39 @@
       "privacy": "Images are converted locally in your browser. The selected file and converted result are not uploaded to oddkit.",
       "formatsTitle": "Supported formats",
       "formats": "JPG, PNG, and WebP input images are supported. Output can be JPG, PNG, or WebP.",
+      "conversionsTitle": "Common conversions",
+      "conversions": [
+        {
+          "id": "png-to-jpg",
+          "title": "PNG to JPG",
+          "description": "Convert PNG to JPG to shrink file size for photos and screenshots where you don't need transparency."
+        },
+        {
+          "id": "png-to-webp",
+          "title": "PNG to WebP",
+          "description": "Convert PNG to WebP for smaller, modern web images that still support transparency."
+        },
+        {
+          "id": "jpg-to-png",
+          "title": "JPG to PNG",
+          "description": "Convert JPG to PNG when you need a lossless copy or plan to add transparency later."
+        },
+        {
+          "id": "jpg-to-webp",
+          "title": "JPG to WebP",
+          "description": "Convert JPG to WebP to cut file size further while keeping photo quality high."
+        },
+        {
+          "id": "webp-to-jpg",
+          "title": "WebP to JPG",
+          "description": "Convert WebP to JPG for tools, email clients, or older platforms that don't support WebP."
+        },
+        {
+          "id": "webp-to-png",
+          "title": "WebP to PNG",
+          "description": "Convert WebP to PNG to get a lossless, widely compatible file for editing or printing."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Create WebP images for faster web pages",
@@ -374,6 +425,24 @@
       "privacy": "Images are resized locally in your browser. The selected file and resized result are not uploaded to oddkit.",
       "formatsTitle": "Supported formats",
       "formats": "JPG, PNG, and WebP input images are supported. Output can keep the original format or be converted to JPG, PNG, or WebP.",
+      "byFormatTitle": "Resize by format",
+      "byFormat": [
+        {
+          "id": "resize-jpg",
+          "title": "Resize JPG",
+          "description": "Resize JPG photos to exact dimensions or a percentage while keeping the aspect ratio."
+        },
+        {
+          "id": "resize-png",
+          "title": "Resize PNG",
+          "description": "Resize PNG images and screenshots without losing quality, and convert to JPG or WebP if needed."
+        },
+        {
+          "id": "resize-webp",
+          "title": "Resize WebP",
+          "description": "Resize WebP images for web pages and apps while keeping file size small."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Create thumbnails and preview images",

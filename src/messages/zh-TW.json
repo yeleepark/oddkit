@@ -201,6 +201,24 @@
       "privacy": "圖片會在瀏覽器本機處理。所選檔案和壓縮結果不會上傳到 oddkit。",
       "formatsTitle": "支援格式",
       "formats": "支援 JPG、PNG 和 WebP 輸入圖片。輸出可以保持原始格式，也可以轉換為 JPG、PNG 或 WebP。",
+      "byFormatTitle": "依格式壓縮",
+      "byFormat": [
+        {
+          "id": "compress-jpg",
+          "title": "壓縮 JPG",
+          "description": "透過降低品質或設定目標檔案大小來縮小 JPG 照片和截圖。"
+        },
+        {
+          "id": "compress-png",
+          "title": "壓縮 PNG",
+          "description": "PNG 壓縮是無損的，效果有限，可透過縮小尺寸或轉換為 WebP 來減少檔案大小。"
+        },
+        {
+          "id": "compress-webp",
+          "title": "壓縮 WebP",
+          "description": "精細調整 WebP 品質，在網頁上保持清晰的同時取得最小的檔案大小。"
+        }
+      ],
       "useCasesTitle": "常見用途",
       "useCases": ["發布前減小網站圖片體積", "最佳化截圖和內容圖片", "為原型和文件建立更小的素材"],
       "faqTitle": "FAQ",
@@ -276,6 +294,39 @@
       "privacy": "圖片會在瀏覽器本機轉換。所選檔案和轉換結果不會上傳到 oddkit。",
       "formatsTitle": "支援格式",
       "formats": "支援 JPG、PNG 和 WebP 輸入圖片。輸出可以是 JPG、PNG 或 WebP。",
+      "conversionsTitle": "常見轉換",
+      "conversions": [
+        {
+          "id": "png-to-jpg",
+          "title": "PNG 轉 JPG",
+          "description": "將 PNG 轉換為 JPG，可縮小不需要透明度的照片和截圖的檔案大小。"
+        },
+        {
+          "id": "png-to-webp",
+          "title": "PNG 轉 WebP",
+          "description": "將 PNG 轉換為 WebP，在保留透明度的同時獲得更小、更現代的網頁圖片。"
+        },
+        {
+          "id": "jpg-to-png",
+          "title": "JPG 轉 PNG",
+          "description": "如果需要無損副本或之後要新增透明度，可將 JPG 轉換為 PNG。"
+        },
+        {
+          "id": "jpg-to-webp",
+          "title": "JPG 轉 WebP",
+          "description": "將 JPG 轉換為 WebP，可在保持照片品質的同時進一步縮小檔案大小。"
+        },
+        {
+          "id": "webp-to-jpg",
+          "title": "WebP 轉 JPG",
+          "description": "為不支援 WebP 的工具、郵件用戶端或舊平台，將 WebP 轉換為 JPG。"
+        },
+        {
+          "id": "webp-to-png",
+          "title": "WebP 轉 PNG",
+          "description": "將 WebP 轉換為 PNG，取得適合編輯或列印的無損、相容性更好的檔案。"
+        }
+      ],
       "useCasesTitle": "常見用途",
       "useCases": [
         "建立 WebP 圖片以加快網頁載入速度",
@@ -359,6 +410,24 @@
       "privacy": "圖片會在瀏覽器本機調整尺寸。所選檔案和結果不會上傳到 oddkit。",
       "formatsTitle": "支援格式",
       "formats": "支援 JPG、PNG 和 WebP 輸入圖片。輸出可以保持原始格式，也可以轉換為 JPG、PNG 或 WebP。",
+      "byFormatTitle": "依格式調整大小",
+      "byFormat": [
+        {
+          "id": "resize-jpg",
+          "title": "調整 JPG 大小",
+          "description": "在保持長寬比的同時，將 JPG 照片調整為精確尺寸或百分比。"
+        },
+        {
+          "id": "resize-png",
+          "title": "調整 PNG 大小",
+          "description": "在不損失品質的情況下調整 PNG 圖片和截圖的大小，需要時可轉換為 JPG 或 WebP。"
+        },
+        {
+          "id": "resize-webp",
+          "title": "調整 WebP 大小",
+          "description": "在保持檔案體積較小的同時，為網頁和應用程式調整 WebP 圖片大小。"
+        }
+      ],
       "useCasesTitle": "常見用途",
       "useCases": [
         "建立縮圖和預覽圖片",

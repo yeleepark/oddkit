@@ -14,6 +14,12 @@ interface FaqItem {
   answer: string
 }
 
+interface AnchorItem {
+  id: string
+  title: string
+  description: string
+}
+
 export async function generateMetadata({
   params,
 }: {
@@ -62,6 +68,7 @@ export default async function ImageResizerPage({
   const t = await getTranslations({ locale, namespace: 'imageResizer' })
   const useCases = t.raw('seo.useCases') as string[]
   const faq = t.raw('seo.faq') as FaqItem[]
+  const byFormat = t.raw('seo.byFormat') as AnchorItem[]
   const pageUrl = getCanonicalUrl(locale, pathname)
   const jsonLd = [
     {
@@ -78,7 +85,12 @@ export default async function ImageResizerPage({
         price: '0',
         priceCurrency: 'USD',
       },
-      featureList: [t('seo.formats'), t('seo.privacy'), ...useCases],
+      featureList: [
+        t('seo.formats'),
+        t('seo.privacy'),
+        ...useCases,
+        ...byFormat.map((item) => item.title),
+      ],
       inLanguage: locale,
       isPartOf: {
         '@type': 'WebSite',
@@ -145,6 +157,19 @@ export default async function ImageResizerPage({
                     ))}
                   </div>
                 </div>
+              </div>
+            </div>
+            <div className="mt-10">
+              <h2 className="text-base font-semibold text-text-main">
+                {t('seo.byFormatTitle')}
+              </h2>
+              <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {byFormat.map((item) => (
+                  <div key={item.id} id={item.id} className="scroll-mt-24">
+                    <h3 className="text-sm font-medium text-text-sub">{item.title}</h3>
+                    <p className="mt-1 text-sm text-mist">{item.description}</p>
+                  </div>
+                ))}
               </div>
             </div>
           </div>

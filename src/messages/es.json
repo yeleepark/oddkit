@@ -212,6 +212,24 @@
       "privacy": "Las imágenes se procesan localmente en tu navegador. El archivo seleccionado y el resultado comprimido no se suben a oddkit.",
       "formatsTitle": "Formatos compatibles",
       "formats": "Se admiten imágenes JPG, PNG y WebP. La salida puede conservar el formato original o convertirse a JPG, PNG o WebP.",
+      "byFormatTitle": "Comprimir por formato",
+      "byFormat": [
+        {
+          "id": "compress-jpg",
+          "title": "Comprimir JPG",
+          "description": "Reduce fotos y capturas de pantalla en JPG bajando la calidad o fijando un tamaño de archivo objetivo."
+        },
+        {
+          "id": "compress-png",
+          "title": "Comprimir PNG",
+          "description": "La compresión PNG es sin pérdida y limitada, así que reduce el tamaño de imagen o conviértela a WebP para bajar el peso del archivo."
+        },
+        {
+          "id": "compress-webp",
+          "title": "Comprimir WebP",
+          "description": "Ajusta la calidad de WebP para lograr el archivo más pequeño que aún se vea nítido en la web."
+        }
+      ],
       "useCasesTitle": "Casos de uso comunes",
       "useCases": [
         "Reducir el peso de imágenes antes de publicarlas",
@@ -291,6 +309,39 @@
       "privacy": "Las imágenes se convierten localmente en tu navegador. El archivo seleccionado y el resultado convertido no se suben a oddkit.",
       "formatsTitle": "Formatos compatibles",
       "formats": "Se admiten imágenes de entrada JPG, PNG y WebP. La salida puede ser JPG, PNG o WebP.",
+      "conversionsTitle": "Conversiones habituales",
+      "conversions": [
+        {
+          "id": "png-to-jpg",
+          "title": "PNG a JPG",
+          "description": "Convierte PNG a JPG para reducir el tamaño de fotos y capturas de pantalla que no necesitan transparencia."
+        },
+        {
+          "id": "png-to-webp",
+          "title": "PNG a WebP",
+          "description": "Convierte PNG a WebP para obtener imágenes web más pequeñas y modernas sin perder la transparencia."
+        },
+        {
+          "id": "jpg-to-png",
+          "title": "JPG a PNG",
+          "description": "Convierte JPG a PNG cuando necesites una copia sin pérdida o vayas a añadir transparencia más adelante."
+        },
+        {
+          "id": "jpg-to-webp",
+          "title": "JPG a WebP",
+          "description": "Convierte JPG a WebP para reducir aún más el tamaño del archivo manteniendo la calidad de la foto."
+        },
+        {
+          "id": "webp-to-jpg",
+          "title": "WebP a JPG",
+          "description": "Convierte WebP a JPG para herramientas, clientes de correo o plataformas antiguas que no admiten WebP."
+        },
+        {
+          "id": "webp-to-png",
+          "title": "WebP a PNG",
+          "description": "Convierte WebP a PNG para obtener un archivo sin pérdida y muy compatible, ideal para editar o imprimir."
+        }
+      ],
       "useCasesTitle": "Casos de uso comunes",
       "useCases": [
         "Crear imágenes WebP para páginas web más rápidas",
@@ -374,6 +425,24 @@
       "privacy": "Las imágenes se redimensionan localmente en tu navegador. El archivo seleccionado y el resultado no se suben a oddkit.",
       "formatsTitle": "Formatos compatibles",
       "formats": "Se admiten imágenes de entrada JPG, PNG y WebP. La salida puede conservar el formato original o convertirse a JPG, PNG o WebP.",
+      "byFormatTitle": "Redimensionar por formato",
+      "byFormat": [
+        {
+          "id": "resize-jpg",
+          "title": "Redimensionar JPG",
+          "description": "Cambia el tamaño de fotos JPG a dimensiones exactas o un porcentaje manteniendo la relación de aspecto."
+        },
+        {
+          "id": "resize-png",
+          "title": "Redimensionar PNG",
+          "description": "Cambia el tamaño de imágenes y capturas PNG sin perder calidad, y conviértelas a JPG o WebP si lo necesitas."
+        },
+        {
+          "id": "resize-webp",
+          "title": "Redimensionar WebP",
+          "description": "Cambia el tamaño de imágenes WebP para páginas web y apps manteniendo un archivo ligero."
+        }
+      ],
       "useCasesTitle": "Casos de uso comunes",
       "useCases": [
         "Crear miniaturas e imágenes de vista previa",

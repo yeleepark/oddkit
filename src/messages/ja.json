@@ -212,6 +212,24 @@
       "privacy": "画像はブラウザ内でローカルに処理されます。選択したファイルと圧縮結果はoddkitにアップロードされません。",
       "formatsTitle": "対応フォーマット",
       "formats": "JPG、PNG、WebPの入力に対応しています。出力は元の形式を維持するか、JPG、PNG、WebPに変換できます。",
+      "byFormatTitle": "フォーマット別に圧縮",
+      "byFormat": [
+        {
+          "id": "compress-jpg",
+          "title": "JPGを圧縮",
+          "description": "品質を下げるか目標ファイルサイズを設定して、JPGの写真やスクリーンショットを縮小します。"
+        },
+        {
+          "id": "compress-png",
+          "title": "PNGを圧縮",
+          "description": "PNGの圧縮は可逆で限界があるため、サイズ変更やWebPへの変換でファイルサイズを減らします。"
+        },
+        {
+          "id": "compress-webp",
+          "title": "WebPを圧縮",
+          "description": "Web上での鮮明さを保ちながら最小のファイルサイズになるようWebPの品質を調整します。"
+        }
+      ],
       "useCasesTitle": "主な用途",
       "useCases": [
         "公開前にWebサイト画像の容量を削減",
@@ -291,6 +309,39 @@
       "privacy": "画像はブラウザ内でローカルに変換されます。選択したファイルと変換結果はoddkitにアップロードされません。",
       "formatsTitle": "対応フォーマット",
       "formats": "JPG、PNG、WebPの入力に対応しています。出力はJPG、PNG、WebPから選べます。",
+      "conversionsTitle": "よくある変換",
+      "conversions": [
+        {
+          "id": "png-to-jpg",
+          "title": "PNG → JPG",
+          "description": "透明度が不要な写真やスクリーンショットのファイルサイズを小さくするには、PNGをJPGに変換します。"
+        },
+        {
+          "id": "png-to-webp",
+          "title": "PNG → WebP",
+          "description": "透明度を保ちながらより小さく最新のWeb画像にするには、PNGをWebPに変換します。"
+        },
+        {
+          "id": "jpg-to-png",
+          "title": "JPG → PNG",
+          "description": "可逆コピーが必要な場合や後で透明度を追加する場合は、JPGをPNGに変換します。"
+        },
+        {
+          "id": "jpg-to-webp",
+          "title": "JPG → WebP",
+          "description": "写真の画質を保ちながらファイルサイズをさらに小さくするには、JPGをWebPに変換します。"
+        },
+        {
+          "id": "webp-to-jpg",
+          "title": "WebP → JPG",
+          "description": "WebPに対応していないツールやメールクライアント、古いプラットフォーム向けに、WebPをJPGに変換します。"
+        },
+        {
+          "id": "webp-to-png",
+          "title": "WebP → PNG",
+          "description": "編集や印刷に適した可逆で互換性の高いファイルにするには、WebPをPNGに変換します。"
+        }
+      ],
       "useCasesTitle": "主な用途",
       "useCases": [
         "読み込みが速いWebページ用にWebP画像を作成",
@@ -374,6 +425,24 @@
       "privacy": "画像はブラウザ内でローカルにリサイズされます。選択したファイルと結果はoddkitにアップロードされません。",
       "formatsTitle": "対応フォーマット",
       "formats": "JPG、PNG、WebPの入力に対応しています。出力は元の形式を維持するか、JPG、PNG、WebPに変換できます。",
+      "byFormatTitle": "フォーマット別にサイズ変更",
+      "byFormat": [
+        {
+          "id": "resize-jpg",
+          "title": "JPGのサイズ変更",
+          "description": "アスペクト比を保ちながら、JPG写真を正確な寸法やパーセンテージでリサイズします。"
+        },
+        {
+          "id": "resize-png",
+          "title": "PNGのサイズ変更",
+          "description": "画質を落とさずにPNG画像やスクリーンショットをリサイズし、必要に応じてJPGやWebPに変換します。"
+        },
+        {
+          "id": "resize-webp",
+          "title": "WebPのサイズ変更",
+          "description": "ファイルサイズを小さく保ちながら、Webページやアプリ向けにWebP画像をリサイズします。"
+        }
+      ],
       "useCasesTitle": "主な用途",
       "useCases": [
         "サムネイルやプレビュー画像の作成",
