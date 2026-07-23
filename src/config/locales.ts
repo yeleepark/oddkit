@@ -5,6 +5,8 @@ export const LOCALE_OPTIONS = [
   { code: 'zh-CN', label: '简体中文' },
   { code: 'zh-TW', label: '繁體中文' },
   { code: 'es', label: 'ES' },
+  { code: 'pt-BR', label: 'PT-BR' },
+  { code: 'de', label: 'DE' },
 ] as const
 
 export const DEFAULT_LOCALE = 'en'
