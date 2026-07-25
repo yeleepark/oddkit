@@ -13,7 +13,7 @@ export interface ToolCatalogBrowserTool {
   id: string
   num: string
   tag: string
-  category: ToolCategory
+  categories: readonly ToolCategory[]
   href: string
   title: string
   description: string

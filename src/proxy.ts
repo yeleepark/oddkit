@@ -6,7 +6,7 @@ export default createMiddleware(routing)
 export const config = {
   matcher: [
     '/',
-    '/(ko|en|ja|zh-CN|zh-TW|es)/:path*',
+    '/(ko|en|ja|zh-CN|zh-TW|es|pt-BR|de)/:path*',
     '/((?!_next|_vercel|placeholder|opengraph-image|twitter-image|.*\\..*).*)',
   ],
 }

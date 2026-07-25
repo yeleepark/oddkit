@@ -137,7 +137,7 @@
     },
     "meta": {
       "title": "佔位圖片產生器 - oddkit",
-      "description": "在瀏覽器中建立純色、漸層、圖案和文字佔位圖片，並下載為 PNG、JPG、WebP、SVG 或 GIF。",
+      "description": "在瀏覽器中建立帶有純色、漸層、圖案與文字的佔位圖片。自由設定所需的尺寸與顏色，並可選擇 PNG、JPG、WebP、SVG、GIF 中任一格式儲存。所有處理都在瀏覽器本機完成，不會上傳到伺服器。",
       "keywords": [
         "佔位圖片產生器",
         "佔位圖片",
@@ -201,6 +201,24 @@
       "privacy": "圖片會在瀏覽器本機處理。所選檔案和壓縮結果不會上傳到 oddkit。",
       "formatsTitle": "支援格式",
       "formats": "支援 JPG、PNG 和 WebP 輸入圖片。輸出可以保持原始格式，也可以轉換為 JPG、PNG 或 WebP。",
+      "byFormatTitle": "依格式壓縮",
+      "byFormat": [
+        {
+          "id": "compress-jpg",
+          "title": "壓縮 JPG",
+          "description": "透過降低品質或設定目標檔案大小來縮小 JPG 照片和截圖。"
+        },
+        {
+          "id": "compress-png",
+          "title": "壓縮 PNG",
+          "description": "PNG 壓縮是無損的，效果有限，可透過縮小尺寸或轉換為 WebP 來減少檔案大小。"
+        },
+        {
+          "id": "compress-webp",
+          "title": "壓縮 WebP",
+          "description": "精細調整 WebP 品質，在網頁上保持清晰的同時取得最小的檔案大小。"
+        }
+      ],
       "useCasesTitle": "常見用途",
       "useCases": ["發布前減小網站圖片體積", "最佳化截圖和內容圖片", "為原型和文件建立更小的素材"],
       "faqTitle": "FAQ",
@@ -225,7 +243,7 @@
     },
     "meta": {
       "title": "圖片壓縮 - oddkit",
-      "description": "在瀏覽器中壓縮 JPG、PNG 和 WebP 圖片。設定目標大小、品質和輸出格式，不用上傳即可下載最佳化圖片。",
+      "description": "在瀏覽器中壓縮 JPG、PNG、WebP 圖片，縮小檔案體積。可自行設定目標大小或畫質，並選擇所需的輸出格式。可比較壓縮前後的體積，全程無需上傳伺服器，安全可靠。",
       "keywords": [
         "圖片壓縮",
         "壓縮圖片",
@@ -276,6 +294,39 @@
       "privacy": "圖片會在瀏覽器本機轉換。所選檔案和轉換結果不會上傳到 oddkit。",
       "formatsTitle": "支援格式",
       "formats": "支援 JPG、PNG 和 WebP 輸入圖片。輸出可以是 JPG、PNG 或 WebP。",
+      "conversionsTitle": "常見轉換",
+      "conversions": [
+        {
+          "id": "png-to-jpg",
+          "title": "PNG 轉 JPG",
+          "description": "將 PNG 轉換為 JPG，可縮小不需要透明度的照片和截圖的檔案大小。"
+        },
+        {
+          "id": "png-to-webp",
+          "title": "PNG 轉 WebP",
+          "description": "將 PNG 轉換為 WebP，在保留透明度的同時獲得更小、更現代的網頁圖片。"
+        },
+        {
+          "id": "jpg-to-png",
+          "title": "JPG 轉 PNG",
+          "description": "如果需要無損副本或之後要新增透明度，可將 JPG 轉換為 PNG。"
+        },
+        {
+          "id": "jpg-to-webp",
+          "title": "JPG 轉 WebP",
+          "description": "將 JPG 轉換為 WebP，可在保持照片品質的同時進一步縮小檔案大小。"
+        },
+        {
+          "id": "webp-to-jpg",
+          "title": "WebP 轉 JPG",
+          "description": "為不支援 WebP 的工具、郵件用戶端或舊平台，將 WebP 轉換為 JPG。"
+        },
+        {
+          "id": "webp-to-png",
+          "title": "WebP 轉 PNG",
+          "description": "將 WebP 轉換為 PNG，取得適合編輯或列印的無損、相容性更好的檔案。"
+        }
+      ],
       "useCasesTitle": "常見用途",
       "useCases": [
         "建立 WebP 圖片以加快網頁載入速度",
@@ -304,7 +355,7 @@
     },
     "meta": {
       "title": "圖片格式轉換器 - oddkit",
-      "description": "在瀏覽器中轉換 JPG、PNG 和 WebP 圖片。選擇輸出格式和品質，不用上傳即可下載轉換後的檔案。",
+      "description": "在瀏覽器中直接轉換 JPG、PNG、WebP 圖片格式。選擇所需的輸出格式與畫質後，即可立即預覽轉換結果。檔案不會上傳到伺服器，而是在瀏覽器本機處理，既快速又安全。",
       "keywords": [
         "圖片轉換",
         "圖片格式轉換",
@@ -359,6 +410,24 @@
       "privacy": "圖片會在瀏覽器本機調整尺寸。所選檔案和結果不會上傳到 oddkit。",
       "formatsTitle": "支援格式",
       "formats": "支援 JPG、PNG 和 WebP 輸入圖片。輸出可以保持原始格式，也可以轉換為 JPG、PNG 或 WebP。",
+      "byFormatTitle": "依格式調整大小",
+      "byFormat": [
+        {
+          "id": "resize-jpg",
+          "title": "調整 JPG 大小",
+          "description": "在保持長寬比的同時，將 JPG 照片調整為精確尺寸或百分比。"
+        },
+        {
+          "id": "resize-png",
+          "title": "調整 PNG 大小",
+          "description": "在不損失品質的情況下調整 PNG 圖片和截圖的大小，需要時可轉換為 JPG 或 WebP。"
+        },
+        {
+          "id": "resize-webp",
+          "title": "調整 WebP 大小",
+          "description": "在保持檔案體積較小的同時，為網頁和應用程式調整 WebP 圖片大小。"
+        }
+      ],
       "useCasesTitle": "常見用途",
       "useCases": [
         "建立縮圖和預覽圖片",
@@ -387,7 +456,7 @@
     },
     "meta": {
       "title": "圖片尺寸調整器 - oddkit",
-      "description": "在瀏覽器中調整 JPG、PNG 和 WebP 圖片的寬度和高度。支援保持比例、百分比調整和輸出格式選擇。",
+      "description": "在瀏覽器中自由調整 JPG、PNG、WebP 圖片的寬度與高度。可以保持長寬比縮放，也可以依百分比調整大小，並可選擇所需的輸出格式。所有作業皆在本機完成，不會上傳到伺服器。",
       "keywords": [
         "圖片尺寸調整",
         "調整圖片大小",
@@ -418,9 +487,6 @@
       "copy": "複製",
       "copied": "已複製"
     },
-    "preview": {
-      "alt": "顏色預覽色板"
-    },
     "errors": {
       "invalid": "請輸入有效的 HEX、RGB、HSL 或 OKLCH 顏色值。"
     },
@@ -430,6 +496,39 @@
       "privacy": "顏色轉換於瀏覽器本機完成，任何顏色值都不會上傳到 oddkit。",
       "formatsTitle": "支援的格式",
       "formats": "可讀取 HEX(3/4/6/8 位)、rgb()/rgba()、hsl()/hsla() 與 oklch() 輸入(含透明度)，並輸出全部四種格式。",
+      "conversionsTitle": "常見轉換",
+      "conversions": [
+        {
+          "id": "hex-to-rgb",
+          "title": "HEX 轉 RGB",
+          "description": "將 HEX 顏色代碼轉換為 rgb()，適用於 CSS、canvas 或需要 RGB 色版的設計工具。"
+        },
+        {
+          "id": "rgb-to-hex",
+          "title": "RGB 轉 HEX",
+          "description": "將 rgb() 或 rgba() 值轉換為 HEX 代碼，便於設計交接或直接寫入 CSS。"
+        },
+        {
+          "id": "hex-to-hsl",
+          "title": "HEX 轉 HSL",
+          "description": "將 HEX 轉換為 hsl()，以便獨立調整色相、飽和度與明度。"
+        },
+        {
+          "id": "rgb-to-hsl",
+          "title": "RGB 轉 HSL",
+          "description": "在不改變色相的情況下調整明度或飽和度時，將 rgb() 轉換為 hsl()。"
+        },
+        {
+          "id": "hex-to-oklch",
+          "title": "HEX 轉 OKLCH",
+          "description": "將 HEX 轉換為 oklch()，用於現代 CSS 中感知均勻的顏色調整。"
+        },
+        {
+          "id": "hsl-to-oklch",
+          "title": "HSL 轉 OKLCH",
+          "description": "將 hsl() 轉換為 oklch()，從傳統色彩空間轉移到廣色域、感知均勻的色彩空間。"
+        }
+      ],
       "useCasesTitle": "常見用途",
       "useCases": [
         "將設計工具中的顏色轉換成可直接用於 CSS 的值",
@@ -457,7 +556,7 @@
     },
     "meta": {
       "title": "顏色轉換器 - oddkit",
-      "description": "在瀏覽器中轉換 HEX、RGB、HSL 與 OKLCH 顏色。支援透明度、即時預覽與一鍵複製。",
+      "description": "在瀏覽器中相互轉換 HEX、RGB、HSL、OKLCH 顏色值。輸入時包含透明度(alpha)後，所有格式的數值都會即時同步更新。轉換後的數值一鍵即可複製，可直接用於 CSS。",
       "keywords": [
         "顏色轉換器",
         "hex 轉 rgb",
@@ -505,6 +604,39 @@
       "privacy": "文字會在瀏覽器本機編碼與解碼。你輸入的內容不會上傳到 oddkit。",
       "modesTitle": "支援的模式",
       "modes": "支援 URL 編碼、Base64 和 HTML 實體編碼的雙向轉換。",
+      "conversionsTitle": "常見轉換",
+      "conversions": [
+        {
+          "id": "url-encode",
+          "title": "URL 編碼",
+          "description": "對字串中的特殊字元與空白進行百分比編碼，使其可以安全地用於 URL 或查詢參數。"
+        },
+        {
+          "id": "url-decode",
+          "title": "URL 解碼",
+          "description": "將百分比編碼的 URL 或查詢字串還原為可讀文字。"
+        },
+        {
+          "id": "base64-encode",
+          "title": "Base64 編碼",
+          "description": "將純文字編碼為 Base64，用於嵌入 JSON、data URI 或授權標頭。"
+        },
+        {
+          "id": "base64-decode",
+          "title": "Base64 解碼",
+          "description": "將 Base64 字串解碼為可讀的純文字。"
+        },
+        {
+          "id": "html-encode",
+          "title": "HTML 實體編碼",
+          "description": "將 <、> 與 & 等字元逸出為 HTML 實體，使文字可以安全地嵌入標記中。"
+        },
+        {
+          "id": "html-decode",
+          "title": "HTML 實體解碼",
+          "description": "將 &amp;、&lt; 等 HTML 實體還原為原始字元。"
+        }
+      ],
       "useCasesTitle": "常見用途",
       "useCases": [
         "為 URL 和 API 請求準備查詢字串值",
@@ -532,7 +664,7 @@
     },
     "meta": {
       "title": "編碼器 · 解碼器 - oddkit",
-      "description": "直接在瀏覽器中使用 URL 編碼、Base64 和 HTML 實體編碼與解碼文字，一鍵複製結果。",
+      "description": "在瀏覽器中直接以 URL 編碼、Base64、HTML 實體格式對文字進行編碼或解碼。切換模式後結果會立即更新，一鍵即可複製。輸入的文字不會傳送到伺服器，全部在瀏覽器中處理。",
       "keywords": [
         "URL 編碼",
         "URL 解碼",
@@ -579,6 +711,24 @@
       "overviewTitle": "瀏覽器中的 JSON 格式化工具",
       "overview": "使用一致的縮排整理雜亂的 API 回應、設定檔和記錄檔，或將其壓縮成一行以便儲存與傳輸。解析使用瀏覽器原生 JSON 引擎在本機完成。",
       "privacy": "你貼上的 JSON 會在瀏覽器本機處理，不會上傳到 oddkit 的伺服器。",
+      "byFormatTitle": "常見功能",
+      "byFormat": [
+        {
+          "id": "json-validator",
+          "title": "JSON 驗證器",
+          "description": "檢查 JSON 字串是否有效，並提供語法錯誤的確切行號與欄號。"
+        },
+        {
+          "id": "json-beautifier",
+          "title": "JSON 美化",
+          "description": "將壓縮或單行的 JSON 以一致的縮排重新格式化，使其更易讀。"
+        },
+        {
+          "id": "json-minifier",
+          "title": "JSON 壓縮",
+          "description": "去除多餘空白，將 JSON 壓縮成一行，減少資料量與儲存空間。"
+        }
+      ],
       "useCasesTitle": "常見用途",
       "useCases": [
         "格式化 API 回應以便除錯",
@@ -606,7 +756,7 @@
     },
     "meta": {
       "title": "JSON 格式化與驗證工具 - oddkit",
-      "description": "在瀏覽器中格式化、壓縮和驗證 JSON。支援整理縮排、壓縮輸出，以及透過行列資訊定位語法錯誤，不需上傳到伺服器。",
+      "description": "在瀏覽器中整理並驗證 JSON。可以用一致的縮排格式化以便閱讀，也可以壓縮成一行，若有語法錯誤還會提供準確的行號與欄號。貼上的 JSON 不會上傳到伺服器，全部在瀏覽器中處理。",
       "keywords": [
         "json 格式化",
         "json 驗證",
@@ -677,6 +827,29 @@
       "overviewTitle": "以瀏覽器運作的時間戳記轉換器",
       "overview": "在查看記錄檔、API 回應、排程工作或分析資料時，將 Unix 時間戳記轉換為易讀的日期，也可以將日期轉換回時間戳記。",
       "privacy": "時間戳記與日期皆在瀏覽器中本地轉換，你輸入的內容不會上傳到 oddkit。",
+      "conversionsTitle": "常見轉換",
+      "conversions": [
+        {
+          "id": "unix-to-date",
+          "title": "Unix 時間戳記轉日期",
+          "description": "將秒或毫秒的 Unix 時間戳記轉換為易讀的日期與時間，單位會自動偵測。"
+        },
+        {
+          "id": "date-to-unix",
+          "title": "日期轉 Unix 時間戳記",
+          "description": "將日期與時間轉換為 Unix 時間戳記，用於 cron 工作、API 或資料庫查詢。"
+        },
+        {
+          "id": "seconds-to-milliseconds",
+          "title": "秒轉毫秒",
+          "description": "在秒與毫秒之間轉換 Unix 時間戳記，也可以手動指定單位而不使用自動偵測。"
+        },
+        {
+          "id": "timestamp-to-utc",
+          "title": "時間戳記轉 UTC",
+          "description": "將 Unix 時間戳記或本地日期轉換為 UTC，消除記錄檔與 API 中的時區混淆。"
+        }
+      ],
       "useCasesTitle": "常見用途",
       "useCases": [
         "查看記錄檔或 API 回應中的 Unix 時間戳記對應的實際時間",
@@ -701,7 +874,7 @@
     },
     "meta": {
       "title": "時間戳記轉換器 - oddkit",
-      "description": "在瀏覽器中將 Unix 時間戳記轉換為日期，或將日期轉換回時間戳記。支援秒/毫秒、本地時間、UTC 以及時區比較。",
+      "description": "在瀏覽器中將 Unix 時間戳記轉換為易讀的日期，也可以將日期轉換回時間戳記。自動辨識秒與毫秒單位，並可將本地時間、UTC 與任意時區並排比較。所有轉換皆在瀏覽器本機完成。",
       "keywords": [
         "時間戳記轉換",
         "Unix 時間戳記",
@@ -732,6 +905,24 @@
       "overviewTitle": "瀏覽器端字元計數器",
       "overview": "撰寫文章、社群貼文、meta 描述或表單內容時，即時查看字數。計數在瀏覽器中本機即時完成，並同時顯示不含空格的字數。",
       "privacy": "您輸入或貼上的文字會在瀏覽器中本機處理，不會上傳到 oddkit 的伺服器。",
+      "byFormatTitle": "計數模式",
+      "byFormat": [
+        {
+          "id": "count-with-spaces",
+          "title": "包含空白計數",
+          "description": "查看包含所有空白、定位字元與換行的總字元數。"
+        },
+        {
+          "id": "count-without-spaces",
+          "title": "不含空白計數",
+          "description": "查看去除所有空白後的字元數，適用於只計算可見字元的限制。"
+        },
+        {
+          "id": "unicode-emoji-count",
+          "title": "Unicode 與表情符號感知計數",
+          "description": "使用 Unicode 碼位，將表情符號與帶重音的字元正確計為一個字元。"
+        }
+      ],
       "useCasesTitle": "常見用途",
       "useCases": [
         "送出前檢查文字是否超出字數限制",
@@ -759,7 +950,7 @@
     },
     "meta": {
       "title": "字元計數器 - oddkit",
-      "description": "在瀏覽器中統計文字字數，包含空格與不含空格。不會上傳到伺服器。",
+      "description": "即時查看文章、社群貼文、表單內容等文字的字數，全部在瀏覽器中完成。同時顯示包含空格與不含空格的字數，表情符號等多位元組字元也能準確統計。輸入的文字不會上傳到伺服器。",
       "keywords": [
         "字元計數器",
         "字數統計",
@@ -793,6 +984,39 @@
       "overviewTitle": "基於瀏覽器的佔位文字產生器",
       "overview": "為原型、線框圖與版面配置測試產生佔位文字。精確指定語言與所需字元數，預覽文字在不同文字系統下的顯示效果。",
       "privacy": "文字在瀏覽器中本地產生，不會上傳到 oddkit 的伺服器。",
+      "byFormatTitle": "依語言產生佔位文字",
+      "byFormat": [
+        {
+          "id": "lorem-ipsum-english",
+          "title": "英文 Lorem Ipsum",
+          "description": "產生經典的 Lorem Ipsum 風格英文佔位文字，用於版面配置與排版預覽。"
+        },
+        {
+          "id": "korean-placeholder-text",
+          "title": "韓語佔位文字",
+          "description": "產生韓語填充文字，以任意字元數預覽韓文在版面中的顯示效果。"
+        },
+        {
+          "id": "japanese-placeholder-text",
+          "title": "日語佔位文字",
+          "description": "產生日語填充文字，預覽平假名與片假名混排在設計中的顯示效果。"
+        },
+        {
+          "id": "chinese-simplified-placeholder-text",
+          "title": "簡體中文佔位文字",
+          "description": "產生簡體中文填充文字，預覽字元密度與換行效果。"
+        },
+        {
+          "id": "chinese-traditional-placeholder-text",
+          "title": "繁體中文佔位文字",
+          "description": "產生繁體中文填充文字，預覽字元密度與換行效果。"
+        },
+        {
+          "id": "spanish-placeholder-text",
+          "title": "西班牙語佔位文字",
+          "description": "產生帶重音符號的西班牙語填充文字，用於版面配置與排版預覽。"
+        }
+      ],
       "useCasesTitle": "常見用途",
       "useCases": [
         "為設計原型填入逼真的佔位文案",
@@ -817,7 +1041,7 @@
     },
     "meta": {
       "title": "佔位文字產生器 - oddkit",
-      "description": "在瀏覽器中依指定字元數產生多種語言的佔位文字，無需上傳到伺服器。",
+      "description": "在瀏覽器中產生用於原型、線框圖與版面配置測試的佔位文字。指定所需的語言與精確字元數後，即可立即查看並複製結果。文字產生在瀏覽器本地完成，不會上傳到伺服器。",
       "keywords": [
         "lorem ipsum 產生器",
         "佔位文字產生器",
@@ -935,6 +1159,7 @@
     "breadcrumb": {
       "root": "~/oddkit/tools"
     },
+    "relatedTools": "相關工具",
     "footer": "oddkit - 奇怪但實用的工具箱",
     "copyright": "© {year} {name}. All rights reserved.",
     "contact": "聯絡我們",
