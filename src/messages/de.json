@@ -148,7 +148,7 @@
     },
     "meta": {
       "title": "Platzhalterbild-Generator - oddkit",
-      "description": "Erstelle Platzhalterbilder mit einfarbigen Füllungen, Verläufen, Mustern und Text. Lade PNG-, JPG-, WebP-, SVG- oder GIF-Dateien direkt im Browser herunter.",
+      "description": "Erstelle Platzhalterbilder mit Volltonfarben, Verläufen, Mustern und Text direkt in deinem Browser. Lege die genaue Größe und Farben fest, die du brauchst, und speichere das Ergebnis als PNG, JPG, WebP, SVG oder GIF. Alles läuft lokal in deinem Browser, nichts wird auf einen Server hochgeladen.",
       "keywords": [
         "Platzhalterbild-Generator",
         "Dummy-Bild-Generator",
@@ -258,7 +258,7 @@
     },
     "meta": {
       "title": "Bildkompressor - oddkit",
-      "description": "Komprimiere JPG-, PNG- und WebP-Bilder im Browser. Reduziere die Dateigröße, lege eine Zielgröße fest und lade optimierte Bilder herunter, ohne Dateien hochzuladen.",
+      "description": "Komprimiere JPG-, PNG- und WebP-Bilder in deinem Browser, um die Dateigröße zu verringern. Lege eine Zielgröße oder einen Qualitätswert fest und wähle das gewünschte Ausgabeformat. Vergleiche die Größe vor und nach der Komprimierung – alles sicher verarbeitet, ohne etwas auf einen Server hochzuladen.",
       "keywords": [
         "Bildkompressor",
         "Bild komprimieren",
@@ -370,7 +370,7 @@
     },
     "meta": {
       "title": "Bildkonverter - oddkit",
-      "description": "Konvertiere JPG-, PNG- und WebP-Bilder direkt im Browser. Wähle Ausgabeformat und Qualität und lade die konvertierte Datei herunter.",
+      "description": "Konvertiere JPG-, PNG- und WebP-Bilder direkt in deinem Browser. Wähle das gewünschte Ausgabeformat und die Qualität und sieh dir das Ergebnis sofort in der Vorschau an. Dateien werden lokal in deinem Browser verarbeitet statt auf einen Server hochgeladen, das macht es schnell und sicher.",
       "keywords": [
         "Bildkonverter",
         "Bild konvertieren",
@@ -471,7 +471,7 @@
     },
     "meta": {
       "title": "Bildgrößenänderung - oddkit",
-      "description": "Ändere die Größe von JPG-, PNG- und WebP-Bildern im Browser. Lege Breite, Höhe, Prozent, Seitenverhältnis und Ausgabeformat fest, ohne Dateien hochzuladen.",
+      "description": "Passe Breite und Höhe von JPG-, PNG- und WebP-Bildern frei in deinem Browser an. Behalte das Seitenverhältnis bei oder skaliere prozentual, und wähle das gewünschte Ausgabeformat. Alles wird lokal verarbeitet, sodass nichts auf einen Server hochgeladen wird.",
       "keywords": [
         "Bildgröße ändern",
         "Bild verkleinern",
@@ -571,7 +571,7 @@
     },
     "meta": {
       "title": "Farbkonverter - oddkit",
-      "description": "Konvertiere Farben zwischen HEX, RGB, HSL und OKLCH im Browser. Unterstützt Alphawerte, Live-Vorschau und Kopieren mit einem Klick.",
+      "description": "Wandle HEX-, RGB-, HSL- und OKLCH-Farbwerte direkt in deinem Browser ineinander um. Gib einen Wert inklusive Alpha-Transparenz ein, und alle Formate werden gemeinsam in Echtzeit aktualisiert. Kopiere jeden umgewandelten Wert mit einem Klick und verwende ihn direkt in deinem CSS.",
       "keywords": [
         "Farbkonverter",
         "hex zu rgb",
@@ -679,7 +679,7 @@
     },
     "meta": {
       "title": "Encoder · Decoder - oddkit",
-      "description": "Codiere und decodiere Text mit URL-Encoding, Base64 und HTML-Entitäten direkt im Browser. Kopiere das Ergebnis mit einem Klick.",
+      "description": "Codiere oder decodiere Text mit URL-Encoding, Base64 oder HTML-Entitäten direkt in deinem Browser. Wechsle den Modus, und das Ergebnis wird sofort aktualisiert – bereit zum Kopieren mit einem Klick. Deine Eingabe wird nie an einen Server gesendet und vollständig in deinem Browser verarbeitet.",
       "keywords": [
         "URL-Encoder",
         "URL-Decoder",
@@ -771,7 +771,7 @@
     },
     "meta": {
       "title": "JSON-Formatierer & Validator - oddkit",
-      "description": "Formatiere, minimiere und validiere JSON im Browser. Sorge für saubere Einrückung, komprimiere die Ausgabe und finde Syntaxfehler mit Zeilen- und Spaltenangaben. Nichts wird auf einen Server hochgeladen.",
+      "description": "Räume JSON auf und validiere es direkt in deinem Browser. Formatiere es mit einheitlicher Einrückung für bessere Lesbarkeit oder komprimiere es auf eine Zeile, und erhalte bei Syntaxfehlern die genaue Zeile und Spalte. Eingefügtes JSON wird nie zu einem Server hochgeladen und vollständig in deinem Browser verarbeitet.",
       "keywords": [
         "JSON-Formatierer",
         "JSON-Validator",
@@ -889,7 +889,7 @@
     },
     "meta": {
       "title": "Zeitstempel-Konverter - oddkit",
-      "description": "Wandle Unix-Zeitstempel im Browser in lesbare Daten um und zurück. Unterstützt Sekunden und Millisekunden, Ortszeit, UTC und Zeitzonenvergleich.",
+      "description": "Wandle Unix-Zeitstempel in lesbare Daten um, und Daten zurück in Zeitstempel, direkt in deinem Browser. Sekunden und Millisekunden werden automatisch erkannt, und du kannst Ortszeit, UTC und jede beliebige Zeitzone nebeneinander vergleichen. Jede Umwandlung wird lokal in deinem Browser verarbeitet.",
       "keywords": [
         "Zeitstempel-Konverter",
         "Unix-Zeitstempel",
@@ -965,7 +965,7 @@
     },
     "meta": {
       "title": "Zeichenzähler - oddkit",
-      "description": "Zähle die Zeichen deines Textes im Browser, mit und ohne Leerzeichen. Nichts wird auf einen Server hochgeladen.",
+      "description": "Prüfe die Zeichenanzahl von Aufsätzen, Social-Media-Posts, Formularfeldern und mehr in Echtzeit, direkt in deinem Browser. Sieh die Zählung mit und ohne Leerzeichen nebeneinander, und mehrbytige Zeichen wie Emojis werden korrekt gezählt. Eingegebener Text wird nie auf einen Server hochgeladen.",
       "keywords": [
         "Zeichenzähler",
         "Textlänge prüfen",
@@ -1056,7 +1056,7 @@
     },
     "meta": {
       "title": "Platzhaltertext-Generator - oddkit",
-      "description": "Erzeuge Platzhaltertext in mehreren Sprachen mit exakter Zeichenanzahl, direkt im Browser. Nichts wird auf einen Server hochgeladen.",
+      "description": "Erzeuge Platzhaltertext für Mockups, Wireframes und Layouttests direkt in deinem Browser. Wähle die Sprache und die exakte Zeichenanzahl, die du brauchst, und sieh dir das Ergebnis sofort an oder kopiere es. Die Texterzeugung wird lokal in deinem Browser verarbeitet und nie auf einen Server hochgeladen.",
       "keywords": [
         "Lorem-Ipsum-Generator",
         "Platzhaltertext-Generator",

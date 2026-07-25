@@ -148,7 +148,7 @@
     },
     "meta": {
       "title": "Gerador de Imagem Fictícia - oddkit",
-      "description": "Crie imagens de espaço reservado com cores sólidas, gradientes, padrões e texto. Baixe arquivos PNG, JPG, WebP, SVG ou GIF no navegador.",
+      "description": "Crie imagens de espaço reservado com cores sólidas, gradientes, padrões e texto direto no seu navegador. Defina o tamanho e as cores exatas que precisar e salve o resultado em PNG, JPG, WebP, SVG ou GIF. Tudo é processado localmente no navegador e nada é enviado a um servidor.",
       "keywords": [
         "gerador de imagem fictícia",
         "gerador de imagem placeholder",
@@ -258,7 +258,7 @@
     },
     "meta": {
       "title": "Compressor de Imagem - oddkit",
-      "description": "Comprima imagens JPG, PNG e WebP no navegador. Reduza o tamanho do arquivo, defina um tamanho desejado e baixe imagens otimizadas sem enviar arquivos.",
+      "description": "Comprima imagens JPG, PNG e WebP no navegador para reduzir o tamanho do arquivo. Defina um tamanho de destino ou valor de qualidade e escolha o formato de saída desejado. Compare o tamanho antes e depois da compressão, tudo processado com segurança sem enviar nada a um servidor.",
       "keywords": [
         "compressor de imagem",
         "comprimir imagem",
@@ -370,7 +370,7 @@
     },
     "meta": {
       "title": "Conversor de Imagem - oddkit",
-      "description": "Converta imagens JPG, PNG e WebP diretamente no navegador. Escolha o formato de saída e a qualidade, depois baixe o arquivo convertido.",
+      "description": "Converta imagens JPG, PNG e WebP direto no seu navegador. Escolha o formato de saída e a qualidade desejados e veja o resultado convertido instantaneamente. Os arquivos são processados localmente no navegador em vez de enviados a um servidor, o que torna o processo rápido e seguro.",
       "keywords": [
         "conversor de imagem",
         "converter imagem",
@@ -471,7 +471,7 @@
     },
     "meta": {
       "title": "Redimensionador de Imagem - oddkit",
-      "description": "Redimensione imagens JPG, PNG e WebP no navegador. Defina largura, altura, porcentagem, proporção e formato de saída sem enviar arquivos.",
+      "description": "Ajuste livremente a largura e a altura de imagens JPG, PNG e WebP no seu navegador. Mantenha a proporção travada ou redimensione por porcentagem, e escolha o formato de saída desejado. Tudo é processado localmente, então nada é enviado a um servidor.",
       "keywords": [
         "redimensionador de imagem",
         "redimensionar imagem",
@@ -571,7 +571,7 @@
     },
     "meta": {
       "title": "Conversor de Cores - oddkit",
-      "description": "Converta cores entre HEX, RGB, HSL e OKLCH no navegador. Suporta valores de alfa, pré-visualização ao vivo e cópia com um clique.",
+      "description": "Converta entre valores de cor HEX, RGB, HSL e OKLCH direto no seu navegador. Digite um valor com transparência alfa incluída e todos os formatos são atualizados juntos em tempo real. Copie qualquer valor convertido com um clique e use direto no seu CSS.",
       "keywords": [
         "conversor de cores",
         "hex para rgb",
@@ -679,7 +679,7 @@
     },
     "meta": {
       "title": "Codificador · Decodificador - oddkit",
-      "description": "Codifique e decodifique texto com codificação de URL, Base64 e entidades HTML diretamente no navegador. Copie o resultado com um clique.",
+      "description": "Codifique ou decodifique texto usando codificação de URL, Base64 ou entidades HTML direto no seu navegador. Alterne o modo e o resultado é atualizado instantaneamente, pronto para copiar com um clique. Seu texto nunca é enviado a um servidor e é processado inteiramente no navegador.",
       "keywords": [
         "codificador de url",
         "decodificador de url",
@@ -771,7 +771,7 @@
     },
     "meta": {
       "title": "Formatador & Validador de JSON - oddkit",
-      "description": "Formate, minifique e valide JSON no navegador. Deixe a indentação bonita, compacte a saída e encontre erros de sintaxe com detalhes de linha e coluna. Nada é enviado a um servidor.",
+      "description": "Organize e valide JSON direto no seu navegador. Formate com indentação consistente para facilitar a leitura ou compacte em uma única linha, e veja a linha e coluna exatas de qualquer erro de sintaxe. O JSON que você cola nunca é enviado a um servidor e é processado inteiramente no navegador.",
       "keywords": [
         "formatador de json",
         "validador de json",
@@ -889,7 +889,7 @@
     },
     "meta": {
       "title": "Conversor de Timestamp - oddkit",
-      "description": "Converta timestamps Unix em datas legíveis e vice-versa no navegador. Suporta segundos e milissegundos, horário local, UTC e comparação de fuso horário.",
+      "description": "Converta timestamps Unix em datas legíveis, e datas de volta em timestamps, direto no seu navegador. Segundos e milissegundos são detectados automaticamente, e você pode comparar horário local, UTC e qualquer fuso horário lado a lado. Cada conversão é processada localmente no seu navegador.",
       "keywords": [
         "conversor de timestamp",
         "timestamp unix",
@@ -965,7 +965,7 @@
     },
     "meta": {
       "title": "Contador de Caracteres - oddkit",
-      "description": "Conte os caracteres do seu texto no navegador, com espaços incluídos e excluídos. Nada é enviado a um servidor.",
+      "description": "Confira a contagem de caracteres de textos, posts de redes sociais, campos de formulário e mais em tempo real, direto no seu navegador. Veja a contagem com e sem espaços lado a lado, e caracteres multibyte como emojis são contados com precisão. O texto que você digita nunca é enviado a um servidor.",
       "keywords": [
         "contador de caracteres",
         "verificador de tamanho de texto",
@@ -1056,7 +1056,7 @@
     },
     "meta": {
       "title": "Gerador de Texto Fictício - oddkit",
-      "description": "Gere texto fictício de preenchimento em vários idiomas com uma contagem exata de caracteres, diretamente no navegador. Nada é enviado a um servidor.",
+      "description": "Gere texto fictício de preenchimento para mockups, wireframes e testes de layout direto no seu navegador. Escolha o idioma e a contagem exata de caracteres necessária, veja e copie o resultado instantaneamente. A geração de texto é processada localmente no navegador e nunca é enviada a um servidor.",
       "keywords": [
         "gerador de lorem ipsum",
         "gerador de texto fictício",

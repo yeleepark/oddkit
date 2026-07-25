@@ -148,7 +148,7 @@
     },
     "meta": {
       "title": "Dummy Image Generator - oddkit",
-      "description": "Create placeholder images with solid colors, gradients, patterns, and text. Download PNG, JPG, WebP, SVG, or GIF files in your browser.",
+      "description": "Create placeholder images with solid colors, gradients, patterns, and text right in your browser. Set the exact size and colors you need, then save the result as PNG, JPG, WebP, SVG, or GIF. Everything runs locally in your browser and nothing is uploaded to a server.",
       "keywords": [
         "dummy image generator",
         "placeholder image generator",
@@ -258,7 +258,7 @@
     },
     "meta": {
       "title": "Image Compressor - oddkit",
-      "description": "Compress JPG, PNG, and WebP images in your browser. Reduce file size, set a target size, and download optimized images without uploading files.",
+      "description": "Compress JPG, PNG, and WebP images in your browser to shrink file size. Set a target file size or quality value and choose the output format you want. Compare the size before and after compression, all processed safely without uploading to a server.",
       "keywords": [
         "image compressor",
         "compress image",
@@ -370,7 +370,7 @@
     },
     "meta": {
       "title": "Image Converter - oddkit",
-      "description": "Convert JPG, PNG, and WebP images directly in your browser. Choose output format and quality, then download the converted file.",
+      "description": "Convert JPG, PNG, and WebP images right in your browser. Choose the output format and quality you want and preview the converted result instantly. Files are processed locally in your browser instead of being uploaded to a server, so it's fast and safe.",
       "keywords": [
         "image converter",
         "convert image",
@@ -471,7 +471,7 @@
     },
     "meta": {
       "title": "Image Resizer - oddkit",
-      "description": "Resize JPG, PNG, and WebP images in your browser. Set width, height, percentage, aspect ratio, and output format without uploading files.",
+      "description": "Freely adjust the width and height of JPG, PNG, and WebP images in your browser. Keep the aspect ratio locked or resize by percentage, and choose the output format you want. Everything is processed locally, so nothing is uploaded to a server.",
       "keywords": [
         "image resizer",
         "resize image",
@@ -571,7 +571,7 @@
     },
     "meta": {
       "title": "Color Converter - oddkit",
-      "description": "Convert colors between HEX, RGB, HSL, and OKLCH in your browser. Supports alpha values, live preview, and one-click copy.",
+      "description": "Convert between HEX, RGB, HSL, and OKLCH color values right in your browser. Enter a value with alpha transparency included and every format updates together in real time. Copy any converted value with a single click and use it directly in your CSS.",
       "keywords": [
         "color converter",
         "hex to rgb",
@@ -679,7 +679,7 @@
     },
     "meta": {
       "title": "Encoder · Decoder - oddkit",
-      "description": "Encode and decode text with URL encoding, Base64, and HTML entities directly in your browser. Copy the result with one click.",
+      "description": "Encode or decode text using URL encoding, Base64, or HTML entities right in your browser. Switch modes and the result updates instantly, ready to copy with a single click. Your input is never sent to a server and is processed entirely in your browser.",
       "keywords": [
         "url encoder",
         "url decoder",
@@ -771,7 +771,7 @@
     },
     "meta": {
       "title": "JSON Formatter & Validator - oddkit",
-      "description": "Format, minify, and validate JSON in your browser. Prettify indentation, compact output, and find syntax errors with line and column details. Nothing is uploaded to a server.",
+      "description": "Clean up and validate JSON right in your browser. Format it with consistent indentation for readability or compact it into a single line, and get the exact line and column of any syntax error. JSON you paste is never uploaded to a server and is processed entirely in your browser.",
       "keywords": [
         "json formatter",
         "json validator",
@@ -889,7 +889,7 @@
     },
     "meta": {
       "title": "Timestamp Converter - oddkit",
-      "description": "Convert Unix timestamps to readable dates and back in your browser. Supports seconds and milliseconds, local time, UTC, and time zone comparison.",
+      "description": "Convert Unix timestamps into human-readable dates, and dates back into timestamps, right in your browser. Seconds and milliseconds are detected automatically, and you can compare local time, UTC, and any time zone side by side. Every conversion is processed locally in your browser.",
       "keywords": [
         "timestamp converter",
         "unix timestamp",
@@ -965,7 +965,7 @@
     },
     "meta": {
       "title": "Character Counter - oddkit",
-      "description": "Count characters in your text in your browser, with spaces included and excluded. Nothing is uploaded to a server.",
+      "description": "Check the character count of essays, social posts, form fields, and more in real time, right in your browser. See the count with and without spaces side by side, and multi-byte characters like emoji are counted accurately. Text you enter is never uploaded to a server.",
       "keywords": [
         "character counter",
         "text length checker",
@@ -1056,7 +1056,7 @@
     },
     "meta": {
       "title": "Dummy Text Generator - oddkit",
-      "description": "Generate dummy placeholder text in multiple languages with an exact character count, directly in your browser. Nothing is uploaded to a server.",
+      "description": "Generate dummy text for mockups, wireframes, and layout tests right in your browser. Choose the language and the exact character count you need, then view and copy the result instantly. Text generation is processed locally in your browser and is never uploaded to a server.",
       "keywords": [
         "lorem ipsum generator",
         "dummy text generator",
