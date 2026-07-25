@@ -502,9 +502,6 @@
       "copy": "コピー",
       "copied": "コピーしました"
     },
-    "preview": {
-      "alt": "カラープレビューのスウォッチ"
-    },
     "errors": {
       "invalid": "有効なHEX、RGB、HSL、OKLCHの色を入力してください。"
     },

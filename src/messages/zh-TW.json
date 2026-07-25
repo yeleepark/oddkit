@@ -487,9 +487,6 @@
       "copy": "複製",
       "copied": "已複製"
     },
-    "preview": {
-      "alt": "顏色預覽色板"
-    },
     "errors": {
       "invalid": "請輸入有效的 HEX、RGB、HSL 或 OKLCH 顏色值。"
     },

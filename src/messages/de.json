@@ -502,9 +502,6 @@
       "copy": "Kopieren",
       "copied": "Kopiert"
     },
-    "preview": {
-      "alt": "Farbvorschau-Muster"
-    },
     "errors": {
       "invalid": "Gib eine gültige HEX-, RGB-, HSL- oder OKLCH-Farbe ein."
     },

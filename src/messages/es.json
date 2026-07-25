@@ -502,9 +502,6 @@
       "copy": "Copiar",
       "copied": "Copiado"
     },
-    "preview": {
-      "alt": "Muestra de vista previa del color"
-    },
     "errors": {
       "invalid": "Introduce un color HEX, RGB, HSL u OKLCH válido."
     },

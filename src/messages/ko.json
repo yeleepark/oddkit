@@ -502,9 +502,6 @@
       "copy": "복사",
       "copied": "복사됨"
     },
-    "preview": {
-      "alt": "색상 미리보기 견본"
-    },
     "errors": {
       "invalid": "올바른 HEX, RGB, HSL, OKLCH 색상 값을 입력하세요."
     },

@@ -502,9 +502,6 @@
       "copy": "Copiar",
       "copied": "Copiado"
     },
-    "preview": {
-      "alt": "Amostra de pré-visualização de cor"
-    },
     "errors": {
       "invalid": "Digite uma cor válida em HEX, RGB, HSL ou OKLCH."
     },
