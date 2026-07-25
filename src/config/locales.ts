@@ -1,12 +1,12 @@
 export const LOCALE_OPTIONS = [
   { code: 'ko', label: '한국어' },
-  { code: 'en', label: 'EN' },
+  { code: 'en', label: 'English' },
   { code: 'ja', label: '日本語' },
   { code: 'zh-CN', label: '简体中文' },
   { code: 'zh-TW', label: '繁體中文' },
-  { code: 'es', label: 'ES' },
-  { code: 'pt-BR', label: 'PT-BR' },
-  { code: 'de', label: 'DE' },
+  { code: 'es', label: 'Español' },
+  { code: 'pt-BR', label: 'Português (BR)' },
+  { code: 'de', label: 'Deutsch' },
 ] as const
 
 export const DEFAULT_LOCALE = 'en'
