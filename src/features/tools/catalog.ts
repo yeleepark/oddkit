@@ -9,7 +9,7 @@ export const TOOL_CATALOG = [
     id: 'dummy-image',
     num: '01',
     tag: '#image · #placeholder',
-    category: 'image',
+    categories: ['image'],
     href: '/tools/dummy-image',
     titleKey: 'dummyImage.title',
     descriptionKey: 'dummyImage.description',
@@ -20,7 +20,7 @@ export const TOOL_CATALOG = [
     id: 'image-converter',
     num: '02',
     tag: '#image · #convert',
-    category: 'image',
+    categories: ['image'],
     href: '/tools/image-converter',
     titleKey: 'imageConverter.title',
     descriptionKey: 'imageConverter.description',
@@ -31,7 +31,7 @@ export const TOOL_CATALOG = [
     id: 'image-compressor',
     num: '03',
     tag: '#image · #optimize',
-    category: 'image',
+    categories: ['image'],
     href: '/tools/image-compressor',
     titleKey: 'imageCompressor.title',
     descriptionKey: 'imageCompressor.description',
@@ -42,7 +42,7 @@ export const TOOL_CATALOG = [
     id: 'image-resizer',
     num: '04',
     tag: '#image · #resize',
-    category: 'image',
+    categories: ['image'],
     href: '/tools/image-resizer',
     titleKey: 'imageResizer.title',
     descriptionKey: 'imageResizer.description',
@@ -53,7 +53,7 @@ export const TOOL_CATALOG = [
     id: 'color-converter',
     num: '05',
     tag: '#color · #convert',
-    category: 'color',
+    categories: ['color'],
     href: '/tools/color-converter',
     titleKey: 'colorConverter.title',
     descriptionKey: 'colorConverter.description',
@@ -64,7 +64,7 @@ export const TOOL_CATALOG = [
     id: 'encoder-decoder',
     num: '06',
     tag: '#text · #encode',
-    category: 'text',
+    categories: ['text', 'dev'],
     href: '/tools/encoder-decoder',
     titleKey: 'encoderDecoder.title',
     descriptionKey: 'encoderDecoder.description',
@@ -75,7 +75,7 @@ export const TOOL_CATALOG = [
     id: 'json-formatter',
     num: '07',
     tag: '#dev · #json',
-    category: 'dev',
+    categories: ['dev'],
     href: '/tools/json-formatter',
     titleKey: 'jsonFormatter.title',
     descriptionKey: 'jsonFormatter.description',
@@ -86,7 +86,7 @@ export const TOOL_CATALOG = [
     id: 'timestamp-converter',
     num: '08',
     tag: '#dev · #time',
-    category: 'dev',
+    categories: ['dev'],
     href: '/tools/timestamp-converter',
     titleKey: 'timestampConverter.title',
     descriptionKey: 'timestampConverter.description',
@@ -97,7 +97,7 @@ export const TOOL_CATALOG = [
     id: 'character-counter',
     num: '09',
     tag: '#text · #count',
-    category: 'text',
+    categories: ['text', 'dev'],
     href: '/tools/character-counter',
     titleKey: 'characterCounter.title',
     descriptionKey: 'characterCounter.description',
@@ -108,7 +108,7 @@ export const TOOL_CATALOG = [
     id: 'dummy-text',
     num: '10',
     tag: '#text · #placeholder',
-    category: 'text',
+    categories: ['text', 'dev'],
     href: '/tools/dummy-text',
     titleKey: 'dummyText.title',
     descriptionKey: 'dummyText.description',
@@ -129,7 +129,9 @@ export function getRelatedTools(toolId: string, limit = 3): ToolCatalogItem[] {
 
   if (!current) return candidates.slice(0, limit)
 
-  const sameCategory = candidates.filter((tool) => tool.category === current.category)
-  const otherCategory = candidates.filter((tool) => tool.category !== current.category)
+  const sharesCategory = (tool: ToolCatalogItem) =>
+    tool.categories.some((category) => (current.categories as readonly string[]).includes(category))
+  const sameCategory = candidates.filter(sharesCategory)
+  const otherCategory = candidates.filter((tool) => !sharesCategory(tool))
   return [...sameCategory, ...otherCategory].slice(0, limit)
 }

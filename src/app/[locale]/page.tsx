@@ -76,7 +76,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     id: tool.id,
     num: tool.num,
     tag: tool.tag,
-    category: tool.category,
+    categories: tool.categories,
     href: tool.href,
     title: t(tool.titleKey),
     description: homeT(tool.homeDescriptionKey),
