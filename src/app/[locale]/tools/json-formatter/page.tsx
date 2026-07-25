@@ -158,9 +158,7 @@ export default async function JsonFormatterPage({
               </div>
             </div>
             <div className="mt-10">
-              <h2 className="text-base font-semibold text-text-main">
-                {t('seo.byFormatTitle')}
-              </h2>
+              <h2 className="text-base font-semibold text-text-main">{t('seo.byFormatTitle')}</h2>
               <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {byFormat.map((item) => (
                   <div key={item.id} id={item.id} className="scroll-mt-24">

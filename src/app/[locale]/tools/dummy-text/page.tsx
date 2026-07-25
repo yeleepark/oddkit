@@ -61,11 +61,7 @@ export async function generateMetadata({
   }
 }
 
-export default async function DummyTextPage({
-  params,
-}: {
-  params: Promise<{ locale: string }>
-}) {
+export default async function DummyTextPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = (await params) as { locale: AppLocale }
   const t = await getTranslations({ locale, namespace: 'dummyText' })
   const rootT = await getTranslations({ locale })
@@ -158,9 +154,7 @@ export default async function DummyTextPage({
               </div>
             </div>
             <div className="mt-10">
-              <h2 className="text-base font-semibold text-text-main">
-                {t('seo.byFormatTitle')}
-              </h2>
+              <h2 className="text-base font-semibold text-text-main">{t('seo.byFormatTitle')}</h2>
               <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {byFormat.map((item) => (
                   <div key={item.id} id={item.id} className="scroll-mt-24">
