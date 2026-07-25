@@ -514,6 +514,39 @@
       "privacy": "色の変換はブラウザ内でローカルに処理されます。色の値がoddkitのサーバーにアップロードされることはありません。",
       "formatsTitle": "対応フォーマット",
       "formats": "HEX(3/4/6/8桁)、rgb()/rgba()、hsl()/hsla()、oklch()の入力をアルファ値とともに読み取り、4つの形式すべてで出力します。",
+      "conversionsTitle": "よく使う変換",
+      "conversions": [
+        {
+          "id": "hex-to-rgb",
+          "title": "HEX → RGB",
+          "description": "CSSやCanvas、RGBチャンネルを必要とするデザインツールのために、HEXカラーコードをrgb()に変換します。"
+        },
+        {
+          "id": "rgb-to-hex",
+          "title": "RGB → HEX",
+          "description": "デザインの受け渡しやCSSへの直接記述のために、rgb()やrgba()の値をHEXコードに変換します。"
+        },
+        {
+          "id": "hex-to-hsl",
+          "title": "HEX → HSL",
+          "description": "色相・彩度・明度を個別に調整するために、HEXをhsl()に変換します。"
+        },
+        {
+          "id": "rgb-to-hsl",
+          "title": "RGB → HSL",
+          "description": "色相を変えずに明度や彩度だけを調整したいときに、rgb()をhsl()に変換します。"
+        },
+        {
+          "id": "hex-to-oklch",
+          "title": "HEX → OKLCH",
+          "description": "最新のCSSで知覚的に均一な色調整を行うために、HEXをoklch()に変換します。"
+        },
+        {
+          "id": "hsl-to-oklch",
+          "title": "HSL → OKLCH",
+          "description": "従来の色空間から広色域で知覚的に均一な色空間へ移行するために、hsl()をoklch()に変換します。"
+        }
+      ],
       "useCasesTitle": "主な用途",
       "useCases": [
         "デザインツールの色をCSS用の値に変換",
@@ -589,6 +622,39 @@
       "privacy": "テキストはブラウザ内でローカルにエンコード・デコードされます。入力内容はoddkitにアップロードされません。",
       "modesTitle": "対応モード",
       "modes": "URLエンコード、Base64、HTMLエンティティエンコードの双方向変換に対応しています。",
+      "conversionsTitle": "よく使う変換",
+      "conversions": [
+        {
+          "id": "url-encode",
+          "title": "URLエンコード",
+          "description": "URLやクエリパラメータで安全に使えるように、文字列内の特殊文字やスペースをパーセントエンコードします。"
+        },
+        {
+          "id": "url-decode",
+          "title": "URLデコード",
+          "description": "パーセントエンコードされたURLやクエリ文字列を読みやすいテキストに戻します。"
+        },
+        {
+          "id": "base64-encode",
+          "title": "Base64エンコード",
+          "description": "JSON、データURI、認証ヘッダーなどに埋め込むために、プレーンテキストをBase64にエンコードします。"
+        },
+        {
+          "id": "base64-decode",
+          "title": "Base64デコード",
+          "description": "Base64文字列を読みやすいプレーンテキストにデコードします。"
+        },
+        {
+          "id": "html-encode",
+          "title": "HTMLエンティティエンコード",
+          "description": "マークアップ内で安全に表示されるように、<、>、&のような文字をHTMLエンティティにエスケープします。"
+        },
+        {
+          "id": "html-decode",
+          "title": "HTMLエンティティデコード",
+          "description": "&amp;や&lt;のようなHTMLエンティティを元の文字に戻します。"
+        }
+      ],
       "useCasesTitle": "主な用途",
       "useCases": [
         "URLやAPIリクエスト用のクエリ文字列を準備",
@@ -663,6 +729,24 @@
       "overviewTitle": "ブラウザで使えるJSONフォーマッター",
       "overview": "APIレスポンス、設定ファイル、ログを一貫したインデントで整形したり、保存や転送のために1行に圧縮できます。解析はブラウザ標準のJSONエンジンを使ってローカルで行われます。",
       "privacy": "貼り付けたJSONはブラウザ内でローカルに処理されます。oddkitのサーバーにアップロードされることはありません。",
+      "byFormatTitle": "主な機能",
+      "byFormat": [
+        {
+          "id": "json-validator",
+          "title": "JSONバリデーター",
+          "description": "JSON文字列が有効かどうかを確認し、構文エラーがあれば正確な行と列を表示します。"
+        },
+        {
+          "id": "json-beautifier",
+          "title": "JSONビューティファイア",
+          "description": "圧縮または1行になったJSONを一貫したインデントで整形し、読みやすくします。"
+        },
+        {
+          "id": "json-minifier",
+          "title": "JSONミニファイア",
+          "description": "余分な空白を取り除いてJSONを1行に圧縮し、ペイロードと保存容量を小さくします。"
+        }
+      ],
       "useCasesTitle": "主な用途",
       "useCases": [
         "デバッグ用にAPIレスポンスを整形",
@@ -761,6 +845,29 @@
       "overviewTitle": "ブラウザで動くタイムスタンプ変換ツール",
       "overview": "ログ、APIレスポンス、スケジュールジョブ、分析データを確認するときに、Unixタイムスタンプを読みやすい日付に、日付を再びタイムスタンプに変換します。",
       "privacy": "タイムスタンプと日付はブラウザ内でローカルに変換されます。入力内容がoddkitにアップロードされることはありません。",
+      "conversionsTitle": "よく使う変換",
+      "conversions": [
+        {
+          "id": "unix-to-date",
+          "title": "Unixタイムスタンプ → 日付",
+          "description": "秒またはミリ秒のUnixタイムスタンプを、単位を自動判定して読みやすい日付と時刻に変換します。"
+        },
+        {
+          "id": "date-to-unix",
+          "title": "日付 → Unixタイムスタンプ",
+          "description": "cronジョブ、API、データベースクエリで使う日付と時刻をUnixタイムスタンプに変換します。"
+        },
+        {
+          "id": "seconds-to-milliseconds",
+          "title": "秒 → ミリ秒",
+          "description": "Unixタイムスタンプを秒とミリ秒の間で変換したり、自動判定の代わりに単位を手動指定したりできます。"
+        },
+        {
+          "id": "timestamp-to-utc",
+          "title": "タイムスタンプ → UTC",
+          "description": "Unixタイムスタンプやローカル日付をUTCに変換し、ログやAPIでのタイムゾーンの混乱をなくします。"
+        }
+      ],
       "useCasesTitle": "よくある使い方",
       "useCases": [
         "ログやAPIレスポンス内のUnixタイムスタンプがどの時刻かを確認する",
@@ -816,6 +923,24 @@
       "overviewTitle": "ブラウザベースの文字数カウンター",
       "overview": "エッセイ、SNS投稿、メタディスクリプション、フォーム入力などで、入力しながら文字数を確認できます。カウントはブラウザ上でローカルに即座に計算され、スペースを除いた文字数も同時に表示します。",
       "privacy": "入力または貼り付けたテキストはブラウザ上でローカルに処理されます。oddkitのサーバーにアップロードされることはありません。",
+      "byFormatTitle": "カウントモード",
+      "byFormat": [
+        {
+          "id": "count-with-spaces",
+          "title": "スペースを含めてカウント",
+          "description": "スペース、タブ、改行をすべて含めた合計文字数を確認します。"
+        },
+        {
+          "id": "count-without-spaces",
+          "title": "スペースを除いてカウント",
+          "description": "表示される文字だけを数える制限に合わせて、すべての空白を除いた文字数を確認します。"
+        },
+        {
+          "id": "unicode-emoji-count",
+          "title": "Unicode・絵文字対応カウント",
+          "description": "絵文字やアクセント付き文字もUnicodeコードポイント単位で1文字として正確にカウントします。"
+        }
+      ],
       "useCasesTitle": "主な用途",
       "useCases": [
         "送信前に文字数制限を確認する",
@@ -877,6 +1002,39 @@
       "overviewTitle": "ブラウザで動くダミーテキストジェネレーター",
       "overview": "モックアップ、ワイヤーフレーム、レイアウト検証用にダミーテキストを生成します。言語と必要な文字数を正確に指定して、さまざまな文字体系でテキストがどう表示されるかを確認できます。",
       "privacy": "テキストはブラウザ内でローカルに生成されます。oddkitのサーバーにアップロードされることはありません。",
+      "byFormatTitle": "言語別ダミーテキスト",
+      "byFormat": [
+        {
+          "id": "lorem-ipsum-english",
+          "title": "英語のロレム・イプサム",
+          "description": "レイアウトやタイポグラフィのプレビュー用に、定番のロレム・イプサム調の英語テキストを生成します。"
+        },
+        {
+          "id": "korean-placeholder-text",
+          "title": "韓国語のダミーテキスト",
+          "description": "ハングルがレイアウトでどのように表示されるかを、任意の文字数でプレビューできる韓国語のダミーテキストを生成します。"
+        },
+        {
+          "id": "japanese-placeholder-text",
+          "title": "日本語のダミーテキスト",
+          "description": "デザイン内でひらがなとカタカナが混在して表示される様子をプレビューできる日本語のダミーテキストを生成します。"
+        },
+        {
+          "id": "chinese-simplified-placeholder-text",
+          "title": "簡体字中国語のダミーテキスト",
+          "description": "文字密度と折り返しをプレビューするための簡体字中国語のダミーテキストを生成します。"
+        },
+        {
+          "id": "chinese-traditional-placeholder-text",
+          "title": "繁体字中国語のダミーテキスト",
+          "description": "文字密度と折り返しをプレビューするための繁体字中国語のダミーテキストを生成します。"
+        },
+        {
+          "id": "spanish-placeholder-text",
+          "title": "スペイン語のダミーテキスト",
+          "description": "レイアウトやタイポグラフィのプレビュー用に、アクセント記号付きのスペイン語ダミーテキストを生成します。"
+        }
+      ],
       "useCasesTitle": "主な使い方",
       "useCases": [
         "デザインモックアップをそれらしいダミーテキストで埋める",
@@ -1023,6 +1181,7 @@
     "breadcrumb": {
       "root": "~/oddkit/tools"
     },
+    "relatedTools": "関連ツール",
     "footer": "oddkit - odd, useful kit",
     "copyright": "© {year} {name}. All rights reserved.",
     "contact": "お問い合わせ",

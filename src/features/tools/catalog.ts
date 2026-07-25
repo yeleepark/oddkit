@@ -118,3 +118,18 @@ export const TOOL_CATALOG = [
 ] as const
 
 export type ToolCatalogItem = (typeof TOOL_CATALOG)[number]
+
+/**
+ * Returns other enabled tools related to the given tool id, preferring tools
+ * in the same category and falling back to catalog order to fill the limit.
+ */
+export function getRelatedTools(toolId: string, limit = 3): ToolCatalogItem[] {
+  const current = TOOL_CATALOG.find((tool) => tool.id === toolId)
+  const candidates = TOOL_CATALOG.filter((tool) => tool.enabled && tool.id !== toolId)
+
+  if (!current) return candidates.slice(0, limit)
+
+  const sameCategory = candidates.filter((tool) => tool.category === current.category)
+  const otherCategory = candidates.filter((tool) => tool.category !== current.category)
+  return [...sameCategory, ...otherCategory].slice(0, limit)
+}

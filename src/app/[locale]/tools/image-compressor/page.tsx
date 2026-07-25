@@ -2,8 +2,10 @@ import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import { SITE_CONFIG } from '@/config/site'
 import { ImageCompressorTool } from '@/features/tools/image-compressor'
+import { getRelatedTools } from '@/features/tools/catalog'
 import { getCanonicalUrl, getDefaultLocaleUrl, getLanguageAlternates } from '@/shared/seo/url'
 import JsonLd from '@/shared/seo/json-ld'
+import RelatedTools from '@/shared/ui/RelatedTools'
 import type { AppLocale } from '@/config/locales'
 import Container from '@/shared/ui/Container'
 
@@ -66,9 +68,16 @@ export default async function ImageCompressorPage({
 }) {
   const { locale } = (await params) as { locale: AppLocale }
   const t = await getTranslations({ locale, namespace: 'imageCompressor' })
+  const rootT = await getTranslations({ locale })
   const useCases = t.raw('seo.useCases') as string[]
   const faq = t.raw('seo.faq') as FaqItem[]
   const byFormat = t.raw('seo.byFormat') as AnchorItem[]
+  const relatedTools = getRelatedTools('image-compressor').map((tool) => ({
+    id: tool.id,
+    href: tool.href,
+    title: rootT(tool.titleKey),
+    description: rootT(tool.homeDescriptionKey),
+  }))
   const pageUrl = getCanonicalUrl(locale, pathname)
   const jsonLd = [
     {
@@ -172,6 +181,7 @@ export default async function ImageCompressorPage({
                 ))}
               </div>
             </div>
+            <RelatedTools title={rootT('common.relatedTools')} tools={relatedTools} />
           </div>
         </section>
       </Container>

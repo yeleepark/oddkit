@@ -514,6 +514,39 @@
       "privacy": "Los colores se convierten localmente en tu navegador. Ningún valor de color se sube a oddkit.",
       "formatsTitle": "Formatos compatibles",
       "formats": "Admite HEX (3/4/6/8 dígitos), rgb()/rgba(), hsl()/hsla() y oklch(), incluidos valores alfa, y genera los cuatro formatos.",
+      "conversionsTitle": "Conversiones comunes",
+      "conversions": [
+        {
+          "id": "hex-to-rgb",
+          "title": "HEX a RGB",
+          "description": "Convierte códigos de color HEX a rgb() para CSS, canvas o herramientas de diseño que esperan canales RGB."
+        },
+        {
+          "id": "rgb-to-hex",
+          "title": "RGB a HEX",
+          "description": "Convierte valores rgb() o rgba() a un código HEX para la entrega de diseño o para escribirlo directamente en CSS."
+        },
+        {
+          "id": "hex-to-hsl",
+          "title": "HEX a HSL",
+          "description": "Convierte HEX a hsl() para ajustar el tono, la saturación y la luminosidad de forma independiente."
+        },
+        {
+          "id": "rgb-to-hsl",
+          "title": "RGB a HSL",
+          "description": "Convierte rgb() a hsl() cuando necesitas ajustar la luminosidad o la saturación sin cambiar el tono."
+        },
+        {
+          "id": "hex-to-oklch",
+          "title": "HEX a OKLCH",
+          "description": "Convierte HEX a oklch() para ajustes de color perceptualmente uniformes en CSS moderno."
+        },
+        {
+          "id": "hsl-to-oklch",
+          "title": "HSL a OKLCH",
+          "description": "Convierte hsl() a oklch() para pasar de un espacio de color antiguo a uno de amplio gama y perceptualmente uniforme."
+        }
+      ],
       "useCasesTitle": "Casos de uso comunes",
       "useCases": [
         "Traducir colores de herramientas de diseño a valores listos para CSS",
@@ -589,6 +622,39 @@
       "privacy": "El texto se codifica y decodifica localmente en tu navegador. Nada de lo que escribes se sube a oddkit.",
       "modesTitle": "Modos disponibles",
       "modes": "Se admiten codificación URL, Base64 y entidades HTML, en ambas direcciones.",
+      "conversionsTitle": "Conversiones comunes",
+      "conversions": [
+        {
+          "id": "url-encode",
+          "title": "Codificar URL",
+          "description": "Codifica en formato porcentual los caracteres especiales y espacios de una cadena para usarla de forma segura en una URL o parámetro de consulta."
+        },
+        {
+          "id": "url-decode",
+          "title": "Decodificar URL",
+          "description": "Decodifica una URL o cadena de consulta con codificación porcentual y la convierte de nuevo en texto legible."
+        },
+        {
+          "id": "base64-encode",
+          "title": "Codificar Base64",
+          "description": "Codifica texto plano en Base64 para incrustarlo en JSON, URIs de datos o encabezados de autorización."
+        },
+        {
+          "id": "base64-decode",
+          "title": "Decodificar Base64",
+          "description": "Decodifica una cadena Base64 y la convierte de nuevo en texto plano legible."
+        },
+        {
+          "id": "html-encode",
+          "title": "Codificar entidades HTML",
+          "description": "Escapa caracteres como <, > y & como entidades HTML para que el texto se muestre de forma segura dentro del markup."
+        },
+        {
+          "id": "html-decode",
+          "title": "Decodificar entidades HTML",
+          "description": "Convierte entidades HTML como &amp; y &lt; de nuevo en sus caracteres originales."
+        }
+      ],
       "useCasesTitle": "Casos de uso comunes",
       "useCases": [
         "Preparar valores de cadenas de consulta para URLs y solicitudes de API",
@@ -663,6 +729,24 @@
       "overviewTitle": "Formateador de JSON en el navegador",
       "overview": "Ordena respuestas de API, archivos de configuración y registros con una indentación consistente, o compáctalos en una sola línea para almacenamiento y transporte. El análisis se ejecuta localmente con el motor JSON nativo de tu navegador.",
       "privacy": "El JSON que pegas se procesa localmente en tu navegador. Nunca se sube a los servidores de oddkit.",
+      "byFormatTitle": "Funciones principales",
+      "byFormat": [
+        {
+          "id": "json-validator",
+          "title": "Validador de JSON",
+          "description": "Comprueba si una cadena JSON es válida, con la línea y columna exactas de cualquier error de sintaxis."
+        },
+        {
+          "id": "json-beautifier",
+          "title": "Formateador de JSON",
+          "description": "Da formato a JSON minificado o de una sola línea con una indentación consistente para que sea fácil de leer."
+        },
+        {
+          "id": "json-minifier",
+          "title": "Minificador de JSON",
+          "description": "Compacta el JSON en una sola línea sin espacios adicionales, para payloads y almacenamiento más pequeños."
+        }
+      ],
       "useCasesTitle": "Casos de uso comunes",
       "useCases": [
         "Dar formato a respuestas de API para depuración",
@@ -761,6 +845,29 @@
       "overviewTitle": "Conversor de marcas de tiempo en el navegador",
       "overview": "Convierte marcas de tiempo Unix en fechas legibles, y fechas de vuelta en marcas de tiempo, al revisar registros, respuestas de API, tareas programadas o datos de analítica.",
       "privacy": "Las marcas de tiempo y fechas se convierten localmente en tu navegador. Nada de lo que introduces se sube a oddkit.",
+      "conversionsTitle": "Conversiones comunes",
+      "conversions": [
+        {
+          "id": "unix-to-date",
+          "title": "Marca de Tiempo Unix a Fecha",
+          "description": "Convierte una marca de tiempo Unix en segundos o milisegundos en una fecha y hora legible, con la unidad detectada automáticamente."
+        },
+        {
+          "id": "date-to-unix",
+          "title": "Fecha a Marca de Tiempo Unix",
+          "description": "Convierte una fecha y hora en una marca de tiempo Unix para tareas cron, APIs o consultas de base de datos."
+        },
+        {
+          "id": "seconds-to-milliseconds",
+          "title": "Segundos a Milisegundos",
+          "description": "Convierte una marca de tiempo Unix entre segundos y milisegundos, o fuerza la unidad manualmente en lugar de usar la detección automática."
+        },
+        {
+          "id": "timestamp-to-utc",
+          "title": "Marca de Tiempo a UTC",
+          "description": "Convierte una marca de tiempo Unix o una fecha local a UTC para eliminar la ambigüedad de zona horaria en registros y APIs."
+        }
+      ],
       "useCasesTitle": "Casos de uso comunes",
       "useCases": [
         "Comprobar qué hora representa una marca de tiempo Unix en un registro o respuesta de API",
@@ -816,6 +923,24 @@
       "overviewTitle": "Contador de caracteres en el navegador",
       "overview": "Cuenta los caracteres de ensayos, publicaciones en redes sociales, meta descripciones y campos de formulario mientras escribes. El recuento se calcula localmente al instante, con un conteo aparte que excluye todos los espacios en blanco.",
       "privacy": "El texto que escribes o pegas se procesa localmente en tu navegador. Nunca se sube a los servidores de oddkit.",
+      "byFormatTitle": "Modos de conteo",
+      "byFormat": [
+        {
+          "id": "count-with-spaces",
+          "title": "Conteo con espacios",
+          "description": "Consulta el recuento total de caracteres, incluyendo cada espacio, tabulación y salto de línea."
+        },
+        {
+          "id": "count-without-spaces",
+          "title": "Conteo sin espacios",
+          "description": "Consulta el recuento de caracteres sin espacios en blanco, para límites que solo cuentan caracteres visibles."
+        },
+        {
+          "id": "unicode-emoji-count",
+          "title": "Conteo compatible con Unicode y emoji",
+          "description": "Cuenta caracteres multibyte como emojis y letras acentuadas como un solo carácter usando puntos de código Unicode."
+        }
+      ],
       "useCasesTitle": "Casos de uso comunes",
       "useCases": [
         "Comprobar la longitud del texto antes de enviarlo",
@@ -877,6 +1002,39 @@
       "overviewTitle": "Generador de texto de relleno en el navegador",
       "overview": "Genera texto de relleno para maquetas, wireframes y pruebas de diseño. Elige un idioma y la cantidad exacta de caracteres que necesites para previsualizar cómo se ve el texto en distintos alfabetos.",
       "privacy": "El texto se genera localmente en tu navegador. Nunca se sube a los servidores de oddkit.",
+      "byFormatTitle": "Texto de relleno por idioma",
+      "byFormat": [
+        {
+          "id": "lorem-ipsum-english",
+          "title": "Lorem Ipsum en inglés",
+          "description": "Genera el clásico texto de relleno estilo Lorem Ipsum en inglés para previsualizar diseño y tipografía."
+        },
+        {
+          "id": "korean-placeholder-text",
+          "title": "Texto de relleno en coreano",
+          "description": "Genera texto de relleno en coreano para previsualizar cómo se muestra el hangul en tu diseño con cualquier cantidad de caracteres."
+        },
+        {
+          "id": "japanese-placeholder-text",
+          "title": "Texto de relleno en japonés",
+          "description": "Genera texto de relleno en japonés para previsualizar la combinación de hiragana y katakana en tu diseño."
+        },
+        {
+          "id": "chinese-simplified-placeholder-text",
+          "title": "Texto de relleno en chino simplificado",
+          "description": "Genera texto de relleno en chino simplificado para previsualizar la densidad de caracteres y el salto de línea."
+        },
+        {
+          "id": "chinese-traditional-placeholder-text",
+          "title": "Texto de relleno en chino tradicional",
+          "description": "Genera texto de relleno en chino tradicional para previsualizar la densidad de caracteres y el salto de línea."
+        },
+        {
+          "id": "spanish-placeholder-text",
+          "title": "Texto de relleno en español",
+          "description": "Genera texto de relleno en español con caracteres acentuados para previsualizar diseño y tipografía."
+        }
+      ],
       "useCasesTitle": "Casos de uso comunes",
       "useCases": [
         "Rellenar maquetas de diseño con texto de relleno realista",
@@ -1023,6 +1181,7 @@
     "breadcrumb": {
       "root": "~/oddkit/tools"
     },
+    "relatedTools": "Herramientas relacionadas",
     "footer": "oddkit - kit raro y útil",
     "copyright": "© {year} {name}. All rights reserved.",
     "contact": "Contacto",

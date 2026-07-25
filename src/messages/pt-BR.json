@@ -514,6 +514,39 @@
       "privacy": "As cores são convertidas localmente no navegador. Nenhum valor de cor é enviado ao oddkit.",
       "formatsTitle": "Formatos suportados",
       "formats": "Lê HEX (3/4/6/8 dígitos), rgb()/rgba(), hsl()/hsla() e oklch(), incluindo valores de alfa, e gera todos os quatro formatos.",
+      "conversionsTitle": "Conversões comuns",
+      "conversions": [
+        {
+          "id": "hex-to-rgb",
+          "title": "HEX para RGB",
+          "description": "Converta códigos de cor HEX para rgb(), para CSS, canvas ou ferramentas de design que esperam canais RGB."
+        },
+        {
+          "id": "rgb-to-hex",
+          "title": "RGB para HEX",
+          "description": "Converta valores rgb() ou rgba() para um código HEX, para entrega de design ou uso direto em CSS."
+        },
+        {
+          "id": "hex-to-hsl",
+          "title": "HEX para HSL",
+          "description": "Converta HEX para hsl() para ajustar matiz, saturação e luminosidade de forma independente."
+        },
+        {
+          "id": "rgb-to-hsl",
+          "title": "RGB para HSL",
+          "description": "Converta rgb() para hsl() quando precisar ajustar a luminosidade ou a saturação sem alterar o matiz."
+        },
+        {
+          "id": "hex-to-oklch",
+          "title": "HEX para OKLCH",
+          "description": "Converta HEX para oklch() para ajustes de cor perceptualmente uniformes em CSS moderno."
+        },
+        {
+          "id": "hsl-to-oklch",
+          "title": "HSL para OKLCH",
+          "description": "Converta hsl() para oklch() para migrar de um espaço de cor legado para um espaço amplo e perceptualmente uniforme."
+        }
+      ],
       "useCasesTitle": "Casos de uso comuns",
       "useCases": [
         "Traduzir cores de ferramentas de design em valores prontos para CSS",
@@ -589,6 +622,39 @@
       "privacy": "O texto é codificado e decodificado localmente no navegador. Nada do que você digita é enviado ao oddkit.",
       "modesTitle": "Modos suportados",
       "modes": "São suportadas codificação de URL, Base64 e entidades HTML, em ambas as direções.",
+      "conversionsTitle": "Conversões comuns",
+      "conversions": [
+        {
+          "id": "url-encode",
+          "title": "Codificar URL",
+          "description": "Codifica em percentual os caracteres especiais e espaços de uma string para que seja seguro usá-la em uma URL ou parâmetro de consulta."
+        },
+        {
+          "id": "url-decode",
+          "title": "Decodificar URL",
+          "description": "Decodifica uma URL ou query string codificada em percentual de volta para texto legível."
+        },
+        {
+          "id": "base64-encode",
+          "title": "Codificar Base64",
+          "description": "Codifica texto simples em Base64 para incorporar em JSON, data URIs ou cabeçalhos de autorização."
+        },
+        {
+          "id": "base64-decode",
+          "title": "Decodificar Base64",
+          "description": "Decodifica uma string Base64 de volta para texto simples legível."
+        },
+        {
+          "id": "html-encode",
+          "title": "Codificar entidades HTML",
+          "description": "Escapa caracteres como <, > e & em entidades HTML para que o texto seja renderizado com segurança dentro de markup."
+        },
+        {
+          "id": "html-decode",
+          "title": "Decodificar entidades HTML",
+          "description": "Converte entidades HTML como &amp; e &lt; de volta aos caracteres originais."
+        }
+      ],
       "useCasesTitle": "Casos de uso comuns",
       "useCases": [
         "Preparar valores de query string para URLs e requisições de API",
@@ -663,6 +729,24 @@
       "overviewTitle": "Formatador de JSON baseado no navegador",
       "overview": "Organize respostas de API bagunçadas, arquivos de configuração e logs formatando JSON com indentação consistente, ou compacte-o em uma única linha para armazenamento e transporte. A análise acontece localmente usando o mecanismo JSON nativo do navegador.",
       "privacy": "O JSON que você cola é processado localmente no navegador. Ele nunca é enviado aos servidores do oddkit.",
+      "byFormatTitle": "Funções principais",
+      "byFormat": [
+        {
+          "id": "json-validator",
+          "title": "Validador de JSON",
+          "description": "Verifica se uma string JSON é válida, com a linha e coluna exatas de qualquer erro de sintaxe."
+        },
+        {
+          "id": "json-beautifier",
+          "title": "Formatador de JSON",
+          "description": "Formata JSON minificado ou em uma única linha com indentação consistente para facilitar a leitura."
+        },
+        {
+          "id": "json-minifier",
+          "title": "Minificador de JSON",
+          "description": "Compacta o JSON em uma única linha sem espaços extras, para payloads e armazenamento menores."
+        }
+      ],
       "useCasesTitle": "Casos de uso comuns",
       "useCases": [
         "Formatar respostas de API de forma legível para depuração",
@@ -761,6 +845,29 @@
       "overviewTitle": "Conversor de timestamp baseado no navegador",
       "overview": "Converta timestamps Unix em datas legíveis e converta datas de volta em timestamps, para depurar logs, payloads de API, tarefas agendadas e dados de análise.",
       "privacy": "Timestamps e datas são convertidos localmente no navegador. Nada do que você digita é enviado ao oddkit.",
+      "conversionsTitle": "Conversões comuns",
+      "conversions": [
+        {
+          "id": "unix-to-date",
+          "title": "Timestamp Unix para Data",
+          "description": "Converta um timestamp Unix em segundos ou milissegundos em uma data e hora legível, com a unidade detectada automaticamente."
+        },
+        {
+          "id": "date-to-unix",
+          "title": "Data para Timestamp Unix",
+          "description": "Converta uma data e hora em um timestamp Unix para tarefas cron, APIs ou consultas de banco de dados."
+        },
+        {
+          "id": "seconds-to-milliseconds",
+          "title": "Segundos para Milissegundos",
+          "description": "Converta um timestamp Unix entre segundos e milissegundos, ou force a unidade manualmente em vez de usar a detecção automática."
+        },
+        {
+          "id": "timestamp-to-utc",
+          "title": "Timestamp para UTC",
+          "description": "Converta um timestamp Unix ou uma data local para UTC para eliminar a ambiguidade de fuso horário em logs e APIs."
+        }
+      ],
       "useCasesTitle": "Casos de uso comuns",
       "useCases": [
         "Verificar qual horário um timestamp Unix em um log ou resposta de API representa",
@@ -816,6 +923,24 @@
       "overviewTitle": "Contador de caracteres baseado no navegador",
       "overview": "Conte caracteres em textos, posts de redes sociais, meta descrições e campos de formulário enquanto digita. A contagem acontece localmente e atualiza instantaneamente, com uma contagem separada que exclui todos os espaços.",
       "privacy": "O texto que você digita ou cola é processado localmente no navegador. Ele nunca é enviado aos servidores do oddkit.",
+      "byFormatTitle": "Modos de contagem",
+      "byFormat": [
+        {
+          "id": "count-with-spaces",
+          "title": "Contagem com espaços",
+          "description": "Veja a contagem total de caracteres, incluindo cada espaço, tabulação e quebra de linha."
+        },
+        {
+          "id": "count-without-spaces",
+          "title": "Contagem sem espaços",
+          "description": "Veja a contagem de caracteres sem espaços em branco, para limites que contam apenas caracteres visíveis."
+        },
+        {
+          "id": "unicode-emoji-count",
+          "title": "Contagem compatível com Unicode e emojis",
+          "description": "Conta caracteres multibyte como emojis e letras acentuadas como um único caractere usando pontos de código Unicode."
+        }
+      ],
       "useCasesTitle": "Casos de uso comuns",
       "useCases": [
         "Verificar o tamanho do texto em relação a um limite de caracteres antes de enviar",
@@ -877,6 +1002,39 @@
       "overviewTitle": "Gerador de texto fictício baseado no navegador",
       "overview": "Gere texto fictício de preenchimento para mockups, wireframes e testes de layout. Escolha um idioma e a contagem exata de caracteres necessária para ver como o texto se comporta em diferentes escritas.",
       "privacy": "O texto é gerado localmente no navegador. Nada é enviado aos servidores do oddkit.",
+      "byFormatTitle": "Texto de preenchimento por idioma",
+      "byFormat": [
+        {
+          "id": "lorem-ipsum-english",
+          "title": "Lorem Ipsum em inglês",
+          "description": "Gere o clássico texto de preenchimento estilo Lorem Ipsum em inglês para pré-visualizar layout e tipografia."
+        },
+        {
+          "id": "korean-placeholder-text",
+          "title": "Texto de preenchimento em coreano",
+          "description": "Gere texto de preenchimento em coreano para pré-visualizar como o hangul aparece no seu layout com qualquer contagem de caracteres."
+        },
+        {
+          "id": "japanese-placeholder-text",
+          "title": "Texto de preenchimento em japonês",
+          "description": "Gere texto de preenchimento em japonês para pré-visualizar a mistura de hiragana e katakana no seu design."
+        },
+        {
+          "id": "chinese-simplified-placeholder-text",
+          "title": "Texto de preenchimento em chinês simplificado",
+          "description": "Gere texto de preenchimento em chinês simplificado para pré-visualizar densidade de caracteres e quebra de linha."
+        },
+        {
+          "id": "chinese-traditional-placeholder-text",
+          "title": "Texto de preenchimento em chinês tradicional",
+          "description": "Gere texto de preenchimento em chinês tradicional para pré-visualizar densidade de caracteres e quebra de linha."
+        },
+        {
+          "id": "spanish-placeholder-text",
+          "title": "Texto de preenchimento em espanhol",
+          "description": "Gere texto de preenchimento em espanhol com caracteres acentuados para pré-visualizar layout e tipografia."
+        }
+      ],
       "useCasesTitle": "Casos de uso comuns",
       "useCases": [
         "Preencher mockups de design com texto de preenchimento realista",
@@ -1025,6 +1183,7 @@
     "breadcrumb": {
       "root": "~/oddkit/tools"
     },
+    "relatedTools": "Ferramentas relacionadas",
     "footer": "oddkit - odd, useful kit",
     "copyright": "© {year} {name}. Todos os direitos reservados.",
     "contact": "Contato",

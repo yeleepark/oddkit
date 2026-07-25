@@ -514,6 +514,39 @@
       "privacy": "Colors are converted locally in your browser. No color values are uploaded to oddkit.",
       "formatsTitle": "Supported formats",
       "formats": "Reads HEX (3/4/6/8 digit), rgb()/rgba(), hsl()/hsla(), and oklch() input, including alpha values, and outputs all four formats.",
+      "conversionsTitle": "Common conversions",
+      "conversions": [
+        {
+          "id": "hex-to-rgb",
+          "title": "HEX to RGB",
+          "description": "Convert HEX color codes to rgb() for CSS, canvas, or design tools that expect RGB channels."
+        },
+        {
+          "id": "rgb-to-hex",
+          "title": "RGB to HEX",
+          "description": "Convert rgb() or rgba() values to a HEX code for design handoff or hard-coding in CSS."
+        },
+        {
+          "id": "hex-to-hsl",
+          "title": "HEX to HSL",
+          "description": "Convert HEX to hsl() to adjust hue, saturation, and lightness independently."
+        },
+        {
+          "id": "rgb-to-hsl",
+          "title": "RGB to HSL",
+          "description": "Convert rgb() to hsl() when you need to tweak lightness or saturation without changing hue."
+        },
+        {
+          "id": "hex-to-oklch",
+          "title": "HEX to OKLCH",
+          "description": "Convert HEX to oklch() for perceptually uniform color adjustments in modern CSS."
+        },
+        {
+          "id": "hsl-to-oklch",
+          "title": "HSL to OKLCH",
+          "description": "Convert hsl() to oklch() to move from a legacy color space to a wide-gamut, perceptually uniform one."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Translate design tool colors into CSS-ready values",
@@ -589,6 +622,39 @@
       "privacy": "Text is encoded and decoded locally in your browser. Nothing you type is uploaded to oddkit.",
       "modesTitle": "Supported modes",
       "modes": "URL encoding, Base64, and HTML entity encoding are supported, in both directions.",
+      "conversionsTitle": "Common conversions",
+      "conversions": [
+        {
+          "id": "url-encode",
+          "title": "URL Encode",
+          "description": "Percent-encode special characters and spaces in a string so it's safe to use in a URL or query parameter."
+        },
+        {
+          "id": "url-decode",
+          "title": "URL Decode",
+          "description": "Decode a percent-encoded URL or query string back into readable text."
+        },
+        {
+          "id": "base64-encode",
+          "title": "Base64 Encode",
+          "description": "Encode plain text into Base64 for embedding in JSON, data URIs, or authorization headers."
+        },
+        {
+          "id": "base64-decode",
+          "title": "Base64 Decode",
+          "description": "Decode a Base64 string back into readable plain text."
+        },
+        {
+          "id": "html-encode",
+          "title": "HTML Entity Encode",
+          "description": "Escape characters like <, >, and & into HTML entities so text renders safely inside markup."
+        },
+        {
+          "id": "html-decode",
+          "title": "HTML Entity Decode",
+          "description": "Convert HTML entities like &amp; and &lt; back into their original characters."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Prepare query string values for URLs and API requests",
@@ -663,6 +729,24 @@
       "overviewTitle": "Browser-based JSON formatter",
       "overview": "Clean up messy API responses, config files, and logs by formatting JSON with consistent indentation, or compact it into a single line for storage and transport. Parsing runs locally using your browser's native JSON engine.",
       "privacy": "JSON you paste is processed locally in your browser. It is never uploaded to oddkit's servers.",
+      "byFormatTitle": "Common tasks",
+      "byFormat": [
+        {
+          "id": "json-validator",
+          "title": "JSON Validator",
+          "description": "Check whether a JSON string is valid, with the exact line and column of any syntax error."
+        },
+        {
+          "id": "json-beautifier",
+          "title": "JSON Beautifier",
+          "description": "Pretty-print minified or single-line JSON with consistent indentation so it's easy to read."
+        },
+        {
+          "id": "json-minifier",
+          "title": "JSON Minifier",
+          "description": "Compact JSON into a single line with no extra whitespace, for smaller payloads and storage."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Pretty-print API responses for debugging",
@@ -761,6 +845,29 @@
       "overviewTitle": "Browser-based timestamp converter",
       "overview": "Convert Unix timestamps to human-readable dates and convert dates back into timestamps, for debugging logs, API payloads, scheduled jobs, and analytics data.",
       "privacy": "Timestamps and dates are converted locally in your browser. Nothing you enter is uploaded to oddkit.",
+      "conversionsTitle": "Common conversions",
+      "conversions": [
+        {
+          "id": "unix-to-date",
+          "title": "Unix Timestamp to Date",
+          "description": "Convert a Unix timestamp in seconds or milliseconds into a readable date and time, with the unit auto-detected."
+        },
+        {
+          "id": "date-to-unix",
+          "title": "Date to Unix Timestamp",
+          "description": "Convert a date and time into a Unix timestamp for cron jobs, APIs, or database queries."
+        },
+        {
+          "id": "seconds-to-milliseconds",
+          "title": "Seconds to Milliseconds",
+          "description": "Convert a Unix timestamp between seconds and milliseconds, or force the unit manually instead of relying on auto-detection."
+        },
+        {
+          "id": "timestamp-to-utc",
+          "title": "Timestamp to UTC",
+          "description": "Convert a Unix timestamp or local date into UTC to remove time zone ambiguity from logs and APIs."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Check what time a Unix timestamp in a log line or API response represents",
@@ -816,6 +923,24 @@
       "overviewTitle": "Browser-based character counter",
       "overview": "Count characters in essays, social posts, meta descriptions, and form fields as you type. Counting runs locally and updates instantly, with a separate count that excludes all whitespace.",
       "privacy": "Text you type or paste is processed locally in your browser. It is never uploaded to oddkit's servers.",
+      "byFormatTitle": "Counting modes",
+      "byFormat": [
+        {
+          "id": "count-with-spaces",
+          "title": "Count With Spaces",
+          "description": "See the total character count including every space, tab, and line break."
+        },
+        {
+          "id": "count-without-spaces",
+          "title": "Count Without Spaces",
+          "description": "See the character count with all whitespace removed, for limits that only count visible characters."
+        },
+        {
+          "id": "unicode-emoji-count",
+          "title": "Unicode & Emoji-Aware Count",
+          "description": "Count multi-byte characters like emoji and accented letters as a single character using Unicode code points."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Check text length against a character limit before submitting",
@@ -877,6 +1002,39 @@
       "overviewTitle": "Browser-based dummy text generator",
       "overview": "Generate placeholder dummy text for mockups, wireframes, and layout testing. Choose a language and the exact character count you need to preview how text renders across different scripts.",
       "privacy": "Text is generated locally in your browser. Nothing is uploaded to oddkit's servers.",
+      "byFormatTitle": "Placeholder text by language",
+      "byFormat": [
+        {
+          "id": "lorem-ipsum-english",
+          "title": "English Lorem Ipsum",
+          "description": "Generate classic Lorem Ipsum-style placeholder text in English for layout and typography previews."
+        },
+        {
+          "id": "korean-placeholder-text",
+          "title": "Korean Placeholder Text",
+          "description": "Generate Korean filler text to preview how Hangul renders in your layout at any character count."
+        },
+        {
+          "id": "japanese-placeholder-text",
+          "title": "Japanese Placeholder Text",
+          "description": "Generate Japanese filler text to preview mixed hiragana and katakana rendering in your design."
+        },
+        {
+          "id": "chinese-simplified-placeholder-text",
+          "title": "Chinese (Simplified) Placeholder Text",
+          "description": "Generate Simplified Chinese filler text to preview character density and line wrapping."
+        },
+        {
+          "id": "chinese-traditional-placeholder-text",
+          "title": "Chinese (Traditional) Placeholder Text",
+          "description": "Generate Traditional Chinese filler text to preview character density and line wrapping."
+        },
+        {
+          "id": "spanish-placeholder-text",
+          "title": "Spanish Placeholder Text",
+          "description": "Generate Spanish filler text with accented characters for layout and typography previews."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Fill design mockups with realistic-looking placeholder copy",
@@ -1023,6 +1181,7 @@
     "breadcrumb": {
       "root": "~/oddkit/tools"
     },
+    "relatedTools": "Related tools",
     "footer": "oddkit - odd, useful kit",
     "copyright": "© {year} {name}. All rights reserved.",
     "contact": "Contact",

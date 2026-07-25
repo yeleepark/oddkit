@@ -499,6 +499,39 @@
       "privacy": "颜色转换在浏览器本地完成，任何颜色值都不会上传到 oddkit。",
       "formatsTitle": "支持的格式",
       "formats": "可读取 HEX(3/4/6/8 位)、rgb()/rgba()、hsl()/hsla() 和 oklch() 输入(含透明度)，并输出全部四种格式。",
+      "conversionsTitle": "常见转换",
+      "conversions": [
+        {
+          "id": "hex-to-rgb",
+          "title": "HEX 转 RGB",
+          "description": "将 HEX 颜色代码转换为 rgb()，适用于 CSS、canvas 或需要 RGB 通道的设计工具。"
+        },
+        {
+          "id": "rgb-to-hex",
+          "title": "RGB 转 HEX",
+          "description": "将 rgb() 或 rgba() 值转换为 HEX 代码，便于设计交接或直接写入 CSS。"
+        },
+        {
+          "id": "hex-to-hsl",
+          "title": "HEX 转 HSL",
+          "description": "将 HEX 转换为 hsl()，以便独立调整色相、饱和度和明度。"
+        },
+        {
+          "id": "rgb-to-hsl",
+          "title": "RGB 转 HSL",
+          "description": "在不改变色相的情况下调整明度或饱和度时，将 rgb() 转换为 hsl()。"
+        },
+        {
+          "id": "hex-to-oklch",
+          "title": "HEX 转 OKLCH",
+          "description": "将 HEX 转换为 oklch()，用于现代 CSS 中感知均匀的颜色调整。"
+        },
+        {
+          "id": "hsl-to-oklch",
+          "title": "HSL 转 OKLCH",
+          "description": "将 hsl() 转换为 oklch()，从传统颜色空间迁移到广色域、感知均匀的颜色空间。"
+        }
+      ],
       "useCasesTitle": "常见用途",
       "useCases": [
         "将设计工具中的颜色转换为可直接用于 CSS 的值",
@@ -574,6 +607,39 @@
       "privacy": "文本会在浏览器本地编码和解码。你输入的内容不会上传到 oddkit。",
       "modesTitle": "支持的模式",
       "modes": "支持 URL 编码、Base64 和 HTML 实体编码的双向转换。",
+      "conversionsTitle": "常见转换",
+      "conversions": [
+        {
+          "id": "url-encode",
+          "title": "URL 编码",
+          "description": "对字符串中的特殊字符和空格进行百分号编码，使其可以安全地用于 URL 或查询参数。"
+        },
+        {
+          "id": "url-decode",
+          "title": "URL 解码",
+          "description": "将百分号编码的 URL 或查询字符串还原为可读文本。"
+        },
+        {
+          "id": "base64-encode",
+          "title": "Base64 编码",
+          "description": "将纯文本编码为 Base64，用于嵌入 JSON、data URI 或身份验证请求头。"
+        },
+        {
+          "id": "base64-decode",
+          "title": "Base64 解码",
+          "description": "将 Base64 字符串解码为可读的纯文本。"
+        },
+        {
+          "id": "html-encode",
+          "title": "HTML 实体编码",
+          "description": "将 <、> 和 & 等字符转义为 HTML 实体，使文本可以安全地嵌入标记中。"
+        },
+        {
+          "id": "html-decode",
+          "title": "HTML 实体解码",
+          "description": "将 &amp;、&lt; 等 HTML 实体还原为原始字符。"
+        }
+      ],
       "useCasesTitle": "常见用途",
       "useCases": [
         "为 URL 和 API 请求准备查询字符串值",
@@ -648,6 +714,24 @@
       "overviewTitle": "浏览器中的 JSON 格式化工具",
       "overview": "使用统一缩进整理杂乱的 API 响应、配置文件和日志，或将其压缩为一行以便存储和传输。解析使用浏览器原生 JSON 引擎在本地完成。",
       "privacy": "你粘贴的 JSON 会在浏览器本地处理，不会上传到 oddkit 的服务器。",
+      "byFormatTitle": "常见功能",
+      "byFormat": [
+        {
+          "id": "json-validator",
+          "title": "JSON 校验器",
+          "description": "检查 JSON 字符串是否有效，并给出语法错误的确切行号和列号。"
+        },
+        {
+          "id": "json-beautifier",
+          "title": "JSON 美化",
+          "description": "将压缩或单行的 JSON 用一致的缩进重新格式化，使其更易读。"
+        },
+        {
+          "id": "json-minifier",
+          "title": "JSON 压缩",
+          "description": "去除多余空白，将 JSON 压缩为一行，减小数据体积和存储空间。"
+        }
+      ],
       "useCasesTitle": "常见用途",
       "useCases": [
         "格式化 API 响应以便调试",
@@ -746,6 +830,29 @@
       "overviewTitle": "基于浏览器的时间戳转换器",
       "overview": "在查看日志、API 响应、定时任务或分析数据时，将 Unix 时间戳转换为易读的日期，也可以将日期转换回时间戳。",
       "privacy": "时间戳和日期均在浏览器中本地转换，你输入的内容不会上传到 oddkit。",
+      "conversionsTitle": "常见转换",
+      "conversions": [
+        {
+          "id": "unix-to-date",
+          "title": "Unix 时间戳转日期",
+          "description": "将秒或毫秒的 Unix 时间戳转换为易读的日期和时间，单位会自动检测。"
+        },
+        {
+          "id": "date-to-unix",
+          "title": "日期转 Unix 时间戳",
+          "description": "将日期和时间转换为 Unix 时间戳，用于 cron 任务、API 或数据库查询。"
+        },
+        {
+          "id": "seconds-to-milliseconds",
+          "title": "秒转毫秒",
+          "description": "在秒和毫秒之间转换 Unix 时间戳，也可以手动指定单位而不使用自动检测。"
+        },
+        {
+          "id": "timestamp-to-utc",
+          "title": "时间戳转 UTC",
+          "description": "将 Unix 时间戳或本地日期转换为 UTC，消除日志和 API 中的时区歧义。"
+        }
+      ],
       "useCasesTitle": "常见用途",
       "useCases": [
         "查看日志或 API 响应中的 Unix 时间戳对应的具体时间",
@@ -801,6 +908,24 @@
       "overviewTitle": "基于浏览器的字符计数器",
       "overview": "在撰写文章、社交媒体帖子、元描述或表单内容时，实时查看字符数。计数在浏览器中本地即时完成，并同时显示不含空格的字符数。",
       "privacy": "您输入或粘贴的文本会在浏览器中本地处理，不会上传到 oddkit 的服务器。",
+      "byFormatTitle": "计数模式",
+      "byFormat": [
+        {
+          "id": "count-with-spaces",
+          "title": "包含空格计数",
+          "description": "查看包含所有空格、制表符和换行符的总字符数。"
+        },
+        {
+          "id": "count-without-spaces",
+          "title": "不含空格计数",
+          "description": "查看去除所有空白后的字符数，适用于只计算可见字符的限制。"
+        },
+        {
+          "id": "unicode-emoji-count",
+          "title": "Unicode 与表情符号感知计数",
+          "description": "使用 Unicode 码位，将表情符号和带重音的字符正确计为一个字符。"
+        }
+      ],
       "useCasesTitle": "常见用途",
       "useCases": [
         "提交前检查文本是否超出字符限制",
@@ -862,6 +987,39 @@
       "overviewTitle": "基于浏览器的占位文本生成器",
       "overview": "为原型、线框图和布局测试生成占位文本。精确指定语言和所需字符数，预览文本在不同文字体系下的显示效果。",
       "privacy": "文本在浏览器中本地生成，不会上传到 oddkit 的服务器。",
+      "byFormatTitle": "按语言生成占位文本",
+      "byFormat": [
+        {
+          "id": "lorem-ipsum-english",
+          "title": "英文 Lorem Ipsum",
+          "description": "生成经典的 Lorem Ipsum 风格英文占位文本，用于布局和排版预览。"
+        },
+        {
+          "id": "korean-placeholder-text",
+          "title": "韩语占位文本",
+          "description": "生成韩语填充文本，以任意字符数预览韩文在布局中的显示效果。"
+        },
+        {
+          "id": "japanese-placeholder-text",
+          "title": "日语占位文本",
+          "description": "生成日语填充文本，预览平假名与片假名混排在设计中的显示效果。"
+        },
+        {
+          "id": "chinese-simplified-placeholder-text",
+          "title": "简体中文占位文本",
+          "description": "生成简体中文填充文本，预览字符密度和换行效果。"
+        },
+        {
+          "id": "chinese-traditional-placeholder-text",
+          "title": "繁体中文占位文本",
+          "description": "生成繁体中文填充文本，预览字符密度和换行效果。"
+        },
+        {
+          "id": "spanish-placeholder-text",
+          "title": "西班牙语占位文本",
+          "description": "生成带重音符号的西班牙语填充文本，用于布局和排版预览。"
+        }
+      ],
       "useCasesTitle": "常见用途",
       "useCases": [
         "为设计原型填充逼真的占位文案",
@@ -1004,6 +1162,7 @@
     "breadcrumb": {
       "root": "~/oddkit/tools"
     },
+    "relatedTools": "相关工具",
     "footer": "oddkit - 奇怪但有用的工具箱",
     "copyright": "© {year} {name}. All rights reserved.",
     "contact": "联系我们",

@@ -4,7 +4,9 @@ import type { AppLocale } from '@/config/locales'
 import Container from '@/shared/ui/Container'
 import { SITE_CONFIG } from '@/config/site'
 import { ImageConverterTool } from '@/features/tools/image-converter'
+import { getRelatedTools } from '@/features/tools/catalog'
 import JsonLd from '@/shared/seo/json-ld'
+import RelatedTools from '@/shared/ui/RelatedTools'
 import { getCanonicalUrl, getDefaultLocaleUrl, getLanguageAlternates } from '@/shared/seo/url'
 
 const pathname = '/tools/image-converter'
@@ -66,9 +68,16 @@ export default async function ImageConverterPage({
 }) {
   const { locale } = (await params) as { locale: AppLocale }
   const t = await getTranslations({ locale, namespace: 'imageConverter' })
+  const rootT = await getTranslations({ locale })
   const useCases = t.raw('seo.useCases') as string[]
   const faq = t.raw('seo.faq') as FaqItem[]
   const conversions = t.raw('seo.conversions') as AnchorItem[]
+  const relatedTools = getRelatedTools('image-converter').map((tool) => ({
+    id: tool.id,
+    href: tool.href,
+    title: rootT(tool.titleKey),
+    description: rootT(tool.homeDescriptionKey),
+  }))
   const pageUrl = getCanonicalUrl(locale, pathname)
   const jsonLd = [
     {
@@ -172,6 +181,7 @@ export default async function ImageConverterPage({
                 ))}
               </div>
             </div>
+            <RelatedTools title={rootT('common.relatedTools')} tools={relatedTools} />
           </div>
         </section>
       </Container>

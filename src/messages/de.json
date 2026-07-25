@@ -514,6 +514,39 @@
       "privacy": "Farben werden lokal in deinem Browser konvertiert. Es werden keine Farbwerte zu oddkit hochgeladen.",
       "formatsTitle": "Unterstützte Formate",
       "formats": "Liest HEX (3/4/6/8-stellig), rgb()/rgba(), hsl()/hsla() und oklch() ein, inklusive Alphawerten, und gibt alle vier Formate aus.",
+      "conversionsTitle": "Häufige Umwandlungen",
+      "conversions": [
+        {
+          "id": "hex-to-rgb",
+          "title": "HEX zu RGB",
+          "description": "Wandle HEX-Farbcodes in rgb() um, für CSS, Canvas oder Design-Tools, die RGB-Kanäle erwarten."
+        },
+        {
+          "id": "rgb-to-hex",
+          "title": "RGB zu HEX",
+          "description": "Wandle rgb()- oder rgba()-Werte in einen HEX-Code um, für die Designübergabe oder direkte Verwendung in CSS."
+        },
+        {
+          "id": "hex-to-hsl",
+          "title": "HEX zu HSL",
+          "description": "Wandle HEX in hsl() um, um Farbton, Sättigung und Helligkeit unabhängig voneinander anzupassen."
+        },
+        {
+          "id": "rgb-to-hsl",
+          "title": "RGB zu HSL",
+          "description": "Wandle rgb() in hsl() um, wenn du Helligkeit oder Sättigung anpassen willst, ohne den Farbton zu ändern."
+        },
+        {
+          "id": "hex-to-oklch",
+          "title": "HEX zu OKLCH",
+          "description": "Wandle HEX in oklch() um, für wahrnehmungsgleichmäßige Farbanpassungen in modernem CSS."
+        },
+        {
+          "id": "hsl-to-oklch",
+          "title": "HSL zu OKLCH",
+          "description": "Wandle hsl() in oklch() um, um von einem älteren Farbraum zu einem breiten, wahrnehmungsgleichmäßigen Farbraum zu wechseln."
+        }
+      ],
       "useCasesTitle": "Häufige Anwendungsfälle",
       "useCases": [
         "Farben aus Design-Tools in CSS-taugliche Werte übersetzen",
@@ -589,6 +622,39 @@
       "privacy": "Text wird lokal in deinem Browser codiert und decodiert. Nichts von dem, was du eingibst, wird zu oddkit hochgeladen.",
       "modesTitle": "Unterstützte Modi",
       "modes": "URL-Encoding, Base64 und HTML-Entity-Encoding werden in beide Richtungen unterstützt.",
+      "conversionsTitle": "Häufige Umwandlungen",
+      "conversions": [
+        {
+          "id": "url-encode",
+          "title": "URL-Encoding",
+          "description": "Kodiere Sonderzeichen und Leerzeichen in einer Zeichenkette als Prozent-Encoding, damit sie sicher in einer URL oder einem Query-Parameter verwendet werden kann."
+        },
+        {
+          "id": "url-decode",
+          "title": "URL-Decoding",
+          "description": "Dekodiere eine prozent-kodierte URL oder Query-String zurück in lesbaren Text."
+        },
+        {
+          "id": "base64-encode",
+          "title": "Base64-Encoding",
+          "description": "Kodiere Klartext in Base64, um ihn in JSON, Data-URIs oder Authorization-Headern einzubetten."
+        },
+        {
+          "id": "base64-decode",
+          "title": "Base64-Decoding",
+          "description": "Dekodiere eine Base64-Zeichenkette zurück in lesbaren Klartext."
+        },
+        {
+          "id": "html-encode",
+          "title": "HTML-Entity-Encoding",
+          "description": "Escape Zeichen wie <, > und & als HTML-Entitäten, damit Text sicher innerhalb von Markup dargestellt wird."
+        },
+        {
+          "id": "html-decode",
+          "title": "HTML-Entity-Decoding",
+          "description": "Wandle HTML-Entitäten wie &amp; und &lt; zurück in ihre ursprünglichen Zeichen um."
+        }
+      ],
       "useCasesTitle": "Häufige Anwendungsfälle",
       "useCases": [
         "Query-String-Werte für URLs und API-Anfragen vorbereiten",
@@ -663,6 +729,24 @@
       "overviewTitle": "Browserbasierter JSON-Formatierer",
       "overview": "Räume unübersichtliche API-Antworten, Konfigurationsdateien und Logs auf, indem du JSON mit konsistenter Einrückung formatierst, oder komprimiere es auf eine Zeile für Speicherung und Transport. Das Parsen läuft lokal über die native JSON-Engine deines Browsers.",
       "privacy": "Eingefügtes JSON wird lokal in deinem Browser verarbeitet. Es wird nie zu den Servern von oddkit hochgeladen.",
+      "byFormatTitle": "Hauptfunktionen",
+      "byFormat": [
+        {
+          "id": "json-validator",
+          "title": "JSON-Validator",
+          "description": "Prüft, ob eine JSON-Zeichenkette gültig ist, mit genauer Zeile und Spalte bei einem Syntaxfehler."
+        },
+        {
+          "id": "json-beautifier",
+          "title": "JSON-Beautifier",
+          "description": "Formatiert minifiziertes oder einzeiliges JSON mit konsistenter Einrückung, damit es leicht lesbar ist."
+        },
+        {
+          "id": "json-minifier",
+          "title": "JSON-Minifier",
+          "description": "Komprimiert JSON auf eine Zeile ohne zusätzliche Leerzeichen, für kleinere Payloads und Speicherbedarf."
+        }
+      ],
       "useCasesTitle": "Häufige Anwendungsfälle",
       "useCases": [
         "API-Antworten zur Fehlersuche übersichtlich formatieren",
@@ -761,6 +845,29 @@
       "overviewTitle": "Browserbasierter Zeitstempel-Konverter",
       "overview": "Wandle Unix-Zeitstempel in menschenlesbare Daten um und Daten zurück in Zeitstempel, für die Fehlersuche in Logs, API-Payloads, geplante Jobs und Analysedaten.",
       "privacy": "Zeitstempel und Daten werden lokal in deinem Browser umgewandelt. Nichts von dem, was du eingibst, wird zu oddkit hochgeladen.",
+      "conversionsTitle": "Häufige Umwandlungen",
+      "conversions": [
+        {
+          "id": "unix-to-date",
+          "title": "Unix-Zeitstempel zu Datum",
+          "description": "Wandle einen Unix-Zeitstempel in Sekunden oder Millisekunden in ein lesbares Datum mit Uhrzeit um, die Einheit wird automatisch erkannt."
+        },
+        {
+          "id": "date-to-unix",
+          "title": "Datum zu Unix-Zeitstempel",
+          "description": "Wandle ein Datum mit Uhrzeit in einen Unix-Zeitstempel für Cronjobs, APIs oder Datenbankabfragen um."
+        },
+        {
+          "id": "seconds-to-milliseconds",
+          "title": "Sekunden zu Millisekunden",
+          "description": "Wandle einen Unix-Zeitstempel zwischen Sekunden und Millisekunden um oder gib die Einheit manuell vor, statt sie automatisch erkennen zu lassen."
+        },
+        {
+          "id": "timestamp-to-utc",
+          "title": "Zeitstempel zu UTC",
+          "description": "Wandle einen Unix-Zeitstempel oder ein lokales Datum in UTC um, um Zeitzonen-Mehrdeutigkeit in Logs und APIs zu vermeiden."
+        }
+      ],
       "useCasesTitle": "Häufige Anwendungsfälle",
       "useCases": [
         "Prüfen, welche Uhrzeit ein Unix-Zeitstempel in einer Logzeile oder API-Antwort darstellt",
@@ -816,6 +923,24 @@
       "overviewTitle": "Browserbasierter Zeichenzähler",
       "overview": "Zähle Zeichen in Aufsätzen, Social-Media-Posts, Meta-Beschreibungen und Formularfeldern während du tippst. Die Zählung läuft lokal und aktualisiert sich sofort, mit einer separaten Zählung ohne jegliche Leerzeichen.",
       "privacy": "Text, den du eingibst oder einfügst, wird lokal in deinem Browser verarbeitet. Er wird nie zu den Servern von oddkit hochgeladen.",
+      "byFormatTitle": "Zählmodi",
+      "byFormat": [
+        {
+          "id": "count-with-spaces",
+          "title": "Zählung mit Leerzeichen",
+          "description": "Sieh die Gesamtzeichenzahl inklusive jedem Leerzeichen, Tab und Zeilenumbruch."
+        },
+        {
+          "id": "count-without-spaces",
+          "title": "Zählung ohne Leerzeichen",
+          "description": "Sieh die Zeichenzahl ohne jegliche Leerzeichen, für Limits, die nur sichtbare Zeichen zählen."
+        },
+        {
+          "id": "unicode-emoji-count",
+          "title": "Unicode- und Emoji-fähige Zählung",
+          "description": "Zähle mehrbytige Zeichen wie Emojis und Zeichen mit Akzenten anhand von Unicode-Codepunkten korrekt als ein Zeichen."
+        }
+      ],
       "useCasesTitle": "Häufige Anwendungsfälle",
       "useCases": [
         "Textlänge vor dem Absenden gegen ein Zeichenlimit prüfen",
@@ -877,6 +1002,39 @@
       "overviewTitle": "Browserbasierter Platzhaltertext-Generator",
       "overview": "Erzeuge Platzhaltertext für Mockups, Wireframes und Layouttests. Wähle eine Sprache und die exakte Zeichenanzahl, die du brauchst, um zu sehen, wie Text in verschiedenen Schriftsystemen dargestellt wird.",
       "privacy": "Text wird lokal in deinem Browser erzeugt. Nichts wird zu den Servern von oddkit hochgeladen.",
+      "byFormatTitle": "Platzhaltertext nach Sprache",
+      "byFormat": [
+        {
+          "id": "lorem-ipsum-english",
+          "title": "Englisches Lorem Ipsum",
+          "description": "Erzeuge klassischen Lorem-Ipsum-Platzhaltertext auf Englisch für Layout- und Typografie-Vorschauen."
+        },
+        {
+          "id": "korean-placeholder-text",
+          "title": "Koreanischer Platzhaltertext",
+          "description": "Erzeuge koreanischen Fülltext, um zu sehen, wie Hangul in deinem Layout bei beliebiger Zeichenzahl dargestellt wird."
+        },
+        {
+          "id": "japanese-placeholder-text",
+          "title": "Japanischer Platzhaltertext",
+          "description": "Erzeuge japanischen Fülltext, um die gemischte Darstellung von Hiragana und Katakana in deinem Design zu sehen."
+        },
+        {
+          "id": "chinese-simplified-placeholder-text",
+          "title": "Vereinfachtes Chinesisch – Platzhaltertext",
+          "description": "Erzeuge Fülltext in vereinfachtem Chinesisch, um Zeichendichte und Zeilenumbruch zu prüfen."
+        },
+        {
+          "id": "chinese-traditional-placeholder-text",
+          "title": "Traditionelles Chinesisch – Platzhaltertext",
+          "description": "Erzeuge Fülltext in traditionellem Chinesisch, um Zeichendichte und Zeilenumbruch zu prüfen."
+        },
+        {
+          "id": "spanish-placeholder-text",
+          "title": "Spanischer Platzhaltertext",
+          "description": "Erzeuge spanischen Fülltext mit Akzentzeichen für Layout- und Typografie-Vorschauen."
+        }
+      ],
       "useCasesTitle": "Häufige Anwendungsfälle",
       "useCases": [
         "Design-Mockups mit realistisch wirkendem Platzhaltertext füllen",
@@ -1023,6 +1181,7 @@
     "breadcrumb": {
       "root": "~/oddkit/tools"
     },
+    "relatedTools": "Verwandte Tools",
     "footer": "oddkit - odd, useful kit",
     "copyright": "© {year} {name}. Alle Rechte vorbehalten.",
     "contact": "Kontakt",
