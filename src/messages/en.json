@@ -148,7 +148,7 @@
     },
     "meta": {
       "title": "Dummy Image Generator - oddkit",
-      "description": "Create placeholder images with solid colors, gradients, patterns, and text. Download PNG, JPG, WebP, SVG, or GIF files in your browser.",
+      "description": "Create placeholder images with solid colors, gradients, patterns, and text right in your browser. Set the exact size and colors you need, then save the result as PNG, JPG, WebP, SVG, or GIF. Everything runs locally in your browser and nothing is uploaded to a server.",
       "keywords": [
         "dummy image generator",
         "placeholder image generator",
@@ -212,6 +212,24 @@
       "privacy": "Images are processed locally in your browser. The selected file and compressed result are not uploaded to oddkit.",
       "formatsTitle": "Supported formats",
       "formats": "JPG, PNG, and WebP input images are supported. Output can keep the original format or be converted to JPG, PNG, or WebP.",
+      "byFormatTitle": "Compress by format",
+      "byFormat": [
+        {
+          "id": "compress-jpg",
+          "title": "Compress JPG",
+          "description": "Shrink JPG photos and screenshots by lowering quality or setting a target file size."
+        },
+        {
+          "id": "compress-png",
+          "title": "Compress PNG",
+          "description": "Reduce PNG file size by resizing or converting to WebP, since PNG compression alone is lossless and limited."
+        },
+        {
+          "id": "compress-webp",
+          "title": "Compress WebP",
+          "description": "Fine-tune WebP quality for the smallest file size that still looks sharp on the web."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Reduce website image weight before publishing",
@@ -240,7 +258,7 @@
     },
     "meta": {
       "title": "Image Compressor - oddkit",
-      "description": "Compress JPG, PNG, and WebP images in your browser. Reduce file size, set a target size, and download optimized images without uploading files.",
+      "description": "Compress JPG, PNG, and WebP images in your browser to shrink file size. Set a target file size or quality value and choose the output format you want. Compare the size before and after compression, all processed safely without uploading to a server.",
       "keywords": [
         "image compressor",
         "compress image",
@@ -291,6 +309,39 @@
       "privacy": "Images are converted locally in your browser. The selected file and converted result are not uploaded to oddkit.",
       "formatsTitle": "Supported formats",
       "formats": "JPG, PNG, and WebP input images are supported. Output can be JPG, PNG, or WebP.",
+      "conversionsTitle": "Common conversions",
+      "conversions": [
+        {
+          "id": "png-to-jpg",
+          "title": "PNG to JPG",
+          "description": "Convert PNG to JPG to shrink file size for photos and screenshots where you don't need transparency."
+        },
+        {
+          "id": "png-to-webp",
+          "title": "PNG to WebP",
+          "description": "Convert PNG to WebP for smaller, modern web images that still support transparency."
+        },
+        {
+          "id": "jpg-to-png",
+          "title": "JPG to PNG",
+          "description": "Convert JPG to PNG when you need a lossless copy or plan to add transparency later."
+        },
+        {
+          "id": "jpg-to-webp",
+          "title": "JPG to WebP",
+          "description": "Convert JPG to WebP to cut file size further while keeping photo quality high."
+        },
+        {
+          "id": "webp-to-jpg",
+          "title": "WebP to JPG",
+          "description": "Convert WebP to JPG for tools, email clients, or older platforms that don't support WebP."
+        },
+        {
+          "id": "webp-to-png",
+          "title": "WebP to PNG",
+          "description": "Convert WebP to PNG to get a lossless, widely compatible file for editing or printing."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Create WebP images for faster web pages",
@@ -319,7 +370,7 @@
     },
     "meta": {
       "title": "Image Converter - oddkit",
-      "description": "Convert JPG, PNG, and WebP images directly in your browser. Choose output format and quality, then download the converted file.",
+      "description": "Convert JPG, PNG, and WebP images right in your browser. Choose the output format and quality you want and preview the converted result instantly. Files are processed locally in your browser instead of being uploaded to a server, so it's fast and safe.",
       "keywords": [
         "image converter",
         "convert image",
@@ -374,6 +425,24 @@
       "privacy": "Images are resized locally in your browser. The selected file and resized result are not uploaded to oddkit.",
       "formatsTitle": "Supported formats",
       "formats": "JPG, PNG, and WebP input images are supported. Output can keep the original format or be converted to JPG, PNG, or WebP.",
+      "byFormatTitle": "Resize by format",
+      "byFormat": [
+        {
+          "id": "resize-jpg",
+          "title": "Resize JPG",
+          "description": "Resize JPG photos to exact dimensions or a percentage while keeping the aspect ratio."
+        },
+        {
+          "id": "resize-png",
+          "title": "Resize PNG",
+          "description": "Resize PNG images and screenshots without losing quality, and convert to JPG or WebP if needed."
+        },
+        {
+          "id": "resize-webp",
+          "title": "Resize WebP",
+          "description": "Resize WebP images for web pages and apps while keeping file size small."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Create thumbnails and preview images",
@@ -402,7 +471,7 @@
     },
     "meta": {
       "title": "Image Resizer - oddkit",
-      "description": "Resize JPG, PNG, and WebP images in your browser. Set width, height, percentage, aspect ratio, and output format without uploading files.",
+      "description": "Freely adjust the width and height of JPG, PNG, and WebP images in your browser. Keep the aspect ratio locked or resize by percentage, and choose the output format you want. Everything is processed locally, so nothing is uploaded to a server.",
       "keywords": [
         "image resizer",
         "resize image",
@@ -433,9 +502,6 @@
       "copy": "Copy",
       "copied": "Copied"
     },
-    "preview": {
-      "alt": "Color preview swatch"
-    },
     "errors": {
       "invalid": "Enter a valid HEX, RGB, HSL, or OKLCH color."
     },
@@ -445,6 +511,39 @@
       "privacy": "Colors are converted locally in your browser. No color values are uploaded to oddkit.",
       "formatsTitle": "Supported formats",
       "formats": "Reads HEX (3/4/6/8 digit), rgb()/rgba(), hsl()/hsla(), and oklch() input, including alpha values, and outputs all four formats.",
+      "conversionsTitle": "Common conversions",
+      "conversions": [
+        {
+          "id": "hex-to-rgb",
+          "title": "HEX to RGB",
+          "description": "Convert HEX color codes to rgb() for CSS, canvas, or design tools that expect RGB channels."
+        },
+        {
+          "id": "rgb-to-hex",
+          "title": "RGB to HEX",
+          "description": "Convert rgb() or rgba() values to a HEX code for design handoff or hard-coding in CSS."
+        },
+        {
+          "id": "hex-to-hsl",
+          "title": "HEX to HSL",
+          "description": "Convert HEX to hsl() to adjust hue, saturation, and lightness independently."
+        },
+        {
+          "id": "rgb-to-hsl",
+          "title": "RGB to HSL",
+          "description": "Convert rgb() to hsl() when you need to tweak lightness or saturation without changing hue."
+        },
+        {
+          "id": "hex-to-oklch",
+          "title": "HEX to OKLCH",
+          "description": "Convert HEX to oklch() for perceptually uniform color adjustments in modern CSS."
+        },
+        {
+          "id": "hsl-to-oklch",
+          "title": "HSL to OKLCH",
+          "description": "Convert hsl() to oklch() to move from a legacy color space to a wide-gamut, perceptually uniform one."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Translate design tool colors into CSS-ready values",
@@ -472,7 +571,7 @@
     },
     "meta": {
       "title": "Color Converter - oddkit",
-      "description": "Convert colors between HEX, RGB, HSL, and OKLCH in your browser. Supports alpha values, live preview, and one-click copy.",
+      "description": "Convert between HEX, RGB, HSL, and OKLCH color values right in your browser. Enter a value with alpha transparency included and every format updates together in real time. Copy any converted value with a single click and use it directly in your CSS.",
       "keywords": [
         "color converter",
         "hex to rgb",
@@ -520,6 +619,39 @@
       "privacy": "Text is encoded and decoded locally in your browser. Nothing you type is uploaded to oddkit.",
       "modesTitle": "Supported modes",
       "modes": "URL encoding, Base64, and HTML entity encoding are supported, in both directions.",
+      "conversionsTitle": "Common conversions",
+      "conversions": [
+        {
+          "id": "url-encode",
+          "title": "URL Encode",
+          "description": "Percent-encode special characters and spaces in a string so it's safe to use in a URL or query parameter."
+        },
+        {
+          "id": "url-decode",
+          "title": "URL Decode",
+          "description": "Decode a percent-encoded URL or query string back into readable text."
+        },
+        {
+          "id": "base64-encode",
+          "title": "Base64 Encode",
+          "description": "Encode plain text into Base64 for embedding in JSON, data URIs, or authorization headers."
+        },
+        {
+          "id": "base64-decode",
+          "title": "Base64 Decode",
+          "description": "Decode a Base64 string back into readable plain text."
+        },
+        {
+          "id": "html-encode",
+          "title": "HTML Entity Encode",
+          "description": "Escape characters like <, >, and & into HTML entities so text renders safely inside markup."
+        },
+        {
+          "id": "html-decode",
+          "title": "HTML Entity Decode",
+          "description": "Convert HTML entities like &amp; and &lt; back into their original characters."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Prepare query string values for URLs and API requests",
@@ -547,7 +679,7 @@
     },
     "meta": {
       "title": "Encoder · Decoder - oddkit",
-      "description": "Encode and decode text with URL encoding, Base64, and HTML entities directly in your browser. Copy the result with one click.",
+      "description": "Encode or decode text using URL encoding, Base64, or HTML entities right in your browser. Switch modes and the result updates instantly, ready to copy with a single click. Your input is never sent to a server and is processed entirely in your browser.",
       "keywords": [
         "url encoder",
         "url decoder",
@@ -594,6 +726,24 @@
       "overviewTitle": "Browser-based JSON formatter",
       "overview": "Clean up messy API responses, config files, and logs by formatting JSON with consistent indentation, or compact it into a single line for storage and transport. Parsing runs locally using your browser's native JSON engine.",
       "privacy": "JSON you paste is processed locally in your browser. It is never uploaded to oddkit's servers.",
+      "byFormatTitle": "Common tasks",
+      "byFormat": [
+        {
+          "id": "json-validator",
+          "title": "JSON Validator",
+          "description": "Check whether a JSON string is valid, with the exact line and column of any syntax error."
+        },
+        {
+          "id": "json-beautifier",
+          "title": "JSON Beautifier",
+          "description": "Pretty-print minified or single-line JSON with consistent indentation so it's easy to read."
+        },
+        {
+          "id": "json-minifier",
+          "title": "JSON Minifier",
+          "description": "Compact JSON into a single line with no extra whitespace, for smaller payloads and storage."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Pretty-print API responses for debugging",
@@ -621,7 +771,7 @@
     },
     "meta": {
       "title": "JSON Formatter & Validator - oddkit",
-      "description": "Format, minify, and validate JSON in your browser. Prettify indentation, compact output, and find syntax errors with line and column details. Nothing is uploaded to a server.",
+      "description": "Clean up and validate JSON right in your browser. Format it with consistent indentation for readability or compact it into a single line, and get the exact line and column of any syntax error. JSON you paste is never uploaded to a server and is processed entirely in your browser.",
       "keywords": [
         "json formatter",
         "json validator",
@@ -692,6 +842,29 @@
       "overviewTitle": "Browser-based timestamp converter",
       "overview": "Convert Unix timestamps to human-readable dates and convert dates back into timestamps, for debugging logs, API payloads, scheduled jobs, and analytics data.",
       "privacy": "Timestamps and dates are converted locally in your browser. Nothing you enter is uploaded to oddkit.",
+      "conversionsTitle": "Common conversions",
+      "conversions": [
+        {
+          "id": "unix-to-date",
+          "title": "Unix Timestamp to Date",
+          "description": "Convert a Unix timestamp in seconds or milliseconds into a readable date and time, with the unit auto-detected."
+        },
+        {
+          "id": "date-to-unix",
+          "title": "Date to Unix Timestamp",
+          "description": "Convert a date and time into a Unix timestamp for cron jobs, APIs, or database queries."
+        },
+        {
+          "id": "seconds-to-milliseconds",
+          "title": "Seconds to Milliseconds",
+          "description": "Convert a Unix timestamp between seconds and milliseconds, or force the unit manually instead of relying on auto-detection."
+        },
+        {
+          "id": "timestamp-to-utc",
+          "title": "Timestamp to UTC",
+          "description": "Convert a Unix timestamp or local date into UTC to remove time zone ambiguity from logs and APIs."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Check what time a Unix timestamp in a log line or API response represents",
@@ -716,7 +889,7 @@
     },
     "meta": {
       "title": "Timestamp Converter - oddkit",
-      "description": "Convert Unix timestamps to readable dates and back in your browser. Supports seconds and milliseconds, local time, UTC, and time zone comparison.",
+      "description": "Convert Unix timestamps into human-readable dates, and dates back into timestamps, right in your browser. Seconds and milliseconds are detected automatically, and you can compare local time, UTC, and any time zone side by side. Every conversion is processed locally in your browser.",
       "keywords": [
         "timestamp converter",
         "unix timestamp",
@@ -747,6 +920,24 @@
       "overviewTitle": "Browser-based character counter",
       "overview": "Count characters in essays, social posts, meta descriptions, and form fields as you type. Counting runs locally and updates instantly, with a separate count that excludes all whitespace.",
       "privacy": "Text you type or paste is processed locally in your browser. It is never uploaded to oddkit's servers.",
+      "byFormatTitle": "Counting modes",
+      "byFormat": [
+        {
+          "id": "count-with-spaces",
+          "title": "Count With Spaces",
+          "description": "See the total character count including every space, tab, and line break."
+        },
+        {
+          "id": "count-without-spaces",
+          "title": "Count Without Spaces",
+          "description": "See the character count with all whitespace removed, for limits that only count visible characters."
+        },
+        {
+          "id": "unicode-emoji-count",
+          "title": "Unicode & Emoji-Aware Count",
+          "description": "Count multi-byte characters like emoji and accented letters as a single character using Unicode code points."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Check text length against a character limit before submitting",
@@ -774,7 +965,7 @@
     },
     "meta": {
       "title": "Character Counter - oddkit",
-      "description": "Count characters in your text in your browser, with spaces included and excluded. Nothing is uploaded to a server.",
+      "description": "Check the character count of essays, social posts, form fields, and more in real time, right in your browser. See the count with and without spaces side by side, and multi-byte characters like emoji are counted accurately. Text you enter is never uploaded to a server.",
       "keywords": [
         "character counter",
         "text length checker",
@@ -808,6 +999,39 @@
       "overviewTitle": "Browser-based dummy text generator",
       "overview": "Generate placeholder dummy text for mockups, wireframes, and layout testing. Choose a language and the exact character count you need to preview how text renders across different scripts.",
       "privacy": "Text is generated locally in your browser. Nothing is uploaded to oddkit's servers.",
+      "byFormatTitle": "Placeholder text by language",
+      "byFormat": [
+        {
+          "id": "lorem-ipsum-english",
+          "title": "English Lorem Ipsum",
+          "description": "Generate classic Lorem Ipsum-style placeholder text in English for layout and typography previews."
+        },
+        {
+          "id": "korean-placeholder-text",
+          "title": "Korean Placeholder Text",
+          "description": "Generate Korean filler text to preview how Hangul renders in your layout at any character count."
+        },
+        {
+          "id": "japanese-placeholder-text",
+          "title": "Japanese Placeholder Text",
+          "description": "Generate Japanese filler text to preview mixed hiragana and katakana rendering in your design."
+        },
+        {
+          "id": "chinese-simplified-placeholder-text",
+          "title": "Chinese (Simplified) Placeholder Text",
+          "description": "Generate Simplified Chinese filler text to preview character density and line wrapping."
+        },
+        {
+          "id": "chinese-traditional-placeholder-text",
+          "title": "Chinese (Traditional) Placeholder Text",
+          "description": "Generate Traditional Chinese filler text to preview character density and line wrapping."
+        },
+        {
+          "id": "spanish-placeholder-text",
+          "title": "Spanish Placeholder Text",
+          "description": "Generate Spanish filler text with accented characters for layout and typography previews."
+        }
+      ],
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Fill design mockups with realistic-looking placeholder copy",
@@ -832,7 +1056,7 @@
     },
     "meta": {
       "title": "Dummy Text Generator - oddkit",
-      "description": "Generate dummy placeholder text in multiple languages with an exact character count, directly in your browser. Nothing is uploaded to a server.",
+      "description": "Generate dummy text for mockups, wireframes, and layout tests right in your browser. Choose the language and the exact character count you need, then view and copy the result instantly. Text generation is processed locally in your browser and is never uploaded to a server.",
       "keywords": [
         "lorem ipsum generator",
         "dummy text generator",
@@ -954,6 +1178,7 @@
     "breadcrumb": {
       "root": "~/oddkit/tools"
     },
+    "relatedTools": "Related tools",
     "footer": "oddkit - odd, useful kit",
     "copyright": "© {year} {name}. All rights reserved.",
     "contact": "Contact",

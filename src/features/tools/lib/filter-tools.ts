@@ -4,7 +4,7 @@ export interface FilterableTool {
   title: string
   description: string
   tag: string
-  category: string
+  categories: readonly string[]
 }
 
 export interface ToolFilter {
@@ -19,11 +19,14 @@ export interface ToolFilter {
  * @param {ToolFilter} filter - Search query and selected category.
  * @returns {T[]} Tools matching both the query and category (AND).
  */
-export function filterTools<T extends FilterableTool>(tools: T[], { query, category }: ToolFilter): T[] {
+export function filterTools<T extends FilterableTool>(
+  tools: T[],
+  { query, category }: ToolFilter
+): T[] {
   const normalizedQuery = query.trim().toLowerCase()
 
   return tools.filter((tool) => {
-    if (category !== 'all' && tool.category !== category) return false
+    if (category !== 'all' && !tool.categories.includes(category)) return false
     if (!normalizedQuery) return true
 
     return (

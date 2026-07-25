@@ -5,19 +5,25 @@ const tools = [
     title: 'Dummy Image Generator',
     description: 'Create placeholder images locally',
     tag: '#image · #placeholder',
-    category: 'image',
+    categories: ['image'],
   },
   {
     title: 'Color Converter',
     description: 'Convert HEX, RGB, HSL, and OKLCH',
     tag: '#color · #convert',
-    category: 'color',
+    categories: ['color'],
   },
   {
     title: 'JSON Formatter',
     description: 'Format, minify, and validate JSON',
     tag: '#dev · #json',
-    category: 'dev',
+    categories: ['dev'],
+  },
+  {
+    title: 'Encoder · Decoder',
+    description: 'Encode and decode text with URL encoding and Base64',
+    tag: '#text · #encode',
+    categories: ['text', 'dev'],
   },
 ]
 
@@ -44,6 +50,16 @@ describe('filterTools', () => {
   test('filters by category', () => {
     const result = filterTools(tools, { query: '', category: 'image' })
     expect(result.map((tool) => tool.title)).toEqual(['Dummy Image Generator'])
+  })
+
+  test('includes a tool under every category it belongs to', () => {
+    expect(filterTools(tools, { query: '', category: 'text' }).map((tool) => tool.title)).toEqual([
+      'Encoder · Decoder',
+    ])
+    expect(filterTools(tools, { query: '', category: 'dev' }).map((tool) => tool.title)).toEqual([
+      'JSON Formatter',
+      'Encoder · Decoder',
+    ])
   })
 
   test('combines query and category with AND', () => {

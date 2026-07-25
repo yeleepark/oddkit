@@ -18,7 +18,7 @@ const tools = [
     id: 'dummy-image',
     num: '01',
     tag: '#image · #placeholder',
-    category: 'image' as const,
+    categories: ['image'] as const,
     href: '/tools/dummy-image',
     title: 'Dummy Image Generator',
     description: 'Create placeholder images',
@@ -27,7 +27,7 @@ const tools = [
     id: 'color-converter',
     num: '05',
     tag: '#color · #convert',
-    category: 'color' as const,
+    categories: ['color'] as const,
     href: '/tools/color-converter',
     title: 'Color Converter',
     description: 'Convert HEX, RGB, HSL, and OKLCH',
@@ -36,7 +36,7 @@ const tools = [
     id: 'json-formatter',
     num: '07',
     tag: '#dev · #json',
-    category: 'dev' as const,
+    categories: ['dev'] as const,
     href: '/tools/json-formatter',
     title: 'JSON Formatter',
     description: 'Format and validate JSON',
@@ -74,9 +74,7 @@ describe('ToolCatalogBrowser', () => {
     })
 
     expect(screen.getByRole('heading', { name: /JSON Formatter/ })).toBeInTheDocument()
-    expect(
-      screen.queryByRole('heading', { name: /Dummy Image Generator/ })
-    ).not.toBeInTheDocument()
+    expect(screen.queryByRole('heading', { name: /Dummy Image Generator/ })).not.toBeInTheDocument()
     expect(screen.queryByRole('heading', { name: /Color Converter/ })).not.toBeInTheDocument()
   })
 

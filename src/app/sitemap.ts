@@ -7,7 +7,7 @@ const STATIC_PATHS = ['/privacy', '/terms'] as const
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date()
-  const toolPaths = TOOL_CATALOG.filter((tool) => tool.enabled).map((tool) => tool.href)
+  const enabledTools = TOOL_CATALOG.filter((tool) => tool.enabled)
 
   return LOCALES.flatMap((locale) => [
     {
@@ -16,8 +16,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly' as const,
       priority: 1,
     },
-    ...toolPaths.map((path) => ({
-      url: getLocalizedUrl(locale, path),
+    ...enabledTools.map((tool) => ({
+      url: getLocalizedUrl(locale, tool.href),
       lastModified,
       changeFrequency: 'monthly' as const,
       priority: 0.8,

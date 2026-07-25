@@ -1,0 +1,1192 @@
+{
+  "site": {
+    "meta": {
+      "title": "oddkit",
+      "description": "Ein kleines Werkzeug-Set für die Arbeit. Nützliche browserbasierte Tools für Bildaufgaben und alltägliche Utility-Workflows.",
+      "keywords": [
+        "oddkit",
+        "Web-Tools",
+        "Browser-Tools",
+        "Arbeits-Toolkit",
+        "Bildwerkzeuge",
+        "Dienstprogramme"
+      ]
+    }
+  },
+  "home": {
+    "seoDescription": "oddkit ist ein browserbasiertes Toolkit für schnelle Design-, Entwicklungs- und Content-Aufgaben. Erstelle Platzhalterbilder, komprimiere Bilder und erledige kleine Utility-Workflows, ohne Dateien auf einen Server hochzuladen.",
+    "dummyImage": {
+      "description": "Erstelle einfarbige Bilder, Farbverläufe oder Muster und speichere sie als PNG/JPG/SVG/GIF"
+    },
+    "imageCompressor": {
+      "description": "Reduziere die Dateigröße von Bildern im Browser und lade optimierte JPG/PNG/WebP-Dateien herunter"
+    },
+    "imageConverter": {
+      "description": "Konvertiere Bilder direkt im Browser zwischen JPG, PNG und WebP"
+    },
+    "imageResizer": {
+      "description": "Ändere die Bildgröße nach Breite, Höhe oder Prozent, ohne Dateien hochzuladen"
+    },
+    "colorConverter": {
+      "description": "Konvertiere Farben direkt im Browser zwischen HEX, RGB, HSL und OKLCH"
+    },
+    "encoderDecoder": {
+      "description": "Codiere und decodiere Text mit URL-Encoding, Base64 und HTML-Entitäten"
+    },
+    "jsonFormatter": {
+      "description": "Formatiere, minimiere und validiere JSON lokal im Browser"
+    },
+    "timestampConverter": {
+      "description": "Wandle Unix-Zeitstempel in lesbare Daten um und zurück, mit Ortszeit und UTC"
+    },
+    "characterCounter": {
+      "description": "Zähle die Zeichen deines Textes, mit und ohne Leerzeichen."
+    },
+    "dummyText": {
+      "description": "Erzeuge Platzhaltertext in einer Sprache deiner Wahl mit einer exakten Zeichenanzahl"
+    },
+    "promptComment": "{count} lokale Browser-Tools",
+    "heroTitle": "Nützliche Tools, genau dann, wenn du sie brauchst.",
+    "search": {
+      "placeholder": "Tools durchsuchen...",
+      "ariaLabel": "Tools durchsuchen"
+    },
+    "categories": {
+      "all": "Alle",
+      "image": "Bild",
+      "color": "Farbe",
+      "text": "Text",
+      "dev": "Dev"
+    },
+    "noResults": {
+      "title": "Keine Tools gefunden",
+      "reset": "Filter zurücksetzen"
+    },
+    "meta": {
+      "title": "oddkit - Ein kleines Werkzeug-Set für die Arbeit",
+      "description": "Nutze kleine browserbasierte Tools für Bilderzeugung, -kompression, -konvertierung, -größenänderung und alltägliche Arbeitsaufgaben.",
+      "keywords": [
+        "oddkit",
+        "Web-Tools",
+        "Browser-Tools",
+        "Bildwerkzeuge",
+        "Platzhalterbild-Generator",
+        "Bildkompressor",
+        "Bildkonverter",
+        "Bildgrößenänderung"
+      ]
+    }
+  },
+  "dummyImage": {
+    "title": "Platzhalterbild-Generator",
+    "description": "Erstelle einfarbige Bilder, Farbverläufe oder Muster und speichere sie im gewünschten Format.",
+    "preview": "Vorschau",
+    "controls": {
+      "type": "Typ",
+      "solid": "Einfarbig",
+      "gradient": "Verlauf",
+      "pattern": "Muster",
+      "size": "Größe",
+      "bgColor": "Hintergrund",
+      "startColor": "Startfarbe",
+      "endColor": "Endfarbe",
+      "fgColor": "Vordergrund",
+      "direction": "Richtung",
+      "vertical": "Vertikal",
+      "horizontal": "Horizontal",
+      "diagonal": "Diagonal",
+      "patternStyle": "Stil",
+      "grid": "Raster",
+      "dots": "Punkte",
+      "stripes": "Streifen",
+      "text": "Text (Standard: Größe)",
+      "fontSize": "Schriftgröße: {size}px",
+      "format": "Download-Format"
+    },
+    "download": {
+      "generating": "Wird erstellt...",
+      "button": "Als {format} herunterladen"
+    },
+    "seo": {
+      "overviewTitle": "Browserbasierter Platzhalterbild-Generator",
+      "overview": "Erstelle Platzhalterbilder für Mockups, Layouts, Tests und Design-Entwürfe direkt in deinem Browser. Wähle eine einfarbige Füllung, einen Verlauf oder ein Muster, passe Größe und Text an und lade das Ergebnis im gewünschten Format herunter.",
+      "privacy": "Bilder werden lokal im Browser erzeugt. Die gewählten Farben, Abmessungen, Texte und erzeugten Dateien werden nicht auf einen Server hochgeladen.",
+      "formatsTitle": "Unterstützte Formate",
+      "formats": "Downloads als PNG, JPG, JPEG, WebP, SVG und GIF werden unterstützt.",
+      "embedTitle": "Überall einbetten",
+      "embed": "Jede Größe und jedes Format ist auch als direkte Bild-URL verfügbar — kein Download oder interaktives Tool nötig. Einfach direkt in ein img-Tag, README oder Mockup einsetzen.",
+      "embedHint": "Größe: 1–4000px pro Seite. Format: png, jpg oder webp. Wird zwischengespeichert und bei wiederholten Anfragen sofort ausgeliefert.",
+      "useCasesTitle": "Häufige Anwendungsfälle",
+      "useCases": [
+        "Platzhalterbilder für Website- und App-Layouts",
+        "Mockup-Assets für Design-Entwürfe",
+        "Testbilder für Entwicklungs-Workflows"
+      ],
+      "faqTitle": "FAQ",
+      "faq": [
+        {
+          "question": "Kann ich die erzeugten Bilder in kommerziellen Projekten verwenden?",
+          "answer": "Ja. Die erzeugten Platzhalterbilder basieren auf deinen gewählten Einstellungen und können in deinen eigenen Projekten verwendet werden."
+        },
+        {
+          "question": "Werden meine Bilder zu oddkit hochgeladen?",
+          "answer": "Nein. Bilderzeugung und Downloads laufen in deinem Browser ab."
+        },
+        {
+          "question": "Welche Bildformate kann ich herunterladen?",
+          "answer": "Du kannst PNG-, JPG-, JPEG-, WebP-, SVG- und GIF-Dateien herunterladen."
+        },
+        {
+          "question": "Kann ich ein Platzhalterbild verwenden, ohne das Tool zu öffnen?",
+          "answer": "Ja. Verwende die URL /placeholder/{width}x{height}.{format} direkt in einem <img>-Tag — sie rendert das Bild bei Anfrage, ohne dass die Seite besucht werden muss."
+        }
+      ]
+    },
+    "ui": {
+      "eyebrow": "// Platzhalter-Fabrik",
+      "captionAction": "{type}"
+    },
+    "meta": {
+      "title": "Platzhalterbild-Generator - oddkit",
+      "description": "Erstelle Platzhalterbilder mit Volltonfarben, Verläufen, Mustern und Text direkt in deinem Browser. Lege die genaue Größe und Farben fest, die du brauchst, und speichere das Ergebnis als PNG, JPG, WebP, SVG oder GIF. Alles läuft lokal in deinem Browser, nichts wird auf einen Server hochgeladen.",
+      "keywords": [
+        "Platzhalterbild-Generator",
+        "Dummy-Bild-Generator",
+        "Bildplatzhalter",
+        "Mockup-Bild",
+        "Browser-Bildtool",
+        "oddkit"
+      ]
+    }
+  },
+  "imageCompressor": {
+    "title": "Bildkompressor",
+    "description": "Reduziere die Dateigröße von Bildern lokal im Browser. Passe Qualität, maximale Abmessungen und Ausgabeformat an, bevor du das optimierte Bild herunterlädst.",
+    "controls": {
+      "image": "Bild",
+      "supported": "Unterstützt JPG-, PNG- und WebP-Bilder.",
+      "mode": "Kompressionsmodus",
+      "targetSize": "Ziel-Dateigröße",
+      "targetHint": "oddkit versucht, das beste Bild unter {size} zu erzeugen.",
+      "pngTargetWarning": "PNG ist verlustfrei, daher reduziert der Zielgrößen-Modus die Dateigröße möglicherweise nicht zuverlässig. WebP oder JPG wird empfohlen.",
+      "quality": "Qualität: {quality}%",
+      "maxSize": "Maximale Abmessungen",
+      "format": "Ausgabeformat"
+    },
+    "modes": {
+      "manual": "Manuelle Qualität",
+      "target": "Zielgröße"
+    },
+    "formats": {
+      "original": "Originalformat",
+      "jpeg": "JPG",
+      "png": "PNG",
+      "webp": "WebP"
+    },
+    "actions": {
+      "compress": "Bild komprimieren",
+      "compressing": "Wird komprimiert...",
+      "download": "Komprimiertes Bild herunterladen"
+    },
+    "preview": {
+      "empty": "Lade ein Bild hoch, um es hier in der Vorschau zu sehen.",
+      "alt": "Vorschau des ausgewählten Bildes"
+    },
+    "stats": {
+      "original": "Original",
+      "compressed": "Komprimiert",
+      "saved": "Eingespart",
+      "output": "Ausgabe",
+      "quality": "Qualität",
+      "target": "Ziel",
+      "targetReached": "Erreicht",
+      "targetMissed": "Nächstliegendes Ergebnis"
+    },
+    "errors": {
+      "unsupported": "Dieser Dateityp wird nicht unterstützt. Wähle ein JPG-, PNG- oder WebP-Bild.",
+      "compress": "Dieses Bild konnte nicht komprimiert werden. Versuche eine andere Datei oder ein anderes Format."
+    },
+    "seo": {
+      "overviewTitle": "Browserbasierter Bildkompressor",
+      "overview": "Komprimiere Bilder für Websites, Apps, E-Mails und Content-Workflows, ohne Dateien auf einen Server hochzuladen. Wähle die Bildqualität, lege maximale Abmessungen fest und konvertiere die Ausgabe in JPG, PNG oder WebP.",
+      "privacy": "Bilder werden lokal in deinem Browser verarbeitet. Die ausgewählte Datei und das komprimierte Ergebnis werden nicht zu oddkit hochgeladen.",
+      "formatsTitle": "Unterstützte Formate",
+      "formats": "JPG-, PNG- und WebP-Eingabebilder werden unterstützt. Die Ausgabe kann das Originalformat beibehalten oder in JPG, PNG oder WebP umgewandelt werden.",
+      "byFormatTitle": "Nach Format komprimieren",
+      "byFormat": [
+        {
+          "id": "compress-jpg",
+          "title": "JPG komprimieren",
+          "description": "Verkleinere JPG-Fotos und Screenshots, indem du die Qualität senkst oder eine Ziel-Dateigröße festlegst."
+        },
+        {
+          "id": "compress-png",
+          "title": "PNG komprimieren",
+          "description": "PNG-Kompression ist verlustfrei und begrenzt — verkleinere die Bildgröße oder konvertiere zu WebP, um die Dateigröße zu senken."
+        },
+        {
+          "id": "compress-webp",
+          "title": "WebP komprimieren",
+          "description": "Passe die WebP-Qualität so an, dass die kleinste Datei entsteht, die im Web trotzdem scharf aussieht."
+        }
+      ],
+      "useCasesTitle": "Häufige Anwendungsfälle",
+      "useCases": [
+        "Bildgewicht der Website vor der Veröffentlichung reduzieren",
+        "Screenshots und Content-Bilder optimieren",
+        "Kleinere Assets für Prototypen und Dokumentation erstellen"
+      ],
+      "faqTitle": "FAQ",
+      "faq": [
+        {
+          "question": "Werden meine Bilder zu oddkit hochgeladen?",
+          "answer": "Nein. Die Komprimierung läuft lokal in deinem Browser über Canvas."
+        },
+        {
+          "question": "Welche Formate kann ich komprimieren?",
+          "answer": "Du kannst JPG-, PNG- und WebP-Bilder komprimieren und die Ausgabe als JPG, PNG oder WebP herunterladen."
+        },
+        {
+          "question": "Warum kann die PNG-Ausgabe größer als das Original sein?",
+          "answer": "PNG ist verlustfrei, daher verkleinert eine reduzierte Qualität die Datei möglicherweise nicht wie bei JPG oder WebP. Nutze WebP oder JPG für stärkere Kompression."
+        }
+      ]
+    },
+    "ui": {
+      "eyebrow": "// leichter machen",
+      "captionAction": "komprimieren"
+    },
+    "meta": {
+      "title": "Bildkompressor - oddkit",
+      "description": "Komprimiere JPG-, PNG- und WebP-Bilder in deinem Browser, um die Dateigröße zu verringern. Lege eine Zielgröße oder einen Qualitätswert fest und wähle das gewünschte Ausgabeformat. Vergleiche die Größe vor und nach der Komprimierung – alles sicher verarbeitet, ohne etwas auf einen Server hochzuladen.",
+      "keywords": [
+        "Bildkompressor",
+        "Bild komprimieren",
+        "Bildgröße reduzieren",
+        "Ziel-Bildgröße",
+        "WebP-Kompressor",
+        "Browser-Bildtool",
+        "oddkit"
+      ]
+    }
+  },
+  "imageConverter": {
+    "title": "Bildkonverter",
+    "description": "Konvertiere JPG-, PNG- und WebP-Bilder lokal in deinem Browser. Wähle Ausgabeformat und Qualität und lade die konvertierte Datei herunter.",
+    "controls": {
+      "image": "Bild",
+      "supported": "Unterstützt JPG-, PNG- und WebP-Bilder.",
+      "format": "Ausgabeformat",
+      "quality": "Qualität: {quality}%"
+    },
+    "formats": {
+      "jpeg": "JPG",
+      "png": "PNG",
+      "webp": "WebP"
+    },
+    "actions": {
+      "convert": "Bild konvertieren",
+      "converting": "Wird konvertiert...",
+      "download": "Konvertiertes Bild herunterladen"
+    },
+    "preview": {
+      "empty": "Lade ein Bild hoch, um es hier in der Vorschau zu sehen.",
+      "alt": "Vorschau des ausgewählten Bildes"
+    },
+    "stats": {
+      "original": "Original",
+      "output": "Ausgabe",
+      "format": "Format",
+      "dimensions": "Abmessungen"
+    },
+    "errors": {
+      "unsupported": "Dieser Dateityp wird nicht unterstützt. Wähle ein JPG-, PNG- oder WebP-Bild.",
+      "convert": "Dieses Bild konnte nicht konvertiert werden. Versuche eine andere Datei oder ein anderes Format."
+    },
+    "seo": {
+      "overviewTitle": "Browserbasierter Bildkonverter",
+      "overview": "Konvertiere Bilder für Websites, Apps, Dokumente und Content-Workflows, ohne Dateien auf einen Server hochzuladen. Wähle JPG-, PNG- oder WebP-Ausgabe und passe die Qualität an, wenn das Format sie unterstützt.",
+      "privacy": "Bilder werden lokal in deinem Browser konvertiert. Die ausgewählte Datei und das konvertierte Ergebnis werden nicht zu oddkit hochgeladen.",
+      "formatsTitle": "Unterstützte Formate",
+      "formats": "JPG-, PNG- und WebP-Eingabebilder werden unterstützt. Die Ausgabe kann JPG, PNG oder WebP sein.",
+      "conversionsTitle": "Häufige Umwandlungen",
+      "conversions": [
+        {
+          "id": "png-to-jpg",
+          "title": "PNG zu JPG",
+          "description": "Wandle PNG in JPG um, um die Dateigröße von Fotos und Screenshots zu verkleinern, die keine Transparenz benötigen."
+        },
+        {
+          "id": "png-to-webp",
+          "title": "PNG zu WebP",
+          "description": "Wandle PNG in WebP um für kleinere, moderne Webbilder, die weiterhin Transparenz unterstützen."
+        },
+        {
+          "id": "jpg-to-png",
+          "title": "JPG zu PNG",
+          "description": "Wandle JPG in PNG um, wenn du eine verlustfreie Kopie brauchst oder später Transparenz hinzufügen möchtest."
+        },
+        {
+          "id": "jpg-to-webp",
+          "title": "JPG zu WebP",
+          "description": "Wandle JPG in WebP um, um die Dateigröße bei weiterhin hoher Fotoqualität weiter zu reduzieren."
+        },
+        {
+          "id": "webp-to-jpg",
+          "title": "WebP zu JPG",
+          "description": "Wandle WebP in JPG um für Tools, E-Mail-Clients oder ältere Plattformen, die WebP nicht unterstützen."
+        },
+        {
+          "id": "webp-to-png",
+          "title": "WebP zu PNG",
+          "description": "Wandle WebP in PNG um für eine verlustfreie, weitgehend kompatible Datei zum Bearbeiten oder Drucken."
+        }
+      ],
+      "useCasesTitle": "Häufige Anwendungsfälle",
+      "useCases": [
+        "WebP-Bilder für schnellere Webseiten erstellen",
+        "Screenshots und Design-Assets in JPG oder PNG umwandeln",
+        "Kompatible Bilddateien für Formulare und Dokumente vorbereiten"
+      ],
+      "faqTitle": "FAQ",
+      "faq": [
+        {
+          "question": "Werden meine Bilder zu oddkit hochgeladen?",
+          "answer": "Nein. Die Konvertierung läuft lokal in deinem Browser über Canvas."
+        },
+        {
+          "question": "Welche Formate kann ich konvertieren?",
+          "answer": "Du kannst JPG-, PNG- und WebP-Bilder öffnen und die Ausgabe als JPG, PNG oder WebP herunterladen."
+        },
+        {
+          "question": "Warum hat PNG keinen Qualitätsregler?",
+          "answer": "PNG-Ausgabe ist in der Browser-Canvas-API verlustfrei, daher gelten Qualitätseinstellungen hauptsächlich für JPG und WebP."
+        }
+      ]
+    },
+    "ui": {
+      "eyebrow": "// lokal neu codieren",
+      "captionAction": "konvertieren"
+    },
+    "meta": {
+      "title": "Bildkonverter - oddkit",
+      "description": "Konvertiere JPG-, PNG- und WebP-Bilder direkt in deinem Browser. Wähle das gewünschte Ausgabeformat und die Qualität und sieh dir das Ergebnis sofort in der Vorschau an. Dateien werden lokal in deinem Browser verarbeitet statt auf einen Server hochgeladen, das macht es schnell und sicher.",
+      "keywords": [
+        "Bildkonverter",
+        "Bild konvertieren",
+        "jpg zu webp",
+        "png zu webp",
+        "WebP-Konverter",
+        "Browser-Bildtool",
+        "oddkit"
+      ]
+    }
+  },
+  "imageResizer": {
+    "title": "Bildgrößenänderung",
+    "description": "Ändere die Größe von JPG-, PNG- und WebP-Bildern lokal in deinem Browser. Lege eigene Abmessungen fest, behalte das Seitenverhältnis bei und wähle das Ausgabeformat.",
+    "controls": {
+      "image": "Bild",
+      "supported": "Unterstützt JPG-, PNG- und WebP-Bilder.",
+      "size": "Größe",
+      "keepAspectRatio": "Seitenverhältnis beibehalten",
+      "format": "Ausgabeformat",
+      "quality": "Qualität: {quality}%"
+    },
+    "formats": {
+      "original": "Originalformat",
+      "jpeg": "JPG",
+      "png": "PNG",
+      "webp": "WebP"
+    },
+    "actions": {
+      "resize": "Bildgröße ändern",
+      "resizing": "Größe wird geändert...",
+      "download": "Größenangepasstes Bild herunterladen"
+    },
+    "preview": {
+      "empty": "Lade ein Bild hoch, um es hier in der Vorschau zu sehen.",
+      "alt": "Vorschau des ausgewählten Bildes"
+    },
+    "stats": {
+      "original": "Original",
+      "output": "Ausgabe",
+      "originalSize": "Originalgröße",
+      "outputSize": "Ausgabegröße"
+    },
+    "errors": {
+      "unsupported": "Dieser Dateityp wird nicht unterstützt. Wähle ein JPG-, PNG- oder WebP-Bild.",
+      "read": "Dieses Bild konnte nicht gelesen werden. Versuche eine andere Datei.",
+      "resize": "Die Größe dieses Bildes konnte nicht geändert werden. Versuche eine andere Datei oder kleinere Abmessungen."
+    },
+    "seo": {
+      "overviewTitle": "Browserbasierte Bildgrößenänderung",
+      "overview": "Ändere die Größe von Bildern für Webseiten, Profile, Dokumente, Thumbnails und Publishing-Workflows, ohne Dateien auf einen Server hochzuladen. Gib exakte Abmessungen ein oder nutze Prozent-Voreinstellungen.",
+      "privacy": "Bilder werden lokal in deinem Browser in der Größe angepasst. Die ausgewählte Datei und das Ergebnis werden nicht zu oddkit hochgeladen.",
+      "formatsTitle": "Unterstützte Formate",
+      "formats": "JPG-, PNG- und WebP-Eingabebilder werden unterstützt. Die Ausgabe kann das Originalformat beibehalten oder in JPG, PNG oder WebP umgewandelt werden.",
+      "byFormatTitle": "Nach Format Größe ändern",
+      "byFormat": [
+        {
+          "id": "resize-jpg",
+          "title": "JPG-Größe ändern",
+          "description": "Ändere die Größe von JPG-Fotos auf exakte Abmessungen oder einen Prozentsatz, während das Seitenverhältnis erhalten bleibt."
+        },
+        {
+          "id": "resize-png",
+          "title": "PNG-Größe ändern",
+          "description": "Ändere die Größe von PNG-Bildern und Screenshots ohne Qualitätsverlust und konvertiere bei Bedarf zu JPG oder WebP."
+        },
+        {
+          "id": "resize-webp",
+          "title": "WebP-Größe ändern",
+          "description": "Ändere die Größe von WebP-Bildern für Webseiten und Apps und halte die Dateigröße dabei klein."
+        }
+      ],
+      "useCasesTitle": "Häufige Anwendungsfälle",
+      "useCases": [
+        "Thumbnails und Vorschaubilder erstellen",
+        "Profil-, Banner- und Dokumentenbilder in der Größe anpassen",
+        "Abmessungen vor der Online-Veröffentlichung von Bildern reduzieren"
+      ],
+      "faqTitle": "FAQ",
+      "faq": [
+        {
+          "question": "Werden meine Bilder zu oddkit hochgeladen?",
+          "answer": "Nein. Die Größenänderung läuft lokal in deinem Browser über Canvas."
+        },
+        {
+          "question": "Kann ich das ursprüngliche Seitenverhältnis beibehalten?",
+          "answer": "Ja. Seitenverhältnis beibehalten ist standardmäßig aktiviert und aktualisiert die zugehörige Abmessung automatisch."
+        },
+        {
+          "question": "Kann die Größenänderung auch die Dateigröße reduzieren?",
+          "answer": "Oft ja. Kleinere Abmessungen reduzieren meist die Dateigröße, besonders bei JPG- oder WebP-Ausgabe."
+        }
+      ]
+    },
+    "ui": {
+      "eyebrow": "// Thumbnail-Mathematik",
+      "captionAction": "Größe ändern"
+    },
+    "meta": {
+      "title": "Bildgrößenänderung - oddkit",
+      "description": "Passe Breite und Höhe von JPG-, PNG- und WebP-Bildern frei in deinem Browser an. Behalte das Seitenverhältnis bei oder skaliere prozentual, und wähle das gewünschte Ausgabeformat. Alles wird lokal verarbeitet, sodass nichts auf einen Server hochgeladen wird.",
+      "keywords": [
+        "Bildgröße ändern",
+        "Bild verkleinern",
+        "Bildgröße anpassen",
+        "Bildabmessungen",
+        "Seitenverhältnis Bild",
+        "Browser-Bildtool",
+        "oddkit"
+      ]
+    }
+  },
+  "colorConverter": {
+    "title": "Farbkonverter",
+    "description": "Konvertiere Farben zwischen HEX, RGB, HSL und OKLCH, sieh dir das Ergebnis in der Vorschau an und kopiere jeden Wert. Alles läuft lokal in deinem Browser.",
+    "controls": {
+      "input": "Farbeingabe",
+      "picker": "Farbe wählen",
+      "placeholder": "#7c5cff, rgb(124 92 255), hsl(255 100% 68%)...",
+      "supported": "Akzeptiert HEX-, RGB(A)-, HSL(A)- und OKLCH-Farbwerte."
+    },
+    "formats": {
+      "hex": "HEX",
+      "rgb": "RGB",
+      "hsl": "HSL",
+      "oklch": "OKLCH"
+    },
+    "actions": {
+      "copy": "Kopieren",
+      "copied": "Kopiert"
+    },
+    "errors": {
+      "invalid": "Gib eine gültige HEX-, RGB-, HSL- oder OKLCH-Farbe ein."
+    },
+    "seo": {
+      "overviewTitle": "Browserbasierter Farbkonverter",
+      "overview": "Konvertiere Farben zwischen HEX, RGB, HSL und OKLCH beim UI-Design, CSS-Schreiben oder Prüfen von Markenfarben. Gib einen unterstützten Wert ein oder wähle ihn aus und sieh, wie sich alle gleichwertigen Werte sofort aktualisieren.",
+      "privacy": "Farben werden lokal in deinem Browser konvertiert. Es werden keine Farbwerte zu oddkit hochgeladen.",
+      "formatsTitle": "Unterstützte Formate",
+      "formats": "Liest HEX (3/4/6/8-stellig), rgb()/rgba(), hsl()/hsla() und oklch() ein, inklusive Alphawerten, und gibt alle vier Formate aus.",
+      "conversionsTitle": "Häufige Umwandlungen",
+      "conversions": [
+        {
+          "id": "hex-to-rgb",
+          "title": "HEX zu RGB",
+          "description": "Wandle HEX-Farbcodes in rgb() um, für CSS, Canvas oder Design-Tools, die RGB-Kanäle erwarten."
+        },
+        {
+          "id": "rgb-to-hex",
+          "title": "RGB zu HEX",
+          "description": "Wandle rgb()- oder rgba()-Werte in einen HEX-Code um, für die Designübergabe oder direkte Verwendung in CSS."
+        },
+        {
+          "id": "hex-to-hsl",
+          "title": "HEX zu HSL",
+          "description": "Wandle HEX in hsl() um, um Farbton, Sättigung und Helligkeit unabhängig voneinander anzupassen."
+        },
+        {
+          "id": "rgb-to-hsl",
+          "title": "RGB zu HSL",
+          "description": "Wandle rgb() in hsl() um, wenn du Helligkeit oder Sättigung anpassen willst, ohne den Farbton zu ändern."
+        },
+        {
+          "id": "hex-to-oklch",
+          "title": "HEX zu OKLCH",
+          "description": "Wandle HEX in oklch() um, für wahrnehmungsgleichmäßige Farbanpassungen in modernem CSS."
+        },
+        {
+          "id": "hsl-to-oklch",
+          "title": "HSL zu OKLCH",
+          "description": "Wandle hsl() in oklch() um, um von einem älteren Farbraum zu einem breiten, wahrnehmungsgleichmäßigen Farbraum zu wechseln."
+        }
+      ],
+      "useCasesTitle": "Häufige Anwendungsfälle",
+      "useCases": [
+        "Farben aus Design-Tools in CSS-taugliche Werte übersetzen",
+        "Alpha-Transparenz über verschiedene Formate hinweg prüfen",
+        "OKLCH-Werte für moderne, wahrnehmungsgleichmäßige Farben erkunden"
+      ],
+      "faqTitle": "FAQ",
+      "faq": [
+        {
+          "question": "Werden meine Farben zu oddkit hochgeladen?",
+          "answer": "Nein. Die Konvertierung läuft lokal in deinem Browser."
+        },
+        {
+          "question": "Wird Alpha-Transparenz unterstützt?",
+          "answer": "Ja. HEX, RGB, HSL und OKLCH unterstützen alle einen Alphakanal, der bei jedem konvertierten Wert erhalten bleibt."
+        },
+        {
+          "question": "Was passiert, wenn ich eine ungültige Farbe eingebe?",
+          "answer": "Das Tool zeigt eine klare Fehlermeldung an, statt abzustürzen, sodass du die Eingabe korrigieren kannst, ohne deinen Fortschritt zu verlieren."
+        }
+      ]
+    },
+    "ui": {
+      "eyebrow": "// Farbe, übersetzt"
+    },
+    "meta": {
+      "title": "Farbkonverter - oddkit",
+      "description": "Wandle HEX-, RGB-, HSL- und OKLCH-Farbwerte direkt in deinem Browser ineinander um. Gib einen Wert inklusive Alpha-Transparenz ein, und alle Formate werden gemeinsam in Echtzeit aktualisiert. Kopiere jeden umgewandelten Wert mit einem Klick und verwende ihn direkt in deinem CSS.",
+      "keywords": [
+        "Farbkonverter",
+        "hex zu rgb",
+        "rgb zu hsl",
+        "OKLCH-Konverter",
+        "CSS-Farbtool",
+        "Browser-Farbtool",
+        "oddkit"
+      ]
+    }
+  },
+  "encoderDecoder": {
+    "title": "Encoder · Decoder",
+    "description": "Codiere und decodiere Text mit URL-Encoding, Base64 oder HTML-Entitäten, alles lokal in deinem Browser.",
+    "controls": {
+      "mode": "Modus",
+      "direction": "Richtung",
+      "input": "Eingabe",
+      "inputPlaceholder": "Text hier einfügen oder eingeben…",
+      "output": "Ausgabe",
+      "outputPlaceholder": "Das Ergebnis erscheint hier"
+    },
+    "modes": {
+      "url": "URL",
+      "base64": "Base64",
+      "html": "HTML-Entität"
+    },
+    "directions": {
+      "encode": "Codieren",
+      "decode": "Decodieren"
+    },
+    "actions": {
+      "copy": "Ausgabe kopieren",
+      "copied": "Kopiert!"
+    },
+    "errors": {
+      "invalidUrl": "Dieser Text ist keine gültige URL-codierte Eingabe. Prüfe auf unvollständige oder fehlerhafte %-Sequenzen.",
+      "invalidBase64": "Dieser Text ist kein gültiges Base64. Nur Buchstaben, Zahlen, +, / und = sind erlaubt, in Vierergruppen.",
+      "invalidHtmlEntity": "Unbekannte HTML-Entität: {token}",
+      "generic": "Dieser Text konnte nicht verarbeitet werden. Versuche eine andere Eingabe."
+    },
+    "seo": {
+      "overviewTitle": "Browserbasierter Text-Encoder und -Decoder",
+      "overview": "Codiere und decodiere kleine Textausschnitte für URLs, Query-Strings, Embeds und API-Payloads, ohne etwas auf einen Server hochzuladen. Wechsle zwischen URL-Encoding, Base64 und HTML-Entitäten und sieh das Ergebnis sofort.",
+      "privacy": "Text wird lokal in deinem Browser codiert und decodiert. Nichts von dem, was du eingibst, wird zu oddkit hochgeladen.",
+      "modesTitle": "Unterstützte Modi",
+      "modes": "URL-Encoding, Base64 und HTML-Entity-Encoding werden in beide Richtungen unterstützt.",
+      "conversionsTitle": "Häufige Umwandlungen",
+      "conversions": [
+        {
+          "id": "url-encode",
+          "title": "URL-Encoding",
+          "description": "Kodiere Sonderzeichen und Leerzeichen in einer Zeichenkette als Prozent-Encoding, damit sie sicher in einer URL oder einem Query-Parameter verwendet werden kann."
+        },
+        {
+          "id": "url-decode",
+          "title": "URL-Decoding",
+          "description": "Dekodiere eine prozent-kodierte URL oder Query-String zurück in lesbaren Text."
+        },
+        {
+          "id": "base64-encode",
+          "title": "Base64-Encoding",
+          "description": "Kodiere Klartext in Base64, um ihn in JSON, Data-URIs oder Authorization-Headern einzubetten."
+        },
+        {
+          "id": "base64-decode",
+          "title": "Base64-Decoding",
+          "description": "Dekodiere eine Base64-Zeichenkette zurück in lesbaren Klartext."
+        },
+        {
+          "id": "html-encode",
+          "title": "HTML-Entity-Encoding",
+          "description": "Escape Zeichen wie <, > und & als HTML-Entitäten, damit Text sicher innerhalb von Markup dargestellt wird."
+        },
+        {
+          "id": "html-decode",
+          "title": "HTML-Entity-Decoding",
+          "description": "Wandle HTML-Entitäten wie &amp; und &lt; zurück in ihre ursprünglichen Zeichen um."
+        }
+      ],
+      "useCasesTitle": "Häufige Anwendungsfälle",
+      "useCases": [
+        "Query-String-Werte für URLs und API-Anfragen vorbereiten",
+        "Base64-Payloads aus Tokens, Logs oder Konfigurationen decodieren",
+        "HTML-Entitäten escapen oder unescapen, bevor Text in Markup eingebettet wird"
+      ],
+      "faqTitle": "FAQ",
+      "faq": [
+        {
+          "question": "Wird mein Text zu oddkit hochgeladen?",
+          "answer": "Nein. Codieren und Decodieren laufen lokal in deinem Browser."
+        },
+        {
+          "question": "Was passiert, wenn ich eine ungültige Eingabe einfüge?",
+          "answer": "Das Tool zeigt eine klare Fehlermeldung, die erklärt, warum der Text nicht decodiert werden kann, statt stillschweigend zu scheitern."
+        },
+        {
+          "question": "Kann ich das Ergebnis kopieren?",
+          "answer": "Ja. Nutze die Kopieren-Schaltfläche, um die Ausgabe in die Zwischenablage zu kopieren."
+        }
+      ]
+    },
+    "ui": {
+      "eyebrow": "// Text drahttauglich machen"
+    },
+    "meta": {
+      "title": "Encoder · Decoder - oddkit",
+      "description": "Codiere oder decodiere Text mit URL-Encoding, Base64 oder HTML-Entitäten direkt in deinem Browser. Wechsle den Modus, und das Ergebnis wird sofort aktualisiert – bereit zum Kopieren mit einem Klick. Deine Eingabe wird nie an einen Server gesendet und vollständig in deinem Browser verarbeitet.",
+      "keywords": [
+        "URL-Encoder",
+        "URL-Decoder",
+        "Base64-Encoder",
+        "Base64-Decoder",
+        "HTML-Entity-Encoder",
+        "HTML-Entity-Decoder",
+        "Text-Encoder",
+        "Browser-Texttool",
+        "oddkit"
+      ]
+    }
+  },
+  "jsonFormatter": {
+    "title": "JSON-Formatierer & Validator",
+    "description": "Formatiere, minimiere und validiere JSON lokal in deinem Browser. Sorge für saubere Einrückung, komprimiere JSON auf eine Zeile oder finde Syntaxfehler mit Zeilen- und Spaltenangaben.",
+    "controls": {
+      "inputLabel": "Eingabe",
+      "outputLabel": "Ausgabe",
+      "placeholder": "JSON hier einfügen oder eingeben…",
+      "outputPlaceholder": "Formatiertes JSON erscheint hier.",
+      "charCount": "{count} Zeichen"
+    },
+    "modes": {
+      "format": "Formatieren",
+      "minify": "Minimieren"
+    },
+    "actions": {
+      "clear": "Leeren",
+      "copy": "Ausgabe kopieren",
+      "copied": "Kopiert!"
+    },
+    "status": {
+      "empty": "Warte auf Eingabe",
+      "valid": "Gültiges JSON",
+      "invalid": "Ungültiges JSON"
+    },
+    "errors": {
+      "at": "{message} (Zeile {line}, Spalte {column})",
+      "atPosition": "{message} (Position {position})",
+      "plain": "{message}"
+    },
+    "seo": {
+      "overviewTitle": "Browserbasierter JSON-Formatierer",
+      "overview": "Räume unübersichtliche API-Antworten, Konfigurationsdateien und Logs auf, indem du JSON mit konsistenter Einrückung formatierst, oder komprimiere es auf eine Zeile für Speicherung und Transport. Das Parsen läuft lokal über die native JSON-Engine deines Browsers.",
+      "privacy": "Eingefügtes JSON wird lokal in deinem Browser verarbeitet. Es wird nie zu den Servern von oddkit hochgeladen.",
+      "byFormatTitle": "Hauptfunktionen",
+      "byFormat": [
+        {
+          "id": "json-validator",
+          "title": "JSON-Validator",
+          "description": "Prüft, ob eine JSON-Zeichenkette gültig ist, mit genauer Zeile und Spalte bei einem Syntaxfehler."
+        },
+        {
+          "id": "json-beautifier",
+          "title": "JSON-Beautifier",
+          "description": "Formatiert minifiziertes oder einzeiliges JSON mit konsistenter Einrückung, damit es leicht lesbar ist."
+        },
+        {
+          "id": "json-minifier",
+          "title": "JSON-Minifier",
+          "description": "Komprimiert JSON auf eine Zeile ohne zusätzliche Leerzeichen, für kleinere Payloads und Speicherbedarf."
+        }
+      ],
+      "useCasesTitle": "Häufige Anwendungsfälle",
+      "useCases": [
+        "API-Antworten zur Fehlersuche übersichtlich formatieren",
+        "JSON-Konfiguration vor dem Ausliefern minimieren",
+        "Die genaue Zeile finden, die einen JSON-Syntaxfehler verursacht"
+      ],
+      "faqTitle": "FAQ",
+      "faq": [
+        {
+          "question": "Wird mein JSON irgendwohin hochgeladen?",
+          "answer": "Nein. Parsen, Formatieren und Minimieren laufen komplett lokal in deinem Browser über JSON.parse und JSON.stringify."
+        },
+        {
+          "question": "Was passiert, wenn mein JSON ungültig ist?",
+          "answer": "oddkit zeigt einen Validierungsfehler mit der ungefähren Zeile und Spalte, an der das Parsen fehlgeschlagen ist, ohne abzustürzen."
+        },
+        {
+          "question": "Kann ich das Ergebnis kopieren?",
+          "answer": "Ja. Nutze die Schaltfläche Ausgabe kopieren, um das formatierte oder minimierte JSON in die Zwischenablage zu kopieren."
+        }
+      ]
+    },
+    "ui": {
+      "eyebrow": "// Kommadetektiv"
+    },
+    "meta": {
+      "title": "JSON-Formatierer & Validator - oddkit",
+      "description": "Räume JSON auf und validiere es direkt in deinem Browser. Formatiere es mit einheitlicher Einrückung für bessere Lesbarkeit oder komprimiere es auf eine Zeile, und erhalte bei Syntaxfehlern die genaue Zeile und Spalte. Eingefügtes JSON wird nie zu einem Server hochgeladen und vollständig in deinem Browser verarbeitet.",
+      "keywords": [
+        "JSON-Formatierer",
+        "JSON-Validator",
+        "JSON-Minimierer",
+        "JSON formatieren",
+        "JSON-Linter",
+        "Browser-JSON-Tool",
+        "oddkit"
+      ]
+    }
+  },
+  "timestampConverter": {
+    "title": "Zeitstempel-Konverter",
+    "description": "Wandle Unix-Zeitstempel in lesbare Daten um und zurück, komplett in deinem Browser. Unterstützt Sekunden und Millisekunden, mit Ortszeit und UTC nebeneinander.",
+    "sections": {
+      "toDate": {
+        "title": "Zeitstempel zu Datum"
+      },
+      "toTimestamp": {
+        "title": "Datum zu Zeitstempel"
+      }
+    },
+    "controls": {
+      "timestamp": "Unix-Zeitstempel",
+      "timestampPlaceholder": "z. B. 1720000000",
+      "unit": "Einheit",
+      "now": "Jetzt",
+      "dateTime": "Datum und Uhrzeit",
+      "interpretAs": "Interpretieren als",
+      "useCurrentTime": "Aktuelle Uhrzeit verwenden",
+      "compareZone": "Zeitzone vergleichen",
+      "compareZonePlaceholder": "Zeitzone auswählen",
+      "optional": "optional"
+    },
+    "units": {
+      "auto": "Automatisch erkennen",
+      "seconds": "Sekunden",
+      "milliseconds": "Millisekunden"
+    },
+    "interpretations": {
+      "local": "Ortszeit",
+      "utc": "UTC"
+    },
+    "results": {
+      "local": "Lokal ({zone})",
+      "utc": "UTC",
+      "detectedUnit": "Erkannte Einheit: {unit}",
+      "unixSeconds": "Unix-Sekunden",
+      "unixMilliseconds": "Unix-Millisekunden",
+      "isoUtc": "ISO 8601 (UTC)",
+      "empty": "-"
+    },
+    "actions": {
+      "copy": "Kopieren",
+      "copied": "Kopiert"
+    },
+    "errors": {
+      "empty": "Gib einen Zeitstempel zum Umwandeln ein.",
+      "not_a_number": "Gib eine gültige Zahl in Sekunden oder Millisekunden ein.",
+      "out_of_range": "Dieser Wert liegt außerhalb des Bereichs, den JavaScript-Daten darstellen können.",
+      "dateEmpty": "Wähle ein Datum und eine Uhrzeit zum Umwandeln.",
+      "dateInvalid": "Dieses Datum und diese Uhrzeit konnten nicht interpretiert werden."
+    },
+    "ui": {
+      "eyebrow": "// wie spät ist 1720000000"
+    },
+    "seo": {
+      "overviewTitle": "Browserbasierter Zeitstempel-Konverter",
+      "overview": "Wandle Unix-Zeitstempel in menschenlesbare Daten um und Daten zurück in Zeitstempel, für die Fehlersuche in Logs, API-Payloads, geplante Jobs und Analysedaten.",
+      "privacy": "Zeitstempel und Daten werden lokal in deinem Browser umgewandelt. Nichts von dem, was du eingibst, wird zu oddkit hochgeladen.",
+      "conversionsTitle": "Häufige Umwandlungen",
+      "conversions": [
+        {
+          "id": "unix-to-date",
+          "title": "Unix-Zeitstempel zu Datum",
+          "description": "Wandle einen Unix-Zeitstempel in Sekunden oder Millisekunden in ein lesbares Datum mit Uhrzeit um, die Einheit wird automatisch erkannt."
+        },
+        {
+          "id": "date-to-unix",
+          "title": "Datum zu Unix-Zeitstempel",
+          "description": "Wandle ein Datum mit Uhrzeit in einen Unix-Zeitstempel für Cronjobs, APIs oder Datenbankabfragen um."
+        },
+        {
+          "id": "seconds-to-milliseconds",
+          "title": "Sekunden zu Millisekunden",
+          "description": "Wandle einen Unix-Zeitstempel zwischen Sekunden und Millisekunden um oder gib die Einheit manuell vor, statt sie automatisch erkennen zu lassen."
+        },
+        {
+          "id": "timestamp-to-utc",
+          "title": "Zeitstempel zu UTC",
+          "description": "Wandle einen Unix-Zeitstempel oder ein lokales Datum in UTC um, um Zeitzonen-Mehrdeutigkeit in Logs und APIs zu vermeiden."
+        }
+      ],
+      "useCasesTitle": "Häufige Anwendungsfälle",
+      "useCases": [
+        "Prüfen, welche Uhrzeit ein Unix-Zeitstempel in einer Logzeile oder API-Antwort darstellt",
+        "Ein geplantes Datum und eine Uhrzeit in einen Zeitstempel für einen Cronjob oder API-Aufruf umwandeln",
+        "Einen Zeitstempel zwischen deiner Ortszeit, UTC und einer weiteren Zeitzone vergleichen"
+      ],
+      "faqTitle": "FAQ",
+      "faq": [
+        {
+          "question": "Werden meine Zeitstempel oder Daten zu oddkit hochgeladen?",
+          "answer": "Nein. Das gesamte Parsen und Formatieren läuft lokal in deinem Browser."
+        },
+        {
+          "question": "Woher weiß das Tool, ob ein Zeitstempel in Sekunden oder Millisekunden vorliegt?",
+          "answer": "Standardmäßig wird die Größenordnung erkannt: aktuelle sekundenbasierte Zeitstempel haben etwa 10 Stellen, millisekundenbasierte etwa 13 Stellen. Du kannst Sekunden oder Millisekunden auch manuell erzwingen."
+        },
+        {
+          "question": "Kann ich einen Zeitstempel in einer anderen Zeitzone als meiner eigenen sehen?",
+          "answer": "Ja. Nutze die Auswahl Zeitzone vergleichen, um denselben Zeitpunkt in jeder unterstützten IANA-Zeitzone neben deiner Ortszeit und UTC formatiert zu sehen."
+        }
+      ]
+    },
+    "meta": {
+      "title": "Zeitstempel-Konverter - oddkit",
+      "description": "Wandle Unix-Zeitstempel in lesbare Daten um, und Daten zurück in Zeitstempel, direkt in deinem Browser. Sekunden und Millisekunden werden automatisch erkannt, und du kannst Ortszeit, UTC und jede beliebige Zeitzone nebeneinander vergleichen. Jede Umwandlung wird lokal in deinem Browser verarbeitet.",
+      "keywords": [
+        "Zeitstempel-Konverter",
+        "Unix-Zeitstempel",
+        "Epoch-Konverter",
+        "Unix-Zeit zu Datum",
+        "Datum zu Zeitstempel",
+        "UTC-Konverter",
+        "oddkit"
+      ]
+    }
+  },
+  "characterCounter": {
+    "title": "Zeichenzähler",
+    "description": "Zähle die Zeichen deines Textes lokal in deinem Browser, mit und ohne Leerzeichen.",
+    "controls": {
+      "inputLabel": "Text",
+      "placeholder": "Text hier einfügen oder eingeben…"
+    },
+    "actions": {
+      "clear": "Leeren"
+    },
+    "stats": {
+      "title": "Anzahl",
+      "withSpaces": "Mit Leerzeichen",
+      "withoutSpaces": "Ohne Leerzeichen"
+    },
+    "seo": {
+      "overviewTitle": "Browserbasierter Zeichenzähler",
+      "overview": "Zähle Zeichen in Aufsätzen, Social-Media-Posts, Meta-Beschreibungen und Formularfeldern während du tippst. Die Zählung läuft lokal und aktualisiert sich sofort, mit einer separaten Zählung ohne jegliche Leerzeichen.",
+      "privacy": "Text, den du eingibst oder einfügst, wird lokal in deinem Browser verarbeitet. Er wird nie zu den Servern von oddkit hochgeladen.",
+      "byFormatTitle": "Zählmodi",
+      "byFormat": [
+        {
+          "id": "count-with-spaces",
+          "title": "Zählung mit Leerzeichen",
+          "description": "Sieh die Gesamtzeichenzahl inklusive jedem Leerzeichen, Tab und Zeilenumbruch."
+        },
+        {
+          "id": "count-without-spaces",
+          "title": "Zählung ohne Leerzeichen",
+          "description": "Sieh die Zeichenzahl ohne jegliche Leerzeichen, für Limits, die nur sichtbare Zeichen zählen."
+        },
+        {
+          "id": "unicode-emoji-count",
+          "title": "Unicode- und Emoji-fähige Zählung",
+          "description": "Zähle mehrbytige Zeichen wie Emojis und Zeichen mit Akzenten anhand von Unicode-Codepunkten korrekt als ein Zeichen."
+        }
+      ],
+      "useCasesTitle": "Häufige Anwendungsfälle",
+      "useCases": [
+        "Textlänge vor dem Absenden gegen ein Zeichenlimit prüfen",
+        "Zeichenanzahl mit und ohne Leerzeichen vergleichen",
+        "Mehrbyte-Zeichen wie Emojis korrekt zählen"
+      ],
+      "faqTitle": "FAQ",
+      "faq": [
+        {
+          "question": "Wird mein Text irgendwohin hochgeladen?",
+          "answer": "Nein. Die Zählung läuft komplett lokal in deinem Browser, während du tippst."
+        },
+        {
+          "question": "Wie wird \"ohne Leerzeichen\" berechnet?",
+          "answer": "Alle Leerraumzeichen — Leerzeichen, Tabulatoren und Zeilenumbrüche — werden vor dem Zählen entfernt."
+        },
+        {
+          "question": "Werden Emojis korrekt gezählt?",
+          "answer": "Ja. Die Zählung nutzt Unicode-Codepunkte, sodass Mehrbyte-Zeichen wie Emojis als ein einzelnes Zeichen zählen."
+        }
+      ]
+    },
+    "ui": {
+      "eyebrow": "// Strichliste"
+    },
+    "meta": {
+      "title": "Zeichenzähler - oddkit",
+      "description": "Prüfe die Zeichenanzahl von Aufsätzen, Social-Media-Posts, Formularfeldern und mehr in Echtzeit, direkt in deinem Browser. Sieh die Zählung mit und ohne Leerzeichen nebeneinander, und mehrbytige Zeichen wie Emojis werden korrekt gezählt. Eingegebener Text wird nie auf einen Server hochgeladen.",
+      "keywords": [
+        "Zeichenzähler",
+        "Textlänge prüfen",
+        "Buchstaben zählen",
+        "Zeichen zählen",
+        "Stringlänge",
+        "Browser-Texttool",
+        "oddkit"
+      ]
+    }
+  },
+  "dummyText": {
+    "title": "Platzhaltertext-Generator",
+    "description": "Erzeuge Platzhaltertext in deinem Browser. Wähle eine Sprache und eine Zeichenanzahl und kopiere das Ergebnis sofort.",
+    "controls": {
+      "languageLabel": "Sprache",
+      "charCountLabel": "Zeichenanzahl",
+      "countRange": "{min}–{max}",
+      "outputLabel": "Ausgabe",
+      "charCount": "{count} Zeichen"
+    },
+    "actions": {
+      "regenerate": "Neu erzeugen",
+      "copy": "Ausgabe kopieren",
+      "copied": "Kopiert!"
+    },
+    "ui": {
+      "eyebrow": "// Füllinhalt"
+    },
+    "seo": {
+      "overviewTitle": "Browserbasierter Platzhaltertext-Generator",
+      "overview": "Erzeuge Platzhaltertext für Mockups, Wireframes und Layouttests. Wähle eine Sprache und die exakte Zeichenanzahl, die du brauchst, um zu sehen, wie Text in verschiedenen Schriftsystemen dargestellt wird.",
+      "privacy": "Text wird lokal in deinem Browser erzeugt. Nichts wird zu den Servern von oddkit hochgeladen.",
+      "byFormatTitle": "Platzhaltertext nach Sprache",
+      "byFormat": [
+        {
+          "id": "lorem-ipsum-english",
+          "title": "Englisches Lorem Ipsum",
+          "description": "Erzeuge klassischen Lorem-Ipsum-Platzhaltertext auf Englisch für Layout- und Typografie-Vorschauen."
+        },
+        {
+          "id": "korean-placeholder-text",
+          "title": "Koreanischer Platzhaltertext",
+          "description": "Erzeuge koreanischen Fülltext, um zu sehen, wie Hangul in deinem Layout bei beliebiger Zeichenzahl dargestellt wird."
+        },
+        {
+          "id": "japanese-placeholder-text",
+          "title": "Japanischer Platzhaltertext",
+          "description": "Erzeuge japanischen Fülltext, um die gemischte Darstellung von Hiragana und Katakana in deinem Design zu sehen."
+        },
+        {
+          "id": "chinese-simplified-placeholder-text",
+          "title": "Vereinfachtes Chinesisch – Platzhaltertext",
+          "description": "Erzeuge Fülltext in vereinfachtem Chinesisch, um Zeichendichte und Zeilenumbruch zu prüfen."
+        },
+        {
+          "id": "chinese-traditional-placeholder-text",
+          "title": "Traditionelles Chinesisch – Platzhaltertext",
+          "description": "Erzeuge Fülltext in traditionellem Chinesisch, um Zeichendichte und Zeilenumbruch zu prüfen."
+        },
+        {
+          "id": "spanish-placeholder-text",
+          "title": "Spanischer Platzhaltertext",
+          "description": "Erzeuge spanischen Fülltext mit Akzentzeichen für Layout- und Typografie-Vorschauen."
+        }
+      ],
+      "useCasesTitle": "Häufige Anwendungsfälle",
+      "useCases": [
+        "Design-Mockups mit realistisch wirkendem Platzhaltertext füllen",
+        "Prüfen, wie ein Layout mit verschiedenen Sprachen und Zeichenanzahlen umgeht",
+        "Schnellen Füllinhalt für Prototypen und Demos erzeugen"
+      ],
+      "faqTitle": "FAQ",
+      "faq": [
+        {
+          "question": "Wird der erzeugte Text an einen Server gesendet?",
+          "answer": "Nein. Aller Text wird lokal in deinem Browser mit JavaScript erzeugt."
+        },
+        {
+          "question": "Kann ich steuern, wie viel Text erzeugt wird?",
+          "answer": "Ja. Wähle eine Sprache und lege die exakte Zeichenanzahl fest, die du brauchst."
+        },
+        {
+          "question": "Kann ich Platzhaltertext in verschiedenen Sprachen erzeugen?",
+          "answer": "Ja. Wähle aus mehreren Sprachen, um zu sehen, wie dein Layout mit verschiedenen Schriftsystemen und Zeichenbreiten umgeht."
+        }
+      ]
+    },
+    "meta": {
+      "title": "Platzhaltertext-Generator - oddkit",
+      "description": "Erzeuge Platzhaltertext für Mockups, Wireframes und Layouttests direkt in deinem Browser. Wähle die Sprache und die exakte Zeichenanzahl, die du brauchst, und sieh dir das Ergebnis sofort an oder kopiere es. Die Texterzeugung wird lokal in deinem Browser verarbeitet und nie auf einen Server hochgeladen.",
+      "keywords": [
+        "Lorem-Ipsum-Generator",
+        "Platzhaltertext-Generator",
+        "Blindtext-Generator",
+        "Fülltext-Generator",
+        "mehrsprachiger Platzhaltertext",
+        "Browser-Texttool",
+        "oddkit"
+      ]
+    }
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "updated": "Zuletzt aktualisiert: 5. Juli 2026",
+    "intro": "oddkit bietet browserbasierte Tools zur Bilderzeugung und -bearbeitung. Das meiste, was du in diesen Tools tust, bleibt auf deinem Gerät — nichts wird auf unsere Server hochgeladen. Diese Richtlinie erklärt, welche Daten wir erheben und wie sie verwendet werden können.",
+    "sections": [
+      {
+        "heading": "Daten, die wir erheben",
+        "body": [
+          "Die Tools von oddkit (Platzhalterbild-Generator, Bildkompressor, Bildkonverter, Bildgrößenänderung) laufen vollständig in deinem Browser über clientseitiges JavaScript und die Canvas-API. Bilder, die du hochlädst, erzeugst oder bearbeitest, werden nie an die Server von oddkit übertragen.",
+          "oddkit erfordert kein Konto und erhebt keine Namen, E-Mail-Adressen oder andere persönliche Informationen, um die Tools zu nutzen.",
+          "Unser Hosting-Anbieter kann vorübergehend übliche technische Daten wie IP-Adresse, Browsertyp und Zeitstempel von Anfragen zu Sicherheits- und Zuverlässigkeitszwecken protokollieren."
+        ]
+      },
+      {
+        "heading": "Lokaler Speicher und Cookies",
+        "body": [
+          "oddkit speichert deine Themeneinstellung (heller oder dunkler Modus) im lokalen Speicher deines Browsers. Diese Daten bleiben auf deinem Gerät und werden nie an uns gesendet.",
+          "Falls oddkit Werbung anzeigt, können unsere Werbepartner, einschließlich Google, Cookies nutzen, um Anzeigen basierend auf deinen früheren Besuchen dieser oder anderer Websites auszuspielen."
+        ]
+      },
+      {
+        "heading": "Werbung und Drittanbieter",
+        "body": [
+          "Drittanbieter, einschließlich Google, verwenden Cookies, um Anzeigen basierend auf früheren Besuchen eines Nutzers auf dieser oder anderen Websites auszuspielen. Googles Verwendung von Werbe-Cookies ermöglicht es Google und seinen Partnern, dir Anzeigen basierend auf deinem Besuch von oddkit und/oder anderen Websites im Internet zu zeigen.",
+          "Du kannst personalisierte Werbung deaktivieren, indem du die Google-Anzeigeneinstellungen (https://adssettings.google.com) besuchst. Du kannst die Cookie-Nutzung von Drittanbietern für personalisierte Werbung auch über www.aboutads.info/choices deaktivieren."
+        ]
+      },
+      {
+        "heading": "Datenschutz für Kinder",
+        "body": [
+          "Die Tools von oddkit richten sich nicht an Kinder unter 13 Jahren, und wir erheben nicht wissentlich persönliche Informationen von Kindern."
+        ]
+      },
+      {
+        "heading": "Änderungen dieser Richtlinie",
+        "body": [
+          "Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Änderungen werden auf dieser Seite mit einem neuen Überarbeitungsdatum veröffentlicht."
+        ]
+      },
+      {
+        "heading": "Kontakt",
+        "body": ["Bei Fragen zu dieser Datenschutzerklärung kontaktiere uns unter {email}."]
+      }
+    ],
+    "meta": {
+      "title": "Datenschutzerklärung - oddkit",
+      "description": "Wie oddkit Daten erhebt, speichert und verwendet, einschließlich lokaler Verarbeitung, Cookies und Werbung durch Dritte."
+    }
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen",
+    "updated": "Zuletzt aktualisiert: 5. Juli 2026",
+    "intro": "Durch die Nutzung von oddkit stimmst du den folgenden Bedingungen zu. Wenn du nicht zustimmst, nutze die Website bitte nicht.",
+    "sections": [
+      {
+        "heading": "Beschreibung des Dienstes",
+        "body": [
+          "oddkit bietet kostenlose, browserbasierte Tools zur Bilderzeugung, -kompression, -konvertierung und -größenänderung. Die Verarbeitung erfolgt lokal in deinem Browser; Dateien werden nicht auf unsere Server hochgeladen, sofern ein Tool nicht ausdrücklich etwas anderes angibt."
+        ]
+      },
+      {
+        "heading": "Zulässige Nutzung",
+        "body": [
+          "Du stimmst zu, oddkit nicht zu nutzen, um rechtswidrige, verletzende oder schädliche Inhalte zu erstellen, hochzuladen oder zu verarbeiten, und nicht zu versuchen, den Dienst zu stören, zurückzuentwickeln oder zu missbrauchen."
+        ]
+      },
+      {
+        "heading": "Deine Inhalte",
+        "body": [
+          "Du behältst das volle Eigentum an allen Bildern, die du mit den Tools von oddkit erstellst oder verarbeitest, auch für kommerzielle Nutzung. oddkit erhebt keine Rechte an Dateien, die du erzeugst oder hochlädst."
+        ]
+      },
+      {
+        "heading": "Keine Gewährleistung",
+        "body": [
+          "oddkit wird \"wie besehen\" ohne Gewährleistungen jeglicher Art bereitgestellt, weder ausdrücklich noch stillschweigend, einschließlich der Eignung für einen bestimmten Zweck oder der Nichtverletzung von Rechten Dritter. Wir garantieren nicht, dass der Dienst unterbrechungsfrei, fehlerfrei oder jederzeit verfügbar ist."
+        ]
+      },
+      {
+        "heading": "Haftungsbeschränkung",
+        "body": [
+          "Im gesetzlich zulässigen Umfang haften oddkit und sein Betreiber nicht für indirekte, zufällige oder Folgeschäden, die aus der Nutzung des Dienstes entstehen."
+        ]
+      },
+      {
+        "heading": "Werbung",
+        "body": [
+          "oddkit kann Werbung anzeigen, unter anderem über Google AdSense, um die Kosten des Betriebs zu decken. Werbung unterliegt den in unserer Datenschutzerklärung beschriebenen Praktiken."
+        ]
+      },
+      {
+        "heading": "Änderungen dieser Bedingungen",
+        "body": [
+          "Wir können diese Bedingungen von Zeit zu Zeit aktualisieren. Die fortgesetzte Nutzung von oddkit nach Veröffentlichung von Änderungen bedeutet, dass du die überarbeiteten Bedingungen akzeptierst."
+        ]
+      },
+      {
+        "heading": "Kontakt",
+        "body": ["Fragen zu diesen Bedingungen können an {email} gesendet werden."]
+      }
+    ],
+    "meta": {
+      "title": "Nutzungsbedingungen - oddkit",
+      "description": "Die Geschäftsbedingungen für die Nutzung der browserbasierten Bildtools von oddkit."
+    }
+  },
+  "common": {
+    "breadcrumb": {
+      "root": "~/oddkit/tools"
+    },
+    "relatedTools": "Verwandte Tools",
+    "footer": "oddkit - odd, useful kit",
+    "copyright": "© {year} {name}. Alle Rechte vorbehalten.",
+    "contact": "Kontakt",
+    "language": "Sprache",
+    "noServerUpload": "kein Server-Upload",
+    "legal": {
+      "privacy": "Datenschutz",
+      "terms": "Bedingungen"
+    }
+  }
+}
