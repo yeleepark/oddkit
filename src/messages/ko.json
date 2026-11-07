@@ -1186,6 +1186,79 @@
       "description": "oddkit의 브라우저 기반 이미지 도구 이용에 관한 약관입니다."
     }
   },
+  "claudePlugin": {
+    "meta": {
+      "title": "Claude Code용 oddkit — 정확한 용량의 테스트 이미지 파일",
+      "description": "jpg, png, webp, gif 등 테스트용 이미지 파일을 원하는 픽셀 크기와 바이트 단위로 정확한 파일 용량으로 만들어 주는 무료 Claude Code 플러그인입니다.",
+      "keywords": [
+        "claude code 플러그인",
+        "테스트 이미지 생성",
+        "정확한 용량 이미지",
+        "QA 테스트 파일",
+        "업로드 테스트 이미지",
+        "더미 이미지 용량"
+      ]
+    },
+    "prompt": "~/oddkit $ claude plugin install oddkit",
+    "promptComment": "claude code 플러그인",
+    "title": "Claude Code용 oddkit",
+    "description": "포맷, 픽셀 크기, 파일 용량을 말하면 Claude가 ./oddkit-images/ 폴더에 실제 이미지 파일을 만듭니다. 용량이 요청한 값과 정확히 같아서 업로드·QA 테스트에 바로 쓸 수 있어요.",
+    "install": {
+      "title": "설치",
+      "step1": "마켓플레이스 추가",
+      "step2": "플러그인 설치",
+      "note": "Claude Code 안에서 실행하세요. 첫 실행에는 이미지 라이브러리를 자동으로 설치하느라 몇 초 걸립니다. Node.js 20.9 이상이 필요해요."
+    },
+    "usage": {
+      "title": "사용",
+      "intro": "/oddkit:image 뒤에 만들 파일을 평소 말투로 적으세요. 어떤 언어든 괜찮아요. 아래는 그대로 쓸 수 있는 요청입니다:"
+    },
+    "exact": {
+      "title": "정확한 파일 용량",
+      "body": "파일 용량이 입력한 숫자와 바이트 단위까지 같습니다. 이미지 내용을 가능한 만큼 키운 뒤, 남은 바이트는 그림에 영향이 없는 메타데이터로 채워요. 아주 작은 이미지를 5MB로 요청하면 대부분이 채움 바이트이고, 플러그인이 그 양을 알려 줍니다."
+    },
+    "formats": {
+      "title": "포맷",
+      "description": "포맷을 말하지 않으면 jpg로 만듭니다. gif는 움직이는 이미지예요.",
+      "default": "기본"
+    },
+    "limits": {
+      "title": "한도",
+      "items": [
+        "한 번에 파일 100개, 한 변 16384px(webp는 16383px), 이미지당 40,000,000픽셀, 파일당 100MB까지.",
+        "gif는 최대 60프레임, 프레임×픽셀 30,000,000까지입니다. 큰 gif는 시간이 걸려요.",
+        "그 포맷이 만들 수 있는 최소 크기보다 작은 용량(예: 100×100 jpg를 300바이트로)은 건너뛰고, 만들 수 있는 최소 용량을 알려 줍니다.",
+        "heic는 지원하지 않습니다. 기존 파일은 덮어쓰지 않고 -2, -3을 붙입니다."
+      ]
+    },
+    "links": {
+      "github": "GitHub에서 소스 보기",
+      "webTool": "브라우저로 쓰고 싶다면? 더미 이미지 생성기 열기"
+    },
+    "faq": {
+      "title": "자주 묻는 질문",
+      "items": [
+        {
+          "question": "파일 용량이 정말 정확한가요?",
+          "answer": "네. 2MB로 요청하면 2,000,000바이트입니다. MB는 1,000,000바이트, MiB는 1,048,576바이트예요. 서버 제한이 2 × 1024 × 1024라면 MiB로 적으세요."
+        },
+        {
+          "question": "내 파일이 어딘가로 업로드되나요?",
+          "answer": "아니요. 플러그인은 내 컴퓨터에서 실행되고 지정한 폴더에 씁니다. 네트워크는 첫 실행의 이미지 라이브러리 설치에만 쓰입니다."
+        },
+        {
+          "question": "Claude Code 없이 CI에서도 쓸 수 있나요?",
+          "answer": "네. 같은 스크립트를 단독으로 실행할 수 있습니다: node scripts/generate.mjs --spec spec.json. 한 번 만들어 테스트 fixture로 커밋하거나 CI 단계에서 만들면 돼요."
+        },
+        {
+          "question": "파일은 어디에 생기나요?",
+          "answer": "다른 폴더를 말하지 않으면 현재 폴더의 ./oddkit-images/ 입니다. manifest.json에 모든 파일과 실제 용량이 기록돼요."
+        }
+      ]
+    },
+    "copy": "복사",
+    "copied": "복사됨"
+  },
   "common": {
     "breadcrumb": {
       "root": "~/oddkit/tools"
@@ -1199,6 +1272,7 @@
     "legal": {
       "privacy": "개인정보처리방침",
       "terms": "이용약관"
-    }
+    },
+    "claudePlugin": "Claude 플러그인"
   }
 }

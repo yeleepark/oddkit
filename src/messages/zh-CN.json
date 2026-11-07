@@ -1167,6 +1167,79 @@
       "description": "使用 oddkit 浏览器端图片工具的条款和条件。"
     }
   },
+  "claudePlugin": {
+    "meta": {
+      "title": "oddkit for Claude Code — 文件大小精确的测试图片",
+      "description": "免费的 Claude Code 插件,可按你指定的像素尺寸和精确到字节的文件大小,生成 jpg、png、webp、gif 等测试用图片文件。",
+      "keywords": [
+        "claude code 插件",
+        "测试图片生成",
+        "精确文件大小图片",
+        "QA 测试文件",
+        "上传测试图片",
+        "占位图片 文件大小"
+      ]
+    },
+    "prompt": "~/oddkit $ claude plugin install oddkit",
+    "promptComment": "claude code 插件",
+    "title": "oddkit for Claude Code",
+    "description": "告诉 Claude 格式、像素尺寸和文件大小,它会在 ./oddkit-images/ 中生成真实的图片文件。文件大小与你要求的完全一致,可直接用于上传和 QA 测试。",
+    "install": {
+      "title": "安装",
+      "step1": "添加插件市场",
+      "step2": "安装插件",
+      "note": "请在 Claude Code 中运行。首次运行会自动安装图片库,需要几秒钟。需要 Node.js 20.9 或更高版本。"
+    },
+    "usage": {
+      "title": "使用",
+      "intro": "输入 /oddkit:image,然后用日常语言描述要生成的文件,任何语言都可以。下面是可以直接使用的完整请求:"
+    },
+    "exact": {
+      "title": "精确的文件大小",
+      "body": "文件大小与你输入的数字精确到字节。插件会尽可能增大图片内容,再用不影响画面的元数据填满剩余字节。要求一张很小的图片达到 5 MB 时,大部分是填充数据,插件会告诉你填充了多少。"
+    },
+    "formats": {
+      "title": "格式",
+      "description": "不指定格式时使用 jpg。gif 为动图。",
+      "default": "默认"
+    },
+    "limits": {
+      "title": "限制",
+      "items": [
+        "每次最多 100 个文件,单边 16384 px(webp 为 16383 px),每张图片 40,000,000 像素,每个文件 100 MB。",
+        "gif 最多 60 帧,帧数×像素不超过 30,000,000。较大的 gif 需要一些时间。",
+        "小于该格式所能生成的最小大小的要求(例如把 100×100 的 jpg 设为 300 字节)会被跳过,并告诉你能生成的最小大小。",
+        "不支持 heic。不会覆盖已有文件,而是加上 -2、-3 后缀。"
+      ]
+    },
+    "links": {
+      "github": "在 GitHub 查看源码",
+      "webTool": "想在浏览器中使用?打开占位图片生成器"
+    },
+    "faq": {
+      "title": "常见问题",
+      "items": [
+        {
+          "question": "文件大小真的精确吗?",
+          "answer": "是的。要求 2 MB 就是 2,000,000 字节。MB 指 1,000,000 字节,MiB 指 1,048,576 字节。如果服务器限制是 2 × 1024 × 1024,请写 MiB。"
+        },
+        {
+          "question": "我的文件会被上传到别处吗?",
+          "answer": "不会。插件在你的电脑上运行,把文件写入你指定的文件夹。唯一用到网络的是首次运行时安装图片库。"
+        },
+        {
+          "question": "不用 Claude Code,比如在 CI 中也能用吗?",
+          "answer": "可以。同一个脚本可以单独运行:node scripts/generate.mjs --spec spec.json。可以生成一次后作为测试 fixture 提交,也可以在 CI 步骤中生成。"
+        },
+        {
+          "question": "文件会生成在哪里?",
+          "answer": "除非指定其他文件夹,否则在当前文件夹的 ./oddkit-images/ 中。manifest.json 会记录每个文件及其实际大小。"
+        }
+      ]
+    },
+    "copy": "复制",
+    "copied": "已复制"
+  },
   "common": {
     "breadcrumb": {
       "root": "~/oddkit/tools"
@@ -1180,6 +1253,7 @@
     "legal": {
       "privacy": "隐私政策",
       "terms": "服务条款"
-    }
+    },
+    "claudePlugin": "Claude 插件"
   }
 }

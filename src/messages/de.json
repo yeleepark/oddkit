@@ -1186,6 +1186,79 @@
       "description": "Die Geschäftsbedingungen für die Nutzung der browserbasierten Bildtools von oddkit."
     }
   },
+  "claudePlugin": {
+    "meta": {
+      "title": "oddkit für Claude Code — Testbilder mit exakter Dateigröße",
+      "description": "Kostenloses Claude-Code-Plugin, das Testbilder (jpg, png, webp, gif und mehr) mit der gewünschten Pixelgröße und der Dateigröße in Byte exakt erzeugt.",
+      "keywords": [
+        "claude code plugin",
+        "testbild generator",
+        "bild mit exakter dateigröße",
+        "qa testdateien",
+        "bild für upload test",
+        "platzhalterbild dateigröße"
+      ]
+    },
+    "prompt": "~/oddkit $ claude plugin install oddkit",
+    "promptComment": "claude code plugin",
+    "title": "oddkit für Claude Code",
+    "description": "Nenne Claude Format, Pixelgröße und Dateigröße. Es schreibt echte Bilddateien nach ./oddkit-images/ — genau so groß wie gewünscht, bereit für Upload- und QA-Tests.",
+    "install": {
+      "title": "Installieren",
+      "step1": "Marketplace hinzufügen",
+      "step2": "Plugin installieren",
+      "note": "Führe die Befehle in Claude Code aus. Beim ersten Start wird die Bildbibliothek automatisch installiert, das dauert einige Sekunden. Node.js 20.9 oder neuer ist erforderlich."
+    },
+    "usage": {
+      "title": "Verwendung",
+      "intro": "Gib /oddkit:image ein und beschreibe die Dateien in normalen Worten, in jeder Sprache. Das sind vollständige Anfragen:"
+    },
+    "exact": {
+      "title": "Exakte Dateigröße",
+      "body": "Die Dateigröße stimmt auf das Byte mit deiner Zahl überein. Das Plugin vergrößert den Bildinhalt so weit wie möglich und füllt die übrigen Bytes mit Metadaten, die das Bild nicht verändern. Ein winziges Bild mit 5 MB besteht fast nur aus Füllbytes, und das Plugin nennt dir deren Menge."
+    },
+    "formats": {
+      "title": "Formate",
+      "description": "Ohne Formatangabe wird jpg verwendet. gif ist animiert.",
+      "default": "Standard"
+    },
+    "limits": {
+      "title": "Grenzen",
+      "items": [
+        "Bis zu 100 Dateien pro Anfrage, 16384 px pro Seite (webp: 16383 px), 40.000.000 Pixel pro Bild und 100 MB pro Datei.",
+        "gif: bis zu 60 Frames und 30.000.000 Frame-Pixel. Große gifs brauchen etwas Zeit.",
+        "Eine Größe unter dem Minimum des Formats (zum Beispiel 300 Byte für ein 100×100-jpg) wird übersprungen, und das Plugin nennt die kleinste mögliche Größe.",
+        "heic wird nicht unterstützt. Vorhandene Dateien werden nie überschrieben; es wird -2, -3 angehängt."
+      ]
+    },
+    "links": {
+      "github": "Quellcode auf GitHub",
+      "webTool": "Lieber im Browser? Öffne den Platzhalterbild-Generator"
+    },
+    "faq": {
+      "title": "Häufige Fragen",
+      "items": [
+        {
+          "question": "Ist die Dateigröße wirklich exakt?",
+          "answer": "Ja. Eine Datei mit 2 MB hat 2.000.000 Byte. MB sind 1.000.000 Byte, MiB sind 1.048.576 Byte; schreibe MiB, wenn dein Serverlimit 2 × 1024 × 1024 ist."
+        },
+        {
+          "question": "Werden meine Dateien irgendwohin hochgeladen?",
+          "answer": "Nein. Das Plugin läuft auf deinem Rechner und schreibt in den gewählten Ordner. Das Netzwerk wird nur beim ersten Start für die Installation der Bildbibliothek genutzt."
+        },
+        {
+          "question": "Geht das auch ohne Claude Code, zum Beispiel in CI?",
+          "answer": "Ja. Dasselbe Skript läuft eigenständig: node scripts/generate.mjs --spec spec.json. Erzeuge die Dateien einmal und committe sie als Test-Fixtures oder generiere sie in einem CI-Schritt."
+        },
+        {
+          "question": "Wo landen die Dateien?",
+          "answer": "In ./oddkit-images/ im aktuellen Ordner, sofern du keinen anderen nennst. manifest.json listet jede Datei mit ihrer tatsächlichen Größe."
+        }
+      ]
+    },
+    "copy": "Kopieren",
+    "copied": "Kopiert"
+  },
   "common": {
     "breadcrumb": {
       "root": "~/oddkit/tools"
@@ -1199,6 +1272,7 @@
     "legal": {
       "privacy": "Datenschutz",
       "terms": "Bedingungen"
-    }
+    },
+    "claudePlugin": "Claude-Plugin"
   }
 }

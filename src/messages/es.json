@@ -1186,6 +1186,79 @@
       "description": "Los términos y condiciones para usar las herramientas de imagen basadas en el navegador de oddkit."
     }
   },
+  "claudePlugin": {
+    "meta": {
+      "title": "oddkit para Claude Code — imágenes de prueba con un tamaño de archivo exacto",
+      "description": "Plugin gratuito de Claude Code que crea imágenes de prueba (jpg, png, webp, gif y más) con el tamaño en píxeles y el tamaño de archivo en bytes que pidas.",
+      "keywords": [
+        "plugin de claude code",
+        "generador de imágenes de prueba",
+        "imagen con tamaño de archivo exacto",
+        "archivos de prueba QA",
+        "imagen para probar subidas",
+        "tamaño de imagen ficticia"
+      ]
+    },
+    "prompt": "~/oddkit $ claude plugin install oddkit",
+    "promptComment": "plugin de claude code",
+    "title": "oddkit para Claude Code",
+    "description": "Dile a Claude el formato, el tamaño en píxeles y el tamaño de archivo. Crea archivos de imagen reales en ./oddkit-images/ con el tamaño exacto que pediste, listos para pruebas de subida y QA.",
+    "install": {
+      "title": "Instalar",
+      "step1": "Añade el marketplace",
+      "step2": "Instala el plugin",
+      "note": "Ejecútalos dentro de Claude Code. La primera vez se instala la biblioteca de imágenes automáticamente, lo que tarda unos segundos. Requiere Node.js 20.9 o superior."
+    },
+    "usage": {
+      "title": "Uso",
+      "intro": "Escribe /oddkit:image y describe los archivos con palabras normales, en cualquier idioma. Estas son peticiones completas:"
+    },
+    "exact": {
+      "title": "Tamaño de archivo exacto",
+      "body": "El tamaño del archivo coincide con tu número al byte. El plugin hace crecer el contenido de la imagen todo lo que puede y rellena los bytes restantes con metadatos que no cambian la imagen. Una imagen diminuta de 5 MB es casi toda relleno, y el plugin te dice cuánto."
+    },
+    "formats": {
+      "title": "Formatos",
+      "description": "Si no indicas formato se usa jpg. El gif es animado.",
+      "default": "por defecto"
+    },
+    "limits": {
+      "title": "Límites",
+      "items": [
+        "Hasta 100 archivos por petición, 16384 px por lado (16383 px en webp), 40.000.000 de píxeles por imagen y 100 MB por archivo.",
+        "gif: hasta 60 fotogramas y 30.000.000 de píxeles por fotogramas. Los gif grandes tardan.",
+        "Un tamaño menor que el mínimo posible del formato (por ejemplo 300 bytes para un jpg de 100×100) se omite, y el plugin te dice el tamaño mínimo que puede crear.",
+        "No admite heic. Nunca se sobrescriben archivos existentes; se añade el sufijo -2, -3."
+      ]
+    },
+    "links": {
+      "github": "Código en GitHub",
+      "webTool": "¿Prefieres el navegador? Abre el generador de imágenes de prueba"
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "items": [
+        {
+          "question": "¿El tamaño del archivo es realmente exacto?",
+          "answer": "Sí. Un archivo de 2 MB tiene 2.000.000 de bytes. MB son 1.000.000 de bytes y MiB son 1.048.576 bytes; escribe MiB si el límite de tu servidor es 2 × 1024 × 1024."
+        },
+        {
+          "question": "¿Mis archivos se suben a algún sitio?",
+          "answer": "No. El plugin se ejecuta en tu equipo y escribe en la carpeta que elijas. Lo único que usa red es instalar la biblioteca de imágenes la primera vez."
+        },
+        {
+          "question": "¿Puedo usarlo sin Claude Code, por ejemplo en CI?",
+          "answer": "Sí. El mismo script funciona por sí solo: node scripts/generate.mjs --spec spec.json. Crea los archivos una vez y súbelos como fixtures de prueba, o genéralos en un paso de CI."
+        },
+        {
+          "question": "¿Dónde se guardan los archivos?",
+          "answer": "En ./oddkit-images/ de tu carpeta actual, salvo que indiques otra. manifest.json lista cada archivo con su tamaño real."
+        }
+      ]
+    },
+    "copy": "Copiar",
+    "copied": "Copiado"
+  },
   "common": {
     "breadcrumb": {
       "root": "~/oddkit/tools"
@@ -1199,6 +1272,7 @@
     "legal": {
       "privacy": "Privacidad",
       "terms": "Términos"
-    }
+    },
+    "claudePlugin": "Plugin de Claude"
   }
 }

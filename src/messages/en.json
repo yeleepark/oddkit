@@ -1186,6 +1186,79 @@
       "description": "The terms and conditions for using oddkit's browser-based image tools."
     }
   },
+  "claudePlugin": {
+    "meta": {
+      "title": "oddkit for Claude Code — test image files with an exact file size",
+      "description": "A free Claude Code plugin that creates test image files (jpg, png, webp, gif and more) with the exact pixel size and file size in bytes you ask for.",
+      "keywords": [
+        "claude code plugin",
+        "test image generator",
+        "exact file size image",
+        "qa test files",
+        "upload test image",
+        "dummy image file size"
+      ]
+    },
+    "prompt": "~/oddkit $ claude plugin install oddkit",
+    "promptComment": "claude code plugin",
+    "title": "oddkit for Claude Code",
+    "description": "Tell Claude the format, pixel size and file size. It writes real image files to ./oddkit-images/ — exactly the size you asked for, ready for upload and QA tests.",
+    "install": {
+      "title": "Install",
+      "step1": "Add the marketplace",
+      "step2": "Install the plugin",
+      "note": "Run these inside Claude Code. The first run installs the image library automatically, which takes a few seconds. Node.js 20.9 or newer is required."
+    },
+    "usage": {
+      "title": "Use",
+      "intro": "Type /oddkit:image and describe the files in plain language, in any language. These are complete requests:"
+    },
+    "exact": {
+      "title": "Exact file size",
+      "body": "The file size matches your number to the byte. The plugin grows the image content as far as it can, then fills the remaining bytes with metadata that does not change the picture. A tiny image asked to be 5 MB is mostly padding, and the plugin reports how much."
+    },
+    "formats": {
+      "title": "Formats",
+      "description": "jpg is used when you don't name a format. gif is animated.",
+      "default": "default"
+    },
+    "limits": {
+      "title": "Limits",
+      "items": [
+        "Up to 100 files per request, 16384 px per side (16383 px for webp), 40,000,000 pixels per image and 100 MB per file.",
+        "gif: up to 60 frames and 30,000,000 frame-pixels. Large gifs take a while.",
+        "A size smaller than the format can possibly be (for example 300 bytes for a 100×100 jpg) is skipped, and the plugin tells you the smallest size it can make.",
+        "heic is not supported. Existing files are never overwritten; a -2, -3 suffix is added."
+      ]
+    },
+    "links": {
+      "github": "Source on GitHub",
+      "webTool": "Prefer the browser? Open the Dummy Image Generator"
+    },
+    "faq": {
+      "title": "FAQ",
+      "items": [
+        {
+          "question": "Is the file size really exact?",
+          "answer": "Yes. A file asked to be 2 MB is 2,000,000 bytes. MB means 1,000,000 bytes and MiB means 1,048,576 bytes, so write MiB if your server limit is 2 × 1024 × 1024."
+        },
+        {
+          "question": "Are my files uploaded anywhere?",
+          "answer": "No. The plugin runs on your machine and writes into the folder you choose. The only network use is installing the image library on the first run."
+        },
+        {
+          "question": "Can I run it without Claude Code, for example in CI?",
+          "answer": "Yes. The same script runs on its own: node scripts/generate.mjs --spec spec.json. Create the files once and commit them as test fixtures, or generate them in a CI step."
+        },
+        {
+          "question": "Where do the files go?",
+          "answer": "To ./oddkit-images/ in your current folder unless you name another folder. A manifest.json lists every file with its real size."
+        }
+      ]
+    },
+    "copy": "Copy",
+    "copied": "Copied"
+  },
   "common": {
     "breadcrumb": {
       "root": "~/oddkit/tools"
@@ -1199,6 +1272,7 @@
     "legal": {
       "privacy": "Privacy",
       "terms": "Terms"
-    }
+    },
+    "claudePlugin": "Claude plugin"
   }
 }

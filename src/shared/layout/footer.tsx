@@ -18,6 +18,10 @@ export default async function Footer() {
           <span>{t('copyright', { year: new Date().getFullYear(), name: SITE_CONFIG.name })}</span>
         </div>
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+          <Link href="/claude-plugin" className="text-text-main transition-colors hover:text-acid">
+            {t('claudePlugin')}
+          </Link>
+          <span aria-hidden="true">·</span>
           <Link href="/privacy" className="text-text-main transition-colors hover:text-acid">
             {t('legal.privacy')}
           </Link>
