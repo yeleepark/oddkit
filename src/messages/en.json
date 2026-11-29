@@ -103,6 +103,18 @@
       "fontSize": "Font size: {size}px",
       "format": "Download format"
     },
+    "batch": {
+      "title": "Batch download as ZIP",
+      "hint": "With no size selected, the current size is used. Colors, text, and format follow the settings above.",
+      "addSize": "+ Add {size}",
+      "count": "Images per size",
+      "button": "Download ZIP ({total} {format})",
+      "progress": "Generating {done}/{total}",
+      "invalidCount": "Enter a whole number of 1 or more.",
+      "limit": "You can create up to {max} images at a time.",
+      "invalidSize": "Each side must be between {min} and {max}px.",
+      "error": "Could not create the ZIP file. Try fewer or smaller images."
+    },
     "download": {
       "generating": "Generating...",
       "button": "Download as {format}"
@@ -115,7 +127,7 @@
       "formats": "PNG, JPG, JPEG, WebP, SVG, and GIF downloads are supported.",
       "embedTitle": "Embed anywhere",
       "embed": "Every size and format is also available as a direct image URL — no download or interactive tool needed. Drop it straight into an img tag, README, or mockup.",
-      "embedHint": "Size: 1–4000px per side. Format: png, jpg, or webp. Cached and served instantly on repeat requests.",
+      "embedHint": "Size: 1–4000px per side. Format: png, jpg, webp, or svg. Cached and served instantly on repeat requests.",
       "useCasesTitle": "Common use cases",
       "useCases": [
         "Placeholder images for website and app layouts",

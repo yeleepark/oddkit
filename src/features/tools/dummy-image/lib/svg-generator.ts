@@ -1,9 +1,17 @@
 import { getContrastColor } from '@/features/tools/dummy-image/lib/color'
-import { getDisplayText } from '@/features/tools/dummy-image/lib/text'
+import { escapeXml, getDisplayText } from '@/features/tools/dummy-image/lib/text'
 import { DUMMY_IMAGE_PATTERN } from '@/features/tools/dummy-image/model/config'
 import type { DummyImageConfig } from '@/features/tools/dummy-image/model/types'
 
-export function generateSVG(config: DummyImageConfig): string {
+interface GenerateSVGOptions {
+  textColor?: string
+  label?: boolean
+}
+
+export function generateSVG(
+  config: DummyImageConfig,
+  { textColor, label = true }: GenerateSVGOptions = {}
+): string {
   const {
     type,
     width,
@@ -16,7 +24,9 @@ export function generateSVG(config: DummyImageConfig): string {
     patternStyle,
   } = config
   const displayText = getDisplayText({ height, text, width })
-  const textEl = `<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="${fontSize}" fill="${getContrastColor(primaryColor)}">${displayText}</text>`
+  const textEl = label
+    ? `<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="${fontSize}" fill="${textColor ?? getContrastColor(primaryColor)}">${escapeXml(displayText)}</text>`
+    : ''
 
   if (type === 'solid') {
     return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}"><rect width="100%" height="100%" fill="${primaryColor}"/>${textEl}</svg>`

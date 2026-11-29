@@ -3,6 +3,7 @@
 import { useRef, useState } from 'react'
 import { useTranslations } from 'next-intl'
 import CanvasPreview from '@/features/tools/dummy-image/components/canvas-preview'
+import BatchDownload from '@/features/tools/dummy-image/components/batch-download'
 import Controls from '@/features/tools/dummy-image/components/Controls'
 import DownloadButton from '@/features/tools/dummy-image/components/download-button'
 import { DEFAULT_DUMMY_IMAGE_CONFIG } from '@/features/tools/dummy-image/model/config'
@@ -28,6 +29,7 @@ export default function DummyImageTool() {
         <div className="flex flex-col gap-6 text-sm">
           <Controls config={config} onChange={setConfig} />
           <DownloadButton canvasRef={canvasRef} config={config} />
+          <BatchDownload config={config} />
         </div>
         <div>
           <Label>{t('preview')}</Label>

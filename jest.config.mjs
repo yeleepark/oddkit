@@ -2,6 +2,12 @@ import nextJest from 'next/jest.js'
 
 const createJestConfig = nextJest({ dir: './' })
 
+// Jest sandboxes process.env, so the value label-layer.ts sets never reaches native code.
+process.env.FONTCONFIG_FILE = new URL(
+  './src/features/tools/dummy-image/assets/fonts.conf',
+  import.meta.url
+).pathname
+
 /** @type {import('jest').Config} */
 const config = {
   testEnvironment: 'jsdom',

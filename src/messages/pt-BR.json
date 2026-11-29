@@ -103,6 +103,18 @@
       "fontSize": "Tamanho da fonte: {size}px",
       "format": "Formato de download"
     },
+    "batch": {
+      "title": "Download em lote (ZIP)",
+      "hint": "Sem nenhum tamanho selecionado, o tamanho atual é usado. Cores, texto e formato seguem as opções acima.",
+      "addSize": "+ Adicionar {size}",
+      "count": "Imagens por tamanho",
+      "button": "Baixar ZIP ({total} {format})",
+      "progress": "Gerando {done}/{total}",
+      "invalidCount": "Digite um número inteiro igual ou maior que 1.",
+      "limit": "Você pode criar até {max} imagens por vez.",
+      "invalidSize": "Cada lado deve ter entre {min} e {max}px.",
+      "error": "Não foi possível criar o arquivo ZIP. Tente menos imagens ou tamanhos menores."
+    },
     "download": {
       "generating": "Gerando...",
       "button": "Baixar como {format}"
@@ -115,7 +127,7 @@
       "formats": "São suportados downloads em PNG, JPG, JPEG, WebP, SVG e GIF.",
       "embedTitle": "Incorpore em qualquer lugar",
       "embed": "Todo tamanho e formato também está disponível como uma URL de imagem direta — sem necessidade de download ou ferramenta interativa. Basta usá-la diretamente em uma tag img, README ou mockup.",
-      "embedHint": "Tamanho: 1–4000px por lado. Formato: png, jpg ou webp. Em cache e servido instantaneamente em solicitações repetidas.",
+      "embedHint": "Tamanho: 1–4000px por lado. Formato: png, jpg, webp ou svg. Em cache e servido instantaneamente em solicitações repetidas.",
       "useCasesTitle": "Casos de uso comuns",
       "useCases": [
         "Imagens de espaço reservado para layouts de sites e aplicativos",

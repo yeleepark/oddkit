@@ -45,11 +45,14 @@ A locale-neutral endpoint that renders placeholder images directly into any `<im
 https://oddkit.tools/placeholder/600x400.png
 https://oddkit.tools/placeholder/1080x1080.webp
 https://oddkit.tools/placeholder/300x200.jpg
+https://oddkit.tools/placeholder/600x400.svg?bg=222&fg=fff&text=Hero+banner
 ```
 
 **Specification:**
 - Size: `{width}x{height}`, 1–4000px per side
-- Formats: `png`, `jpg`, `webp`
+- Formats: `png`, `jpg`, `webp`, `svg`
+- `bg`, `fg`: 3 or 6 digit hex without `#` (default `cccccc` background, contrasting text)
+- `text`: URL-encoded label up to 80 characters (default `{width}x{height}`); raster formats support Latin and Hangul via the bundled Pretendard font
 - Server-rendered using the same engine as the Dummy Image Generator tool
 - Immutable, long-lived `Cache-Control` headers
 - Graceful fallback if rendering fails

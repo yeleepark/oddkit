@@ -103,6 +103,18 @@
       "fontSize": "Schriftgröße: {size}px",
       "format": "Download-Format"
     },
+    "batch": {
+      "title": "Mehrere Bilder als ZIP",
+      "hint": "Ohne ausgewählte Größe wird die aktuelle verwendet. Farben, Text und Format folgen den Einstellungen oben.",
+      "addSize": "+ {size} hinzufügen",
+      "count": "Bilder pro Größe",
+      "button": "ZIP herunterladen ({total} {format})",
+      "progress": "Wird erstellt {done}/{total}",
+      "invalidCount": "Gib eine ganze Zahl ab 1 ein.",
+      "limit": "Du kannst höchstens {max} Bilder auf einmal erstellen.",
+      "invalidSize": "Jede Seite muss zwischen {min} und {max}px liegen.",
+      "error": "Die ZIP-Datei konnte nicht erstellt werden. Versuche weniger oder kleinere Bilder."
+    },
     "download": {
       "generating": "Wird erstellt...",
       "button": "Als {format} herunterladen"
@@ -115,7 +127,7 @@
       "formats": "Downloads als PNG, JPG, JPEG, WebP, SVG und GIF werden unterstützt.",
       "embedTitle": "Überall einbetten",
       "embed": "Jede Größe und jedes Format ist auch als direkte Bild-URL verfügbar — kein Download oder interaktives Tool nötig. Einfach direkt in ein img-Tag, README oder Mockup einsetzen.",
-      "embedHint": "Größe: 1–4000px pro Seite. Format: png, jpg oder webp. Wird zwischengespeichert und bei wiederholten Anfragen sofort ausgeliefert.",
+      "embedHint": "Größe: 1–4000px pro Seite. Format: png, jpg, webp oder svg. Wird zwischengespeichert und bei wiederholten Anfragen sofort ausgeliefert.",
       "useCasesTitle": "Häufige Anwendungsfälle",
       "useCases": [
         "Platzhalterbilder für Website- und App-Layouts",

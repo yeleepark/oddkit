@@ -1,6 +1,11 @@
 import { DEFAULT_LOCALE, LOCALE_OPTIONS } from '@/config/locales'
 import { SITE_CONFIG } from '@/config/site'
 import { TOOL_CATALOG } from '@/features/tools/catalog'
+import { PLACEHOLDER_FORMATS } from '@/features/tools/dummy-image/lib/parse-placeholder-request'
+import {
+  DUMMY_IMAGE_SIZE_LIMITS,
+  PLACEHOLDER_TEXT_MAX_LENGTH,
+} from '@/features/tools/dummy-image/model/config'
 import { getDefaultLocaleUrl, getLocalizedUrl, getSiteUrl } from '@/shared/seo/url'
 import enMessages from '@/messages/en.json'
 
@@ -89,6 +94,24 @@ export function GET() {
 ## Tools
 
 ${toolDetails}
+
+## Placeholder Image API
+
+Use an image URL directly in code, an <img> tag, or a mockup:
+
+- ${getSiteUrl('/placeholder/600x400.png')}
+- ${getSiteUrl('/placeholder/600x400.png?bg=222222&fg=ffffff&text=Hero+banner')}
+
+Path: /placeholder/{width}x{height}.{format}
+- width and height: ${DUMMY_IMAGE_SIZE_LIMITS.min}-${DUMMY_IMAGE_SIZE_LIMITS.max} pixels
+- format: ${PLACEHOLDER_FORMATS.join(', ')}
+
+Optional query parameters:
+- bg: background color as 3 or 6 digit hex without "#" (default cccccc)
+- fg: text color as hex (default contrasts with bg)
+- text: label, URL encoded, up to ${PLACEHOLDER_TEXT_MAX_LENGTH} characters (default "{width}x{height}"). PNG, JPG and WebP labels support Latin and Korean characters.
+
+Unlike the browser tools, this API renders on the server, so the values in the URL are sent to it. Do not put sensitive information in text.
 
 ## Languages
 

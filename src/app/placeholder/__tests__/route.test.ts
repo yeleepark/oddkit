@@ -78,3 +78,65 @@ test('유효한 요청은 긴 immutable 캐시 헤더를 반환', async () => {
   )
   expect(response.headers.get('Cache-Control')).toBe('public, max-age=31536000, immutable')
 })
+
+async function render(segment: string, query = '') {
+  return GET(
+    new Request(`https://oddkit.tools/placeholder/${segment}${query}`),
+    makeContext(segment)
+  )
+}
+
+async function pixels(response: Response) {
+  const { data, info } = await sharp(Buffer.from(await response.arrayBuffer()))
+    .removeAlpha()
+    .raw()
+    .toBuffer({ resolveWithObject: true })
+  const colors: string[] = []
+  for (let i = 0; i < data.length; i += info.channels) {
+    colors.push(data.subarray(i, i + 3).toString('hex'))
+  }
+  return colors
+}
+
+test('bg와 fg가 PNG 픽셀에 반영', async () => {
+  const colors = await pixels(await render('600x400.png', '?bg=ff0000&fg=0000ff'))
+  expect(colors[0]).toBe('ff0000')
+  expect(colors).toContain('0000ff')
+})
+
+test('text에 따라 이미지가 달라짐 (한글 포함)', async () => {
+  const labelled = await pixels(await render('600x400.png', '?text=%EB%A9%94%EC%9D%B8'))
+  const plain = await pixels(await render('600x400.png'))
+  expect(labelled).not.toEqual(plain)
+})
+
+test('markup처럼 보이는 text도 정상 렌더링', async () => {
+  const response = await render('600x400.png', '?text=%3Cb%3E%26')
+  expect(response.status).toBe(200)
+  expect(response.headers.get('Cache-Control')).toContain('immutable')
+})
+
+test.each(['1x1.png', '4000x20.jpg', '20x4000.webp'])(
+  '극단적인 크기도 폴백 없이 렌더링: %s',
+  async (segment) => {
+    const response = await render(segment, '?text=%EA%B8%B4%20%EB%AC%B8%EA%B5%AC%20long%20label')
+    expect(response.status).toBe(200)
+    expect(response.headers.get('Cache-Control')).toContain('immutable')
+  }
+)
+
+test('SVG 요청은 image/svg+xml과 escape된 문구를 반환', async () => {
+  const response = await render('600x400.svg', '?bg=222&text=%3Cb%3E')
+  expect(response.status).toBe(200)
+  expect(response.headers.get('Content-Type')).toBe('image/svg+xml; charset=utf-8')
+  const svg = await response.text()
+  expect(svg).toContain('fill="#222222"')
+  expect(svg).toContain('&lt;b&gt;')
+  expect(svg).toContain('font-size="')
+})
+
+test('잘못된 색상은 400을 반환', async () => {
+  const response = await render('600x400.png', '?bg=red')
+  expect(response.status).toBe(400)
+  expect(await response.json()).toEqual({ error: 'invalid-color', param: 'bg' })
+})

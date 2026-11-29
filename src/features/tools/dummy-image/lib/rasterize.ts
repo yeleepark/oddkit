@@ -1,8 +1,14 @@
-import sharp from 'sharp'
+import sharp, { type OverlayOptions } from 'sharp'
 import type { PlaceholderFormat } from '@/features/tools/dummy-image/lib/parse-placeholder-request'
 
-export async function rasterizeSVG(svg: string, format: PlaceholderFormat): Promise<Buffer> {
-  const image = sharp(Buffer.from(svg))
+export type RasterFormat = Exclude<PlaceholderFormat, 'svg'>
+
+export async function rasterizeSVG(
+  svg: string,
+  format: RasterFormat,
+  layers: OverlayOptions[] = []
+): Promise<Buffer> {
+  const image = sharp(Buffer.from(svg)).composite(layers)
 
   switch (format) {
     case 'png':

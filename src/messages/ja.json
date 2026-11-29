@@ -103,6 +103,18 @@
       "fontSize": "フォントサイズ：{size}px",
       "format": "ダウンロード形式"
     },
+    "batch": {
+      "title": "複数枚をZIPでダウンロード",
+      "hint": "サイズを選ばない場合は現在のサイズを使います。色・テキスト・形式は上の設定に従います。",
+      "addSize": "+ {size}を追加",
+      "count": "サイズごとの枚数",
+      "button": "{total}枚の{format}をZIPでダウンロード",
+      "progress": "生成中 {done}/{total}",
+      "invalidCount": "枚数は1以上の整数で入力してください。",
+      "limit": "一度に作成できるのは最大{max}枚です。",
+      "invalidSize": "各辺は{min}〜{max}pxにしてください。",
+      "error": "ZIPファイルを作成できませんでした。枚数やサイズを減らして再試行してください。"
+    },
     "download": {
       "generating": "生成中...",
       "button": "{format}でダウンロード"
@@ -115,7 +127,7 @@
       "formats": "PNG、JPG、JPEG、WebP、SVG、GIFでダウンロードできます。",
       "embedTitle": "どこでも埋め込み可能",
       "embed": "すべてのサイズ・フォーマットは、ダウンロードやツール画面を開かなくても画像URLとしてそのまま使えます。imgタグやREADME、モックアップに直接埋め込めます。",
-      "embedHint": "サイズ: 各辺1〜4000px。フォーマット: png、jpg、webp。同じリクエストはキャッシュから即座に返されます。",
+      "embedHint": "サイズ: 各辺1〜4000px。フォーマット: png、jpg、webp、svg。同じリクエストはキャッシュから即座に返されます。",
       "useCasesTitle": "主な用途",
       "useCases": [
         "Webサイトやアプリのレイアウト用プレースホルダー画像",

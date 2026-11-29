@@ -1,7 +1,7 @@
 import { parsePlaceholderRequest } from '@/features/tools/dummy-image/lib/parse-placeholder-request'
-import { generateSVG } from '@/features/tools/dummy-image/lib/svg-generator'
+import { parsePlaceholderOptions } from '@/features/tools/dummy-image/lib/parse-placeholder-options'
 import { rasterizeSVG } from '@/features/tools/dummy-image/lib/rasterize'
-import { DEFAULT_DUMMY_IMAGE_CONFIG } from '@/features/tools/dummy-image/model/config'
+import { renderPlaceholder } from '@/features/tools/dummy-image/lib/render-placeholder'
 import type { PlaceholderFormat } from '@/features/tools/dummy-image/lib/parse-placeholder-request'
 
 // resvg-js was the reviewed choice but only rasterizes to PNG; sharp covers
@@ -12,6 +12,7 @@ const CONTENT_TYPES: Record<PlaceholderFormat, string> = {
   png: 'image/png',
   jpg: 'image/jpeg',
   webp: 'image/webp',
+  svg: 'image/svg+xml; charset=utf-8',
 }
 
 const CACHE_CONTROL = 'public, max-age=31536000, immutable'
@@ -21,7 +22,7 @@ function buildFallbackSVG(width: number, height: number): string {
 }
 
 export async function GET(
-  _request: Request,
+  request: Request,
   { params }: { params: Promise<{ dimensions: string }> }
 ) {
   const { dimensions } = await params
@@ -32,12 +33,17 @@ export async function GET(
     return Response.json({ error: reason, ...details }, { status: 400 })
   }
 
+  const options = parsePlaceholderOptions(new URL(request.url).searchParams)
+  if (!options.ok) {
+    const { reason, ...details } = options.error
+    return Response.json({ error: reason, ...details }, { status: 400 })
+  }
+
   const { width, height, format } = result.value
 
   try {
-    const svg = generateSVG({ ...DEFAULT_DUMMY_IMAGE_CONFIG, width, height })
-    const buffer = await rasterizeSVG(svg, format)
-    return new Response(new Uint8Array(buffer), {
+    const image = await renderPlaceholder(result.value, options.value)
+    return new Response(typeof image === 'string' ? image : new Uint8Array(image), {
       status: 200,
       headers: {
         'Content-Type': CONTENT_TYPES[format],
@@ -46,8 +52,10 @@ export async function GET(
     })
   } catch {
     try {
-      const fallbackBuffer = await rasterizeSVG(buildFallbackSVG(width, height), format)
-      return new Response(new Uint8Array(fallbackBuffer), {
+      const fallbackSVG = buildFallbackSVG(width, height)
+      const fallback =
+        format === 'svg' ? fallbackSVG : new Uint8Array(await rasterizeSVG(fallbackSVG, format))
+      return new Response(fallback, {
         status: 200,
         headers: {
           'Content-Type': CONTENT_TYPES[format],

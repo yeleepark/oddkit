@@ -11,6 +11,15 @@ export const DUMMY_IMAGE_PRESETS = [
   { label: '4:3', width: 800, height: 600 },
 ] as const
 
+export const BATCH_SIZE_PRESETS = [
+  { width: 400, height: 400 },
+  { width: 800, height: 600 },
+  { width: 1280, height: 720 },
+  { width: 1080, height: 1080 },
+  { width: 1200, height: 630 },
+  { width: 300, height: 250 },
+] as const
+
 export const IMAGE_FORMATS = [
   'png',
   'jpg',
