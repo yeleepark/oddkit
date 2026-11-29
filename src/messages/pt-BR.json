@@ -103,6 +103,18 @@
       "fontSize": "Tamanho da fonte: {size}px",
       "format": "Formato de download"
     },
+    "batch": {
+      "title": "Download em lote (ZIP)",
+      "hint": "Sem nenhum tamanho selecionado, o tamanho atual é usado. Cores, texto e formato seguem as opções acima.",
+      "addSize": "+ Adicionar {size}",
+      "count": "Imagens por tamanho",
+      "button": "Baixar ZIP ({total} {format})",
+      "progress": "Gerando {done}/{total}",
+      "invalidCount": "Digite um número inteiro igual ou maior que 1.",
+      "limit": "Você pode criar até {max} imagens por vez.",
+      "invalidSize": "Cada lado deve ter entre {min} e {max}px.",
+      "error": "Não foi possível criar o arquivo ZIP. Tente menos imagens ou tamanhos menores."
+    },
     "download": {
       "generating": "Gerando...",
       "button": "Baixar como {format}"

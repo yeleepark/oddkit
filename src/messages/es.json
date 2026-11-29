@@ -103,6 +103,18 @@
       "fontSize": "Tamaño de fuente: {size}px",
       "format": "Formato de descarga"
     },
+    "batch": {
+      "title": "Descarga múltiple en ZIP",
+      "hint": "Si no eliges ningún tamaño, se usa el actual. Los colores, el texto y el formato siguen los ajustes de arriba.",
+      "addSize": "+ Añadir {size}",
+      "count": "Imágenes por tamaño",
+      "button": "Descargar ZIP ({total} {format})",
+      "progress": "Generando {done}/{total}",
+      "invalidCount": "Introduce un número entero igual o mayor que 1.",
+      "limit": "Puedes crear hasta {max} imágenes a la vez.",
+      "invalidSize": "Cada lado debe medir entre {min} y {max}px.",
+      "error": "No se pudo crear el archivo ZIP. Prueba con menos imágenes o más pequeñas."
+    },
     "download": {
       "generating": "Generando...",
       "button": "Descargar como {format}"

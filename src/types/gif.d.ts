@@ -9,6 +9,7 @@ declare module 'gif.js' {
 
   class GIF {
     constructor(options: GIFOptions)
+    freeWorkers: Worker[]
     addFrame(canvas: HTMLCanvasElement, options?: { delay?: number; copy?: boolean }): void
     on(event: 'finished', callback: (blob: Blob) => void): void
     render(): void

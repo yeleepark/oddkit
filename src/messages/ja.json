@@ -103,6 +103,18 @@
       "fontSize": "フォントサイズ：{size}px",
       "format": "ダウンロード形式"
     },
+    "batch": {
+      "title": "複数枚をZIPでダウンロード",
+      "hint": "サイズを選ばない場合は現在のサイズを使います。色・テキスト・形式は上の設定に従います。",
+      "addSize": "+ {size}を追加",
+      "count": "サイズごとの枚数",
+      "button": "{total}枚の{format}をZIPでダウンロード",
+      "progress": "生成中 {done}/{total}",
+      "invalidCount": "枚数は1以上の整数で入力してください。",
+      "limit": "一度に作成できるのは最大{max}枚です。",
+      "invalidSize": "各辺は{min}〜{max}pxにしてください。",
+      "error": "ZIPファイルを作成できませんでした。枚数やサイズを減らして再試行してください。"
+    },
     "download": {
       "generating": "生成中...",
       "button": "{format}でダウンロード"

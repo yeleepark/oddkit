@@ -96,6 +96,18 @@
       "fontSize": "字型大小：{size}px",
       "format": "下載格式"
     },
+    "batch": {
+      "title": "批次打包下載 ZIP",
+      "hint": "未選擇尺寸時使用目前尺寸。顏色、文字和格式沿用上方設定。",
+      "addSize": "+ 新增 {size}",
+      "count": "每個尺寸的數量",
+      "button": "下載 ZIP（{total} 張 {format}）",
+      "progress": "產生中 {done}/{total}",
+      "invalidCount": "請輸入不小於 1 的整數。",
+      "limit": "一次最多產生 {max} 張。",
+      "invalidSize": "每邊必須介於 {min}–{max}px。",
+      "error": "無法產生 ZIP 檔案。請減少數量或縮小尺寸後再試。"
+    },
     "download": {
       "generating": "產生中...",
       "button": "下載為 {format}"

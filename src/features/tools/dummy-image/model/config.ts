@@ -5,6 +5,11 @@ export const DUMMY_IMAGE_SIZE_LIMITS = {
   max: 4000,
 } as const
 
+export const DUMMY_IMAGE_BATCH_LIMITS = {
+  maxImages: 100,
+  defaultCount: 5,
+} as const
+
 export const PLACEHOLDER_TEXT_MAX_LENGTH = 80
 
 /** Share of the image that a placeholder label may occupy. */
