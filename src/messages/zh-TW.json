@@ -1167,6 +1167,79 @@
       "description": "使用 oddkit 瀏覽器端圖片工具的條款與條件。"
     }
   },
+  "claudePlugin": {
+    "meta": {
+      "title": "oddkit for Claude Code — 檔案大小精確的測試圖片",
+      "description": "免費的 Claude Code 外掛,可依你指定的像素尺寸與精確到位元組的檔案大小,產生 jpg、png、webp、gif 等測試用圖片檔。",
+      "keywords": [
+        "claude code 外掛",
+        "測試圖片產生",
+        "精確檔案大小圖片",
+        "QA 測試檔案",
+        "上傳測試圖片",
+        "假圖片 檔案大小"
+      ]
+    },
+    "prompt": "~/oddkit $ claude plugin install oddkit",
+    "promptComment": "claude code 外掛",
+    "title": "oddkit for Claude Code",
+    "description": "告訴 Claude 格式、像素尺寸與檔案大小,它會在 ./oddkit-images/ 中產生真實的圖片檔。檔案大小與你要求的完全一致,可直接用於上傳與 QA 測試。",
+    "install": {
+      "title": "安裝",
+      "step1": "新增外掛市集",
+      "step2": "安裝外掛",
+      "note": "請在 Claude Code 中執行。首次執行會自動安裝圖片函式庫,需要幾秒鐘。需要 Node.js 20.9 或更新版本。"
+    },
+    "usage": {
+      "title": "使用",
+      "intro": "輸入 /oddkit:image,再用日常用語描述要產生的檔案,任何語言都可以。以下是可直接使用的完整請求:"
+    },
+    "exact": {
+      "title": "精確的檔案大小",
+      "body": "檔案大小與你輸入的數字精確到位元組。外掛會盡可能增加圖片內容,再用不影響畫面的中繼資料填滿剩餘位元組。要求一張很小的圖片達到 5 MB 時,大部分是填充資料,外掛會告訴你填了多少。"
+    },
+    "formats": {
+      "title": "格式",
+      "description": "未指定格式時使用 jpg。gif 為動畫。",
+      "default": "預設"
+    },
+    "limits": {
+      "title": "限制",
+      "items": [
+        "每次最多 100 個檔案,單邊 16384 px(webp 為 16383 px),每張圖片 40,000,000 像素,每個檔案 100 MB。",
+        "gif 最多 60 影格,影格數×像素不超過 30,000,000。較大的 gif 需要一些時間。",
+        "小於該格式所能產生的最小大小的要求(例如把 100×100 的 jpg 設為 300 位元組)會被略過,並告訴你能產生的最小大小。",
+        "不支援 heic。不會覆蓋既有檔案,而是加上 -2、-3 後綴。"
+      ]
+    },
+    "links": {
+      "github": "在 GitHub 檢視原始碼",
+      "webTool": "想在瀏覽器中使用?開啟假圖片產生器"
+    },
+    "faq": {
+      "title": "常見問題",
+      "items": [
+        {
+          "question": "檔案大小真的精確嗎?",
+          "answer": "是的。要求 2 MB 就是 2,000,000 位元組。MB 指 1,000,000 位元組,MiB 指 1,048,576 位元組。若伺服器限制是 2 × 1024 × 1024,請寫 MiB。"
+        },
+        {
+          "question": "我的檔案會被上傳到別處嗎?",
+          "answer": "不會。外掛在你的電腦上執行,把檔案寫入你指定的資料夾。唯一用到網路的是首次執行時安裝圖片函式庫。"
+        },
+        {
+          "question": "不用 Claude Code,例如在 CI 中也能用嗎?",
+          "answer": "可以。同一個指令碼可以單獨執行:node scripts/generate.mjs --spec spec.json。可以產生一次後當作測試 fixture 提交,也可以在 CI 步驟中產生。"
+        },
+        {
+          "question": "檔案會產生在哪裡?",
+          "answer": "除非指定其他資料夾,否則在目前資料夾的 ./oddkit-images/ 中。manifest.json 會記錄每個檔案及其實際大小。"
+        }
+      ]
+    },
+    "copy": "複製",
+    "copied": "已複製"
+  },
   "common": {
     "breadcrumb": {
       "root": "~/oddkit/tools"
@@ -1180,6 +1253,7 @@
     "legal": {
       "privacy": "隱私權政策",
       "terms": "服務條款"
-    }
+    },
+    "claudePlugin": "Claude 外掛"
   }
 }

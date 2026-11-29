@@ -1,5 +1,10 @@
 import { DEFAULT_LOCALE, LOCALE_OPTIONS } from '@/config/locales'
 import { SITE_CONFIG } from '@/config/site'
+import {
+  CLAUDE_PLUGIN_PATH,
+  INSTALL_COMMANDS,
+  USAGE_EXAMPLES,
+} from '@/features/claude-plugin/model/content'
 import { TOOL_CATALOG } from '@/features/tools/catalog'
 import { PLACEHOLDER_FORMATS } from '@/features/tools/dummy-image/lib/parse-placeholder-request'
 import {
@@ -112,6 +117,18 @@ Optional query parameters:
 - text: label, URL encoded, up to ${PLACEHOLDER_TEXT_MAX_LENGTH} characters (default "{width}x{height}"). PNG, JPG and WebP labels support Latin and Korean characters.
 
 Unlike the browser tools, this API renders on the server, so the values in the URL are sent to it. Do not put sensitive information in text.
+
+## Claude Code plugin
+
+${getLocalizedUrl(DEFAULT_LOCALE, CLAUDE_PLUGIN_PATH)}
+
+The oddkit plugin for Claude Code creates test image files (jpg by default, png, webp, gif, avif, tiff, bmp, ico, svg) whose size in bytes exactly matches the requested file size. It runs locally on the user's machine. Install inside Claude Code:
+
+${INSTALL_COMMANDS.map((command) => `- ${command}`).join('\n')}
+
+Example requests:
+
+${USAGE_EXAMPLES.map((example) => `- ${example}`).join('\n')}
 
 ## Languages
 
