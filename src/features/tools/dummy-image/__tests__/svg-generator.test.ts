@@ -46,3 +46,19 @@ test('패턴(점): circle 요소 포함', () => {
   const svg = generateSVG({ ...base, type: 'pattern', patternStyle: 'dots' })
   expect(svg).toContain('<circle')
 })
+
+test('text의 XML 특수문자를 escape', () => {
+  const svg = generateSVG({ ...base, text: `<script>&"'` })
+  expect(svg).not.toContain('<script>')
+  expect(svg).toContain('&lt;script&gt;&amp;&quot;&apos;')
+})
+
+test('textColor 옵션이 자동 대비색보다 우선', () => {
+  const svg = generateSVG(base, { textColor: '#ff00ff' })
+  expect(svg).toContain('fill="#ff00ff">')
+})
+
+test('label: false면 text 요소를 넣지 않음', () => {
+  const svg = generateSVG(base, { label: false })
+  expect(svg).not.toContain('<text')
+})

@@ -48,3 +48,8 @@ test('경계값: 최대 크기와 정확히 같으면 허용', () => {
   const result = parsePlaceholderRequest(`${max}x${max}.webp`)
   expect(result).toEqual({ ok: true, value: { width: max, height: max, format: 'webp' } })
 })
+
+test('svg 포맷 허용', () => {
+  const result = parsePlaceholderRequest('600x400.svg')
+  expect(result).toEqual({ ok: true, value: { width: 600, height: 400, format: 'svg' } })
+})

@@ -5,6 +5,14 @@ export const DUMMY_IMAGE_SIZE_LIMITS = {
   max: 4000,
 } as const
 
+export const PLACEHOLDER_TEXT_MAX_LENGTH = 80
+
+/** Share of the image that a placeholder label may occupy. */
+export const PLACEHOLDER_LABEL_BOX = {
+  width: 0.6,
+  height: 0.2,
+} as const
+
 export const DUMMY_IMAGE_FONT_SIZE_LIMITS = {
   min: 10,
   max: 72,

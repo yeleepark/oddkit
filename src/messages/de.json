@@ -115,7 +115,7 @@
       "formats": "Downloads als PNG, JPG, JPEG, WebP, SVG und GIF werden unterstützt.",
       "embedTitle": "Überall einbetten",
       "embed": "Jede Größe und jedes Format ist auch als direkte Bild-URL verfügbar — kein Download oder interaktives Tool nötig. Einfach direkt in ein img-Tag, README oder Mockup einsetzen.",
-      "embedHint": "Größe: 1–4000px pro Seite. Format: png, jpg oder webp. Wird zwischengespeichert und bei wiederholten Anfragen sofort ausgeliefert.",
+      "embedHint": "Größe: 1–4000px pro Seite. Format: png, jpg, webp oder svg. Wird zwischengespeichert und bei wiederholten Anfragen sofort ausgeliefert.",
       "useCasesTitle": "Häufige Anwendungsfälle",
       "useCases": [
         "Platzhalterbilder für Website- und App-Layouts",

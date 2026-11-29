@@ -115,7 +115,7 @@
       "formats": "PNG, JPG, JPEG, WebP, SVG, GIF 다운로드를 지원합니다.",
       "embedTitle": "어디든 바로 삽입",
       "embed": "모든 크기·포맷은 다운로드나 툴 화면 없이도 이미지 URL 하나로 바로 쓸 수 있습니다. img 태그, README, 목업에 그대로 삽입하세요.",
-      "embedHint": "크기: 한 변당 1~4000px. 포맷: png, jpg, webp. 같은 요청은 캐시에서 즉시 응답됩니다.",
+      "embedHint": "크기: 한 변당 1~4000px. 포맷: png, jpg, webp, svg. 같은 요청은 캐시에서 즉시 응답됩니다.",
       "useCasesTitle": "주요 사용 사례",
       "useCases": [
         "웹사이트와 앱 레이아웃용 플레이스홀더 이미지",

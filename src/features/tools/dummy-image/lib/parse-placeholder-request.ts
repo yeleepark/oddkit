@@ -1,6 +1,6 @@
 import { DUMMY_IMAGE_SIZE_LIMITS } from '@/features/tools/dummy-image/model/config'
 
-export const PLACEHOLDER_FORMATS = ['png', 'jpg', 'webp'] as const
+export const PLACEHOLDER_FORMATS = ['png', 'jpg', 'webp', 'svg'] as const
 export type PlaceholderFormat = (typeof PLACEHOLDER_FORMATS)[number]
 
 export interface ParsedPlaceholderRequest {

@@ -115,7 +115,7 @@
       "formats": "Puedes descargar PNG, JPG, JPEG, WebP, SVG y GIF.",
       "embedTitle": "Insértalo donde sea",
       "embed": "Cada tamaño y formato también está disponible como una URL de imagen directa, sin descarga ni herramienta interactiva. Insértala directamente en una etiqueta img, un README o una maqueta.",
-      "embedHint": "Tamaño: 1-4000px por lado. Formato: png, jpg o webp. Las solicitudes repetidas se sirven al instante desde caché.",
+      "embedHint": "Tamaño: 1-4000px por lado. Formato: png, jpg, webp o svg. Las solicitudes repetidas se sirven al instante desde caché.",
       "useCasesTitle": "Casos de uso comunes",
       "useCases": [
         "Imágenes de marcador de posición para sitios web y apps",

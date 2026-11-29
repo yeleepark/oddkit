@@ -108,7 +108,7 @@
       "formats": "支持下载 PNG、JPG、JPEG、WebP、SVG 和 GIF。",
       "embedTitle": "随处嵌入",
       "embed": "每种尺寸和格式都可以直接作为图片 URL 使用，无需下载或打开工具页面。可以直接放进 img 标签、README 或原型中。",
-      "embedHint": "尺寸：每边 1-4000px。格式：png、jpg、webp。相同请求会直接命中缓存，立即返回。",
+      "embedHint": "尺寸：每边 1-4000px。格式：png、jpg、webp、svg。相同请求会直接命中缓存，立即返回。",
       "useCasesTitle": "常见用途",
       "useCases": ["网站和应用布局的占位图片", "设计草稿中的原型素材", "开发流程中的测试图片"],
       "faqTitle": "FAQ",

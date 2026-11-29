@@ -32,3 +32,12 @@ test('폴백은 캐시하지 않음 (no-store)', async () => {
   )
   expect(response.headers.get('Cache-Control')).toBe('no-store')
 })
+
+test('SVG 요청의 폴백은 SVG 문자열을 반환', async () => {
+  const response = await GET(
+    new Request('https://oddkit.tools/placeholder/600x400.svg'),
+    makeContext('600x400.svg')
+  )
+  expect(response.status).toBe(200)
+  expect(await response.text()).toContain('<rect')
+})

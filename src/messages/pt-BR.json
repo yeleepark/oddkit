@@ -115,7 +115,7 @@
       "formats": "São suportados downloads em PNG, JPG, JPEG, WebP, SVG e GIF.",
       "embedTitle": "Incorpore em qualquer lugar",
       "embed": "Todo tamanho e formato também está disponível como uma URL de imagem direta — sem necessidade de download ou ferramenta interativa. Basta usá-la diretamente em uma tag img, README ou mockup.",
-      "embedHint": "Tamanho: 1–4000px por lado. Formato: png, jpg ou webp. Em cache e servido instantaneamente em solicitações repetidas.",
+      "embedHint": "Tamanho: 1–4000px por lado. Formato: png, jpg, webp ou svg. Em cache e servido instantaneamente em solicitações repetidas.",
       "useCasesTitle": "Casos de uso comuns",
       "useCases": [
         "Imagens de espaço reservado para layouts de sites e aplicativos",
